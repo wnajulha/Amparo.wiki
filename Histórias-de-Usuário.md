@@ -37,7 +37,7 @@ Para - Objetivo
 
 # Gestão de Consultas
 
-## HU 5 - Cadastrar consultas
+## HU 1 - Cadastrar consultas
 
 **Como** Admin ou Membro da família  
 **Eu quero** adicionar consultas com as seguintes informações:
@@ -49,8 +49,57 @@ Para - Objetivo
 
 **Para** manter controle das consultas do idoso.
 
-## HU 6 - Configurar lembretes de consultas
+## HU 2 - Configurar lembretes de consultas
 
 **Como** Admin ou Membro da família  
 **Eu quero** configurar alarmes/lembretes das consultas  
 **Para** ser lembrado na data e horário definidos.
+
+## HU 3 - Adicionar anexos às consultas
+
+**Como** Admin ou Membro da família  
+**Eu quero** anexar documentos às consultas, como:
+
+- Prescrições médicas  
+- Laudos  
+- Resultados  
+
+**Para** armazenar todas as informações relevantes da consulta.
+
+---
+
+# Gestão de Medicamentos
+
+## HU 1 - Cadastrar medicamentos
+
+**Como** Admin ou Membro da família  
+**Eu quero** adicionar medicamentos informando:
+
+- Horário  
+- Dose  
+- Quantidade de doses diárias  
+- Dias de uso  
+
+**Para** que o idoso seja notificado corretamente.
+
+## HU 2 - Configurar lembretes de medicamentos
+
+**Como** Admin ou Membro da família  
+**Eu quero** configurar alarmes/lembretes dos medicamentos  
+**Para** garantir que as doses não sejam esquecidas.
+
+---
+
+# Experiência do Idoso
+
+## HU 1 - Receber notificações
+
+**Como** Idoso  
+**Eu quero** receber notificações (do aplicativo ou alarmes) sobre minhas tarefas (consultas, remédios, etc.)  
+**Para** não esquecer minhas atividades.
+
+## HU 2 - Acesso simplificado
+
+**Como** Idoso  
+**Eu quero** acessar o aplicativo sem precisar realizar login  
+**Para** entrar na família/grupo e receber notificações com facilidade.
