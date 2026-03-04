@@ -4,6 +4,8 @@
 
 ## RF1 - Cadastrar Usuário
 
+**Prioridade:** Alta
+
 **Classificação:** Funcional
 
 **Descrição:** O sistema deve permitir ao usuário ser capaz de entrar no sistema, criando uma conta e inserindo suas informações no App.
@@ -13,6 +15,8 @@
 ---
 
 ## RF2 - Realizar Login
+
+**Prioridade:** Alta
 
 **Classificação:** Funcional
 
@@ -24,6 +28,8 @@
 
 ## RF3 - Excluir Conta
 
+**Prioridade:** Média
+
 **Classificação:** Funcional
 
 **Descrição:** O sistema deve permitir o usuário deletar sua própria conta.
@@ -33,6 +39,8 @@
 ---
 
 ## RF4 - Atualizar Dados do Perfil
+
+**Prioridade:** Média
 
 **Classificação:** Funcional
 
@@ -44,6 +52,8 @@
 
 ## RF5 - Cadastrar idoso
 
+**Prioridade:** Alta
+
 **Classificação:** Funcional
 
 **Descrição:** O sistema deve permitir que um usuário cadastre outro usuário, que será como um convidado.
@@ -53,6 +63,8 @@
 ---
 
 ## RF6 - Editar os dados do idoso
+
+**Prioridade:** Média
 
 **Classificação:** Funcional
 
@@ -64,6 +76,8 @@
 
 ## RF7 -Visualizar dados do idosos
 
+**Prioridade:** Média
+
 **Classificação:** Funcional
 
 **Descrição:** O sistema deverá permitir que os usuários membros de uma família vejam os dados do idoso.
@@ -73,6 +87,8 @@
 ---
 
 ## RF8 - Criar uma Família
+
+**Prioridade:** Alta
 
 **Classificação:** Funcional
 
@@ -84,6 +100,8 @@
 
 ## RF9 - Criar Tarefas
 
+**Prioridade:** Alta
+
 **Classificação:** Funcional
 
 **Descrição:** Todos os usuários dentro de uma família poderão criar tarefas relacionadas ao cuidado com o idoso.
@@ -93,6 +111,8 @@
 ---
 
 ## RF10 - Definir Tipos de Tarefas
+
+**Prioridade:** Baixa
 
 **Classificação:** Funcional
 
@@ -104,6 +124,8 @@
 
 ## RF11 - Visualizar Tarefas
 
+**Prioridade:** Alta
+
 **Classificação:** Funcional
 
 **Descrição:** Todos os usuários dentro de uma família poderão visualizar tarefas relacionadas ao cuidado com o idoso.
@@ -113,6 +135,8 @@
 ---
 
 ## RF12 - Filtrar Visualização por Tarefa
+
+**Prioridade:** Baixa
 
 **Classificação:** Funcional
 
@@ -124,6 +148,8 @@
 
 ## RF13 - Definir Responsável pela Tarefa
 
+**Prioridade:** Média
+
 **Classificação:** Funcional
 
 **Descrição:** Todos os usuários dentro de uma família devem ser capazes de atribuir um responsável para a tarefa.
@@ -133,6 +159,8 @@
 ---
 
 ## RF14 - Alterar Status de uma Tarefa
+
+**Prioridade:** Média
 
 **Classificação:** Funcional
 
@@ -144,6 +172,8 @@
 
 ## RF15 - Notificar Tarefa
 
+**Prioridade:** Alta
+
 **Classificação:** Funcional
 
 **Descrição:** O sistema deve notificar todos os membros da família sobre tarefas agendadas para um idoso.
@@ -153,6 +183,8 @@
 ---
 
 ## RF16 - Configurar Notificações
+
+**Prioridade:** Alta
 
 **Classificação:** Funcional
 
@@ -164,6 +196,8 @@
 
 ## RF17 - Excluir Tarefa
 
+**Prioridade:** Média
+
 **Classificação:** Funcional
 
 **Descrição:** O usuário com a role de ADM poderá excluir uma tarefa.
@@ -171,6 +205,8 @@
 **Origem:** RN5
 
 ## RF18 - Importar documentos
+
+**Prioridade:** Média
 
 **Classificação:** Funcional
 
@@ -180,6 +216,8 @@
 
 ## RF19 -Exportar documentos
 
+**Prioridade:** Baixa
+
 **Classificação:** Funcional
 
 **Descrição:** O usuário deverá poder exportar esses documentos.
@@ -187,6 +225,8 @@
 **Origem:** RN12
 
 ## RF20 - Visualizar documentos
+
+**Prioridade:** Média
 
 **Classificação:** Funcional
 
