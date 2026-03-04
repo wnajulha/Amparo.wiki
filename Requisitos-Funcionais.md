@@ -1,4 +1,3 @@
-cat > /mnt/user-data/outputs/requisitos-funcionais.md << 'EOF'
 # ⚙️ REQUISITOS FUNCIONAIS
 
 ---
@@ -160,4 +159,3 @@ cat > /mnt/user-data/outputs/requisitos-funcionais.md << 'EOF'
 **Descrição:** O usuário com a role de ADM poderá excluir uma tarefa.
 
 **Origem:** RN5
-EOF
