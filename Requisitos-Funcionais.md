@@ -28,7 +28,7 @@
 
 **Descrição:** O sistema deve permitir o usuário deletar sua própria conta.
 
-**Origem:** ?
+**Origem:** RN1
 
 ---
 
@@ -38,11 +38,11 @@
 
 **Descrição:** O usuário deve poder editar o próprio perfil.
 
-**Origem:** ?
+**Origem:** RN1
 
 ---
 
-## RF5 - Cadastrar um Usuário Especial
+## RF5 - Cadastrar idoso
 
 **Classificação:** Funcional
 
@@ -52,7 +52,7 @@
 
 ---
 
-## RF6 - Editar o Usuário Convidado
+## RF6 - Editar os dados do idoso
 
 **Classificação:** Funcional
 
@@ -62,7 +62,17 @@
 
 ---
 
-## RF7 - Criar uma Família
+## RF7 -Visualizar dados do idosos
+
+**Classificação:** Funcional
+
+**Descrição:** O sistema deverá permitir que os usuários membros de uma família vejam os dados do idoso.
+
+**Origem:** RN2
+
+---
+
+## RF8 - Criar uma Família
 
 **Classificação:** Funcional
 
@@ -72,7 +82,7 @@
 
 ---
 
-## RF8 - Criar Tarefas
+## RF9 - Criar Tarefas
 
 **Classificação:** Funcional
 
@@ -82,7 +92,7 @@
 
 ---
 
-## RF9 - Definir Tipos de Tarefas
+## RF10 - Definir Tipos de Tarefas
 
 **Classificação:** Funcional
 
@@ -92,7 +102,7 @@
 
 ---
 
-## RF10 - Visualizar Tarefas
+## RF11 - Visualizar Tarefas
 
 **Classificação:** Funcional
 
@@ -102,7 +112,7 @@
 
 ---
 
-## RF11 - Filtrar Visualização por Tarefa
+## RF12 - Filtrar Visualização por Tarefa
 
 **Classificação:** Funcional
 
@@ -112,7 +122,7 @@
 
 ---
 
-## RF12 - Definir Responsável pela Tarefa
+## RF13 - Definir Responsável pela Tarefa
 
 **Classificação:** Funcional
 
@@ -122,7 +132,7 @@
 
 ---
 
-## RF13 - Alterar Status de uma Tarefa
+## RF14 - Alterar Status de uma Tarefa
 
 **Classificação:** Funcional
 
@@ -132,7 +142,7 @@
 
 ---
 
-## RF14 - Notificar Tarefa
+## RF15 - Notificar Tarefa
 
 **Classificação:** Funcional
 
@@ -142,7 +152,7 @@
 
 ---
 
-## RF15 - Configurar Notificações
+## RF16 - Configurar Notificações
 
 **Classificação:** Funcional
 
@@ -152,10 +162,37 @@
 
 ---
 
-## RF16 - Excluir Tarefa
+## RF17 - Excluir Tarefa
 
 **Classificação:** Funcional
 
 **Descrição:** O usuário com a role de ADM poderá excluir uma tarefa.
 
 **Origem:** RN5
+
+## RF18 - Importar documentos
+
+**Classificação:** Funcional
+
+**Descrição:** O sistema deve permitir ao usuario dentro de uma família poder inserir documentos.
+
+**Origem:** RN12
+
+## RF19 -Exportar documentos
+
+**Classificação:** Funcional
+
+**Descrição:** O usuário deverá poder exportar esses documentos.
+
+**Origem:** RN12
+
+## RF20 - Visualizar documentos
+
+**Classificação:** Funcional
+
+**Descrição:** O usuário deverá poder ver os documentos que estão salvos para o grupo daquela família.
+
+**Origem:** RN12
+
+
+
