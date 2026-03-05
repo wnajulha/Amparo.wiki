@@ -1,7 +1,9 @@
 # 📖 Regras de Negócio - Amparo
 
+
+//Remover as açÕes do sistema!
 ## 📋 R01 - Criação de Famílias
-- O sistema permite a criação de uma família, que deve conter **no mínimo um idoso e uma pessoa responsável**.
+- O permite a criação de uma família, que deve conter **no mínimo um idoso e uma pessoa responsável**.
 
 ## 📋 R02 - Cadastro do Idoso 
 - Os idosos cadastrados devem conter os seguintes campos registrados: 
