@@ -1,6 +1,6 @@
 # 📖 Regras de Negócio - Amparo
 
-## R01 - Criação de Famílias
+## R01 - Criação de Roles Arquiteturais.
 * **Premissa:** Permitir agrupar usuários em um núcleo de cuidado chamado "Família".
 * **Restrição:** Uma família só pode ser criada e mantida no sistema se contiver, obrigatoriamente, no mínimo um (1) perfil de idoso e um (1) perfil de pessoa responsável.
 
