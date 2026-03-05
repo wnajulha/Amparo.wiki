@@ -8,7 +8,7 @@
 
 **Classificação:** Funcional
 
-**Descrição:** O sistema deve permitir ao usuário ser capaz de entrar no sistema, criando uma conta e inserindo suas informações no App.
+**Descrição:** O sistema deve permitir ao usuário ser capaz de entrar no sistema, criando uma conta e inserindo suas informações no App, como email, senha, idade, posição na familia, horarios em que tem mais atuação em casa.
 
 **Origem:** R01
 
@@ -20,7 +20,7 @@
 
 **Classificação:** Funcional
 
-**Descrição:** O sistema deve permitir o usuário entrar em uma conta já existente com suas credenciais.
+**Descrição:** O sistema deve permitir o usuário entrar em uma conta já existente com suas credenciais, email e senha.
 
 **Origem:** R01
 
@@ -32,7 +32,7 @@
 
 **Classificação:** Funcional
 
-**Descrição:** O sistema deve permitir o usuário deletar sua própria conta.
+**Descrição:** O sistema deve permitir o usuário deletar sua própria conta e recuperar a mesma caso tenha interesse futuramente.
 
 **Origem:** RN1
 
@@ -44,7 +44,7 @@
 
 **Classificação:** Funcional
 
-**Descrição:** O usuário deve poder editar o próprio perfil.
+**Descrição:** O usuário deve poder editar o próprio perfil, removendo ou alterando informações na qual achar pertinente à ação.
 
 **Origem:** RN1
 
@@ -56,7 +56,7 @@
 
 **Classificação:** Funcional
 
-**Descrição:** O sistema deve permitir que um usuário cadastre outro usuário, que será como um convidado.
+**Descrição:** O sistema deve permitir que um usuário cadastre outro usuário, que será como um convidado, criando assim uma hierarquia sistêmica.
 
 **Origem:** RN2
 
@@ -68,7 +68,7 @@
 
 **Classificação:** Funcional
 
-**Descrição:** O sistema deve permitir ao usuário responsável que edite informações sobre o seu convidado.
+**Descrição:** O sistema deve permitir ao usuário responsável que edite informações sobre o seu convidado, como nome, idade, enfermidades(caso tenha) e descrição.
 
 **Origem:** RN2
 
@@ -80,7 +80,7 @@
 
 **Classificação:** Funcional
 
-**Descrição:** O sistema deverá permitir que os usuários membros de uma família vejam os dados do idoso.
+**Descrição:** O sistema deverá permitir que os usuários membros de uma família vejam os dados do idoso que foram cadastrados anteriormente, e adicionando atualizações quando ocorrerem.
 
 **Origem:** RN2
 
@@ -92,7 +92,7 @@
 
 **Classificação:** Funcional
 
-**Descrição:** Um usuário poderá criar um grupo e convidar outros usuários para esse grupo.
+**Descrição:** Um usuário poderá criar um grupo e convidar outros usuários para esse grupo, sendo como uma hierarquia familiar, onde teremos diversos papéis para cada integrante.
 
 **Origem:** RN1 e RN3
 
@@ -104,7 +104,7 @@
 
 **Classificação:** Funcional
 
-**Descrição:** Todos os usuários dentro de uma família poderão criar tarefas relacionadas ao cuidado com o idoso.
+**Descrição:** Todos os usuários dentro de uma família poderão criar tarefas relacionadas ao cuidado com o idoso e atribuir essas tarefas.
 
 **Origem:** RN4
 
@@ -116,7 +116,7 @@
 
 **Classificação:** Funcional
 
-**Descrição:** Deve ser possível definir um tipo para as tarefas que estão sendo criadas.
+**Descrição:** Deve ser possível definir um tipo para as tarefas que estão sendo criadas, como sua criticidade ou impacto.
 
 **Origem:** RN4 e RN6
 
@@ -128,7 +128,7 @@
 
 **Classificação:** Funcional
 
-**Descrição:** Todos os usuários dentro de uma família poderão visualizar tarefas relacionadas ao cuidado com o idoso.
+**Descrição:** Todos os usuários dentro de uma família poderão visualizar tarefas relacionadas ao cuidado com o idoso, contendo elas cores ou tags que indiquem sua criticidade ou impacto.
 
 **Origem:** R07 e R10
 
@@ -140,7 +140,7 @@
 
 **Classificação:** Funcional
 
-**Descrição:** O sistema deve permitir ao usuário dentro de uma família filtrar por qual tarefa ele deseja ver.
+**Descrição:** O sistema deve permitir ao usuário dentro de uma família filtrar por qual tarefa ele deseja ver, garantindo que seja por tags ou por integrante.
 
 **Origem:** R07 e R10
 
@@ -164,7 +164,7 @@
 
 **Classificação:** Funcional
 
-**Descrição:** O usuário deve ser capaz de interagir com as tarefas e determinar qual o status da tarefa.
+**Descrição:** O usuário deve ser capaz de interagir com as tarefas e determinar qual o status da tarefa, como por exemplo: Criada, Em andamento, Finalizada.
 
 **Origem:** R08
 
@@ -188,7 +188,7 @@
 
 **Classificação:** Funcional
 
-**Descrição:** O usuário deve ter a capacidade de definir suas preferências de notificação.
+**Descrição:** O usuário deve ter a capacidade de definir suas preferências de notificação, pensando em tipos de alerta e horários permitidos.
 
 **Origem:** RN11
 
@@ -200,7 +200,7 @@
 
 **Classificação:** Funcional
 
-**Descrição:** O usuário com a role de ADM poderá excluir uma tarefa.
+**Descrição:** O usuário com a role de ADM poderá excluir uma tarefa, tal como definida a hierarquia.
 
 **Origem:** RN5
 
@@ -210,7 +210,7 @@
 
 **Classificação:** Funcional
 
-**Descrição:** O sistema deve permitir ao usuario dentro de uma família poder inserir documentos.
+**Descrição:** O sistema deve permitir ao usuario dentro de uma família poder inserir documentos, sendo esses documentos em formatos especificos como pdf, png ou csv para informações descritivas.
 
 **Origem:** RN12
 
@@ -220,7 +220,7 @@
 
 **Classificação:** Funcional
 
-**Descrição:** O usuário deverá poder exportar esses documentos.
+**Descrição:** O usuário deverá poder exportar esses documentos em formatos padrões a depender do tipo de informação.
 
 **Origem:** RN12
 
