@@ -163,7 +163,6 @@ Também é comum utilizar processos automatizados que executam testes sempre que
 No caso deste projeto acadêmico, o uso dessas ferramentas pode não ser viável devido a limitações de tempo e infraestrutura. Por isso, a avaliação será feita principalmente por meio de revisão manual do código, análise do histórico de alterações no repositório e realização de testes básicos pela equipe de desenvolvimento.
 
 # Flexibilidade 
-
 Índice: Adaptabilidade 
 A adaptabilidade refere-se à capacidade do sistema de ser adaptado/transferido de forma eficaz e eficiente para outro hardware, software, ambiente operacional ou de utilização.
 
