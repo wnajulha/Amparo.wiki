@@ -11,9 +11,9 @@ Para - Objetivo
 
 ## HU 1 - Criar família
 
-**Como** Admin da família  
-**Eu quero** criar uma "família" ou grupo dentro do aplicativo  
-**Para** adicionar outros membros que possam acompanhar o idoso.
+**Como** Usuário  
+**Eu quero** criar uma "família" no sistema com ao menos um idoso e um responsável  
+**Para** organizar o cuidado do idoso de forma completa.  
 
 ## HU 2 - Cadastro do Idoso
 
