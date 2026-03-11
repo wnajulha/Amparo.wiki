@@ -1,7 +1,15 @@
 
+# Adequação funcional
+ ---
 
+# Eficiencia de desempenho 
+ ---
+# Compatibilidade
+ ---
+# Capacidade de Interação
 
-
+ ---
+# Confiabilidade
 
 
 
