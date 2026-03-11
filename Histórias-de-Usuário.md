@@ -20,7 +20,8 @@ Para - Objetivo
 **Como** Admin da família
 **Quero** Cadastrar um idoso
 **Para** Manter um registro completo de saúde, contendo dados importantes 
-         do idoso, como: nome, data de nascimento, condições médicas, alergias e contato de emergência.
+         do idoso, como: nome, data de nascimento, condições médicas, alergias
+         e contato de emergência.
 
 ## HU 2 - Definir papéis
 
