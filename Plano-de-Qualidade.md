@@ -52,6 +52,114 @@ Ferramentas/procedimentos
 
 # Capacidade de Interação
 
+## Índice: Acessibilidade  
+**Justificativa**  
+O  Amparo é utilizado por um público diverso, que inclui tanto familiares responsáveis pelo cuidado quanto o próprio idoso. Esse público pode apresentar limitações visuais, motoras ou baixo letramento digital, o que torna a acessibilidade uma característica essencial para que o sistema seja adotado e utilizado de forma correta e contínua. Uma interface inacessível pode impedir o usuário de registrar medicamentos, consultar agendas ou acessar documentos médicos, comprometendo diretamente a qualidade do cuidado prestado ao idoso.  
+
+**Metas quantitativas e critérios mensuráveis
+- Taxa de contraste entre texto e fundo de no mínimo 4,5:1 em todas as telas principais, em conformidade com WCAG 2.1 nível AA.
+- Tamanho mínimo de fonte de 16sp para textos de leitura e 14 sp para textos secundários.
+- Todos os elementos interativos devem possuir área de toque mínima de 48 x 48 dp.
+- 100% das telas principais navegáveis por leitores de tela nativos (TalkBack no Android e VoiceOver no iOS).
+- Tempo médio para conclusão de tarefas básicas inferior a 3 minutos em testes realizados com usuários do público-alvo.  
+
+**Métricas Utilizadas**  
+
+| Métrica | Descrição |
+|---|---|
+| Taxa de contraste visual | Relação de contraste entre a cor do texto e a cor de fundo |
+| Tamanho da fonte | Tamanho mínimo em sp dos textos principais e secundários em cada tela |
+| Área de toque dos elementos | Dimensão mínima dos componentes interativos em dp |
+| Cobertura por leitor de tela | Percentual de telas navegáveis via TalkBack e VoiceOver sem interrupção |
+| Tempo de conclusão de tarefa | Tempo médio gasto pelo usuário para completar ações básicas no app |
+
+**Ferramentas/Procedimentos**  
+- Auditoria de acessibilidade com Accessibility Scanner (Android) e Accessibility Inspector (iOS/Xcode).
+- Verificacao de contraste com Color Contrast Analyzer.
+- Testes manuais de navegação com TalkBack (Android) e VoiceOver (iOS) ativados, percorrendo o fluxo completo do aplicativo.
+- Testes de usabilidade com usuários reais do público-alvo, cronometrando o tempo de conclusão de tarefas básicas.
+
+## Índice: Operabilidade  
+
+**Justificativa**
+O Amparo exige que os usuários realizem ações recorrentes e de alta importância, como cadastrar medicamentos com horários específicos, registrar consultas médicas e marcar tarefas como concluídas. Uma baixa operabilidade — causada por fluxos confusos, falta de confirmação em ações destrutivas ou navegação imprevisível — pode levar a erros graves, como a exclusão acidental de uma receita médica ou o registro incorreto de uma dosagem. Garantir que o sistema seja fácil de operar reduz a chance de erros e aumenta a confiança dos familiares no cuidado do idoso.  
+
+**Metas quantitativas e critérios mensuráveis**  
+- 100% das ações destrutivas (exclusão de tarefas, documentos ou membros da família) devem exibir diálogo de confirmação antes de serem executadas.
+- Profundidade máxima de navegação de 4 telas para acessar qualquer funcionalidade principal a partir da tela inicial.
+- Taxa de erros de navegação inferior a 10% das tentativas por tarefa avaliada em testes de usabilidade.
+- Todas as ações de edição devem ser reversíveis dentro da mesma sessão de uso.  
+
+**Métricas utilizadas**
+
+| Métrica | Descrição |
+|---|---|
+| Taxa de confirmação em ações destrutivas | Percentual de ações destrutivas que exibem diálogo de confirmação antes de executar |
+| Profundidade de navegação | Número máximo de telas para acessar qualquer funcionalidade principal |
+| Taxa de erros de navegação | Percentual de tentativas em que o usuário tomou o caminho errado em testes |
+| Reversibilidade de ações | Percentual de ações editáveis que permitem desfazer dentro da sessão |  
+
+**Ferramentas/Procedimentos**  
+- Testes de usabilidade moderados com usuários reais, registrando erros de navegação e caminho percorrido por tarefa.
+- Revisão manual do mapa de telas (wireframe/protótipo) para verificar a profundidade de navegação de cada funcionalidade.
+- Testes exploratórios pela equipe de desenvolvimento para confirmar presença de confirmação em todas as ações destrutivas.
+- Ferramentas de gravação de sessão (ex.: UXCam ou Firebase Analytics) para identificar pontos de abandono e confusão.  
+
+##Índice: Proteção contra Erros do Usuário
+
+**Justificativa**  
+No contexto do Amparo, erros de preenchimento podem ter consequências diretas na saúde do idoso: um horário de medicamento registrado incorretamente, uma dosagem errada ou um documento salvo com informações equivocadas podem gerar riscos reais. O sistema deve validar entradas em tempo real, apresentar mensagens de erro claras e orientadas à correção, e salvar rascunhos automaticamente para evitar perda de dados por navegação acidental ou fechamento inesperado do aplicativo.  
+
+**Metas quantitativas e critérios mensuráveis**  
+- 100% dos campos obrigatórios dos formulários principais (cadastro de medicamento, agendamento de consulta, cadastro de tarefa) com validação em tempo real e mensagem de erro descritiva.
+- Nenhum formulário deve aceitar a submissão de dados inválidos (campo de data impossível, campo obrigatório vazio, formato incorreto).
+- Salvamento automático de rascunho a cada 30 segundos em formulários com mais de 3 campos.
+- Taxa de abandono de formulários por erros não tratados inferior a 5% nas telas de cadastro principais.  
+
+**Métricas utilizadas**
+
+| Métrica | Descrição |
+|---|---|
+| Cobertura de validação de campos | Percentual de campos obrigatórios com validação em tempo real implementada |
+| Taxa de submissões inválidas aceitas | Percentual de submissões com dados inválidos que passaram pela validação do sistema |
+| Frequência de salvamento automático | Intervalo máximo entre salvamentos automáticos de rascunho em formulários longos |
+| Taxa de abandono de formulario | Percentual de usuários que iniciam e não concluem o cadastro por erros não tratados |  
+
+**Ferramentas/Procedimentos**  
+- Testes automatizados de formulários com entradas inválidas: valores nulos, datas impossíveis, campos em branco e formatos incorretos.
+- Inspeção manual de todos os formulários para verificar presença e clareza das mensagens de erro exibidas.
+- Testes de usabilidade observando se usuários conseguem corrigir erros sem assistência externa.
+- Ferramentas de analytics (Firebase Analytics, Amplitude) para monitorar taxa de abandono por tela.  
+
+##Índice: Reconhecimento, Diagnóstico e Recuperação de Erros  
+
+**Justificativa**
+Quando um erro ocorre no Amparo — seja uma falha de conexão ao tentar salvar um documento médico, seja uma inconsistência ao carregar a agenda do idoso — o sistema precisa comunicar o problema de forma clara, indicar o que aconteceu e orientar o usuário sobre o próximo passo. Mensagens de erro técnicas ou ausência de feedback deixam o usuário sem saber se a ação foi concluída ou não, o que pode gerar duplicidade de registros, perda de dados ou simples abandono do aplicativo. Uma boa recuperação de erros é fundamental para manter a confiança da família no sistema.  
+
+**Metas quantitativas e critérios mensuráveis**  
+- 100% das mensagens de erro do sistema devem ser escritas em linguagem simples, sem códigos técnicos, e devem indicar uma ação de recuperação ao usuário.
+- Em caso de falha de conexão durante o salvamento de dados, o sistema deve reter os dados localmente e retentar o envio automaticamente quando a conexão for restabelecida, com taxa de sucesso de 100% para os dados retidos.
+- Tempo máximo de 5 segundos para exibir feedback visual ao usuário após qualquer ação que resulte em erro.
+- Taxa de sucesso de recuperação pelo próprio usuário (sem suporte externo) superior a 85% em cenários de erro simulados durante testes de usabilidade.  
+
+**Métricas utilizadas**
+
+| Métrica | Descrição |
+|---|---|
+| Clareza das mensagens de erro | Percentual de mensagens de erro em linguagem simples com orientação de recuperação |
+| Taxa de retenção de dados em falha | Percentual de dados salvos localmente e sincronizados após reconexão |
+| Tempo de exibição de feedback de erro | Tempo máximo em segundos entre a ocorrência do erro e o feedback visual ao usuário |
+| Taxa de auto-recuperação | Percentual de cenários de erro em que o usuário conseguiu se recuperar sem ajuda externa |   
+
+**Ferramentas/Procedimentos**  
+- Revisão manual de todas as mensagens de erro cadastradas no sistema, avaliando clareza e presença de orientação de recuperação.
+- Testes de simulação de falha de conexão (modo avião, interrupção de rede) para verificar retenção e reenvio de dados.
+- Testes de usabilidade com cenários de erro propositalmente induzidos, avaliando se o usuário consegue se recuperar sem instrução.
+- Monitoramento de logs de erro em tempo real durante os testes para identificar erros não tratados.
+
+
+
+
  ---
 # Confiabilidade
 
