@@ -18,9 +18,9 @@ Para - Objetivo
 ## HU 2 - Cadastro do Idoso
 
 **Como** Admin da família  
-**Quero** Cadastrar um idoso
-**Para** Manter um registro completo de saúde, contendo dados importantes 
-         do idoso, como: nome, data de nascimento, condições médicas, alergias
+**Quero** Cadastrar um idoso  
+**Para** Manter um registro completo de saúde, contendo dados importantes  
+         do idoso, como: nome, data de nascimento, condições médicas, alergias  
          e contato de emergência.
 
 ## HU 2 - Definir papéis
