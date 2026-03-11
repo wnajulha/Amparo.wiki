@@ -9,7 +9,7 @@ Para - Objetivo
 
 # Gestão de Família / Grupo
 
-## HU 1 - Criar família
+## HU 1 - Criação de família
 
 **Como** Usuário  
 **Eu quero** criar uma "família" no sistema com ao menos um idoso e um responsável  
@@ -21,7 +21,13 @@ Para - Objetivo
 **Quero** Cadastrar um idoso  
 **Para** Manter um registro completo de saúde, contendo dados importantes  
          do idoso, como: nome, data de nascimento, condições médicas, alergias  
-         e contato de emergência.
+         e contato de emergência.  
+
+## HU 3- Administrador  
+
+**Como** Criador da família  
+**Quero** Ter total controle da família dentro do sistema, podendo alterar informações e monitorar o idoso de perto  
+**Para** Acesso a todas as funções dentro da família sem precisar de configuração extra e poder delegar responsabilidades de gestão.  
 
 ## HU 3 - Definir papéis
 
