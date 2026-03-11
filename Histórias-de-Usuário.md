@@ -27,21 +27,21 @@ Para - Objetivo
 
 **Como** Criador da família  
 **Quero** Ter total controle da família dentro do sistema, podendo alterar informações e monitorar o idoso de perto  
-**Para** Acesso a todas as funções dentro da família sem precisar de configuração extra e poder delegar responsabilidades de gestão.  
+**Para** Acessar todas as funções dentro da família sem precisar de configuração extra e poder delegar responsabilidades de gestão.  
 
-## HU 3 - Definir papéis
+## HU 4 - Definir papéis
 
 **Como** Admin da família  
 **Eu quero** adicionar as funções **"Membro da Família"** e **"Idoso"** às pessoas do grupo  
 **Para** delimitar as permissões de cada integrante.
 
-## HU 4 - Permissão exclusiva de exclusão
+## HU 5 - Permissão exclusiva de exclusão
 
 **Como** Admin da família  
 **Eu quero** ter permissão exclusiva para deletar eventos (consultas, remédios, etc.)  
 **Para** garantir que apenas o administrador possa remover informações.
 
-## HU 5 - Adicionar idoso ao grupo
+## HU 6 - Adicionar idoso ao grupo
 
 **Como** Admin ou Membro da família  
 **Eu quero** adicionar o idoso à família/grupo  
