@@ -23,19 +23,19 @@ Para - Objetivo
          do idoso, como: nome, data de nascimento, condições médicas, alergias  
          e contato de emergência.
 
-## HU 2 - Definir papéis
+## HU 3 - Definir papéis
 
 **Como** Admin da família  
 **Eu quero** adicionar as funções **"Membro da Família"** e **"Idoso"** às pessoas do grupo  
 **Para** delimitar as permissões de cada integrante.
 
-## HU 3 - Permissão exclusiva de exclusão
+## HU 4 - Permissão exclusiva de exclusão
 
 **Como** Admin da família  
 **Eu quero** ter permissão exclusiva para deletar eventos (consultas, remédios, etc.)  
 **Para** garantir que apenas o administrador possa remover informações.
 
-## HU 4 - Adicionar idoso ao grupo
+## HU 5 - Adicionar idoso ao grupo
 
 **Como** Admin ou Membro da família  
 **Eu quero** adicionar o idoso à família/grupo  
