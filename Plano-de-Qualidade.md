@@ -360,18 +360,100 @@ Quando um erro ocorre no Amparo — seja uma falha de conexão ao tentar salvar 
  ---
 # Confiabilidade
 
+## Índice pretendido para os atributos de qualidade
+
+Para o projeto **Amparo**, assumimos a premissa de que "todo sistema falha". Portanto, os índices de confiabilidade foram definidos não apenas para evitar falhas, mas para garantir que o sistema lide com elas de forma inteligente, mantendo a veracidade do funcionamento e minimizando o impacto no cuidado com o idoso.
+
+| Atributo | Índice pretendido |
+|---|---|
+| Exatidão (Veracidade) | Execução correta e pontual das regras de negócio e agendamentos |
+| Tolerância a Falhas | Isolamento de erros (Degradação Graciosa) sem queda total do sistema |
+| Recuperabilidade | Retorno rápido ao funcionamento normal após um incidente crítico |
+| Monitoramento e RCA | Detecção proativa de erros antes do reporte do usuário |
+
+Esses índices foram definidos para garantir a confiança das famílias no aplicativo, assegurando que tarefas críticas (como o horário de um medicamento) não sejam perdidas devido a instabilidades técnicas.
+
+---
+
+## Atributos relevantes e justificativa
+
+### Exatidão (Veracidade de Funcionamento)
+A exatidão garante que o sistema faça exatamente o que promete. No **Amparo**, se uma tarefa crítica de medicação é agendada para as 14h, o sistema tem a responsabilidade irrevogável de processar e disparar essa notificação no horário correto. A falta de veracidade aqui impacta diretamente a saúde do idoso.
+
+### Tolerância a Falhas
+Sabendo que serviços externos ou bancos de dados podem apresentar instabilidade, o sistema deve isolar o problema. Se, por exemplo, o módulo de "Exportação de PDF" falhar, o aplicativo deve adotar a degradação graciosa: desabilitar temporariamente apenas a exportação, mantendo o painel de tarefas e a visualização de dados totalmente operacionais para a família.
+
+### Recuperabilidade
+A recuperabilidade dita o tempo e o esforço necessários para reestabelecer o serviço. Em um sistema de cuidados contínuos, longos períodos de inatividade são inaceitáveis. A arquitetura deve prever *backups* automatizados e reinicialização rápida de serviços para que o sistema volte ao estado normal o mais rápido possível.
+
+### Monitoramento e RCA (*Root Cause Analysis*)
+Para que o sistema evolua e as falhas não se repitam, é necessário observabilidade. O sistema do **Amparo** deve registrar *logs* detalhados de qualquer anomalia. Isso permite que a equipe técnica realize uma Análise de Causa Raiz (RCA) precisa, corrigindo o problema de forma definitiva.
+
+---
+
+## Metas quantitativas
+
+Para garantir a qualidade relacionada à confiabilidade, foram definidas as seguintes metas mensuráveis:
+
+| Atributo | Meta quantitativa |
+|---|---|
+| Exatidão (Veracidade) | 100% de precisão no disparo de notificações de tarefas de alta criticidade |
+| Tolerância a Falhas | Taxa de erros não tratados (*Crash Free Sessions* no mobile) superior a 99% |
+| Recuperabilidade | MTTR (*Mean Time To Recovery* - Tempo Médio de Recuperação) inferior a 1 hora |
+| Monitoramento e RCA | 100% das falhas de sistema (*Status 500*) registradas em ferramentas de observabilidade |
 
 
 
 
 
+ ---
+# Segurança
 
- # Segurança
- --- 
-Segurança na aplicação é seguir os pilares como seu foco, integridade, disponibilidade e confidenciabilidade.   
-Nosso sistema busca seguir esses pilares, garantindo que o acesso seja sempre íntegro e confidencial para cada usuário logado, tendo acesso somente as suas informações.    
-Disponibilidade para que as informações estejam sempre disponíveis para os integrantes do grupo familiar acessarem, e venham a inserir novas informações.   
-Garantir a integridade dos dados que serão inseridos e exportados, com limitações por usuários, o que cada usuário tem acesso para inserir e exportar, desde relatórios médicos a receitas de remédio.   
+## Índice pretendido para os atributos de qualidade
+
+Para o nosso projeto **Amparo**, foram definidos índices de segurança para garantir a proteção rigorosa das informações familiares e médicas, adotando os pilares da tríade CIA (Confidencialidade, Integridade e Disponibilidade) e a infraestrutura de RBAC (*Role-Based Access Control*).
+
+| Atributo | Índice pretendido |
+|---|---|
+| Confidencialidade | Acesso restrito estritamente aos dados da própria família e garantindo o acesso integro |
+| Integridade | Bloqueio total contra alterações indevidas de dados sensíveis ou falta de permissionamento |
+| Disponibilidade | Sistema e dados acessíveis sempre que requisitados pelos familiares |
+| Controle de Acesso (RBAC) | Segmentação rigorosa de permissões por papéis (ADM, Cuidador, Leitor) |
+
+Esses índices foram definidos considerando a criticidade dos dados manipulados pelo sistema, como relatórios médicos e rotinas de saúde dos idosos, exigindo máxima proteção e segmentação.
+
+---
+
+## Atributos relevantes e justificativa
+
+### Confidencialidade
+A confidencialidade garante que cada usuário logado tenha acesso exclusivo apenas às informações pertinentes ao seu grupo familiar. No contexto do **Amparo**, vazar a rotina ou os dados de saúde de um idoso para terceiros é uma violação crítica, logo, o acesso não autorizado deve ser bloqueado em nível de rede e aplicação.
+
+### Integridade
+A integridade assegura que os dados não sofram alterações indesejadas ou não autorizadas. Como o sistema gerencia receitas de remédios, agendamentos de tarefas e relatórios médicos, é vital garantir que apenas usuários com a devida autorização (como o Administrador ou Cuidador principal) possam inserir ou modificar essas informações.
+
+### Disponibilidade
+A disponibilidade garante que o sistema esteja operante para que os integrantes do grupo familiar possam acessar informações cruciais a qualquer momento. Em emergências médicas ou consultas, o histórico do idoso precisa estar prontamente disponível para exportação ou leitura.
+
+### Controle de Acesso (RBAC)
+Pensando na segurança como infraestrutura, o RBAC é o pilar que sustenta quem pode fazer o quê no sistema. No **Amparo**, a hierarquia familiar dita as ações: um "Leitor" pode apenas ver as tarefas, enquanto um "ADM" gerencia toda a estrutura. Isso mitiga falhas humanas e ataques cibernéticos limitando o raio de ação de qualquer credencial comprometida.
+
+---
+
+## Metas quantitativas
+
+Para garantir a qualidade relacionada à segurança, foram definidas as seguintes metas mensuráveis:
+
+| Atributo | Meta quantitativa |
+|---|---|
+| Confidencialidade | 100% dos *endpoints* da API protegidos por autenticação via Token |
+| Integridade | baixa de perda ou alteração de histórico médico sem trilha de auditoria (logs) |
+| Disponibilidade | *Uptime* (tempo de atividade) do sistema de 99% ao mês utilizando de balanceamento |
+| Controle de Acesso (RBAC) | 100% das requisições de escrita/deleção validadas por *middlewares* de controle de papéis |
+
+
+<br>
+<br>  
 
 # Manutenibilidade
 
