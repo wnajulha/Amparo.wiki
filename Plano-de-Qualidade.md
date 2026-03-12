@@ -1,6 +1,109 @@
 
-# Adequação funcional
+# Adequação Funcional
 
+## Índice: Completude Funcional
+
+**Definição**
+
+Refere-se à capacidade do sistema de atender e sanar as necessidades do usuário, abrangendo todas as tarefas especificadas e objetivos definidos nos requisitos do sistema.
+
+**Justificativa**
+
+É importante que o sistema funcione de forma que deixe o usuário satisfeito e atinja suas expectativas. Dessa forma, o sistema pode aumentar a adesão de usuários e agregar valor ao serviço oferecido.
+
+**Metas Quantitativas**
+
+- Pelo menos **95% das funcionalidades especificadas nos requisitos** devem estar implementadas e funcionando.
+- Pelo menos **90% dos usuários devem conseguir completar as tarefas principais sem erros**.
+- **100% dos documentos importados no aplicativo devem permanecer armazenados corretamente**.
+
+**Métricas Utilizadas**
+
+- Taxa de sucesso no envio de notificações enquanto o aplicativo estiver em segundo plano.
+- Percentual de atividades que os usuários conseguem realizar no sistema.
+- Taxa de sucesso no armazenamento e recuperação de documentos no aplicativo.
+
+**Ferramentas / Procedimentos**
+
+- Testes automatizados  
+- Testes manuais  
+- Análise de logs do sistema  
+- Ferramentas de analytics  
+- Testes de carga  
+- Monitoramento da aplicação  
+
+
+---
+
+## Índice: Correção Funcional
+
+**Definição**
+
+Refere-se à capacidade do sistema de fornecer resultados corretos e precisos ao executar suas funcionalidades, garantindo que os resultados apresentados sejam confiáveis quando o sistema é utilizado pelos usuários previstos.
+
+**Justificativa**
+
+Garantir a correção funcional é essencial para que o sistema forneça informações confiáveis aos usuários, especialmente considerando que o público-alvo são idosos que dependem da precisão das informações para gerenciar suas atividades.  
+Erros nas funcionalidades podem causar confusão, perda de confiança no sistema e comprometer a experiência do usuário.
+
+**Metas Quantitativas**
+
+- Pelo menos **95% das funcionalidades do sistema devem retornar resultados corretos durante os testes funcionais**.
+- Pelo menos **98% das operações realizadas no sistema devem executar sem erros de processamento**.
+- O sistema deve apresentar **menos de 3% de falhas funcionais identificadas durante testes de uso**.
+- Pelo menos **95% dos cenários de teste definidos devem ser executados com sucesso**.
+
+**Métricas Utilizadas**
+
+- Percentual de funcionalidades que retornam resultados corretos durante os testes.
+- Número de erros encontrados durante a execução das funcionalidades.
+- Taxa de sucesso na execução dos cenários de teste.
+- Quantidade de bugs funcionais identificados durante o processo de testes.
+- Percentual de operações concluídas corretamente no sistema.
+
+**Ferramentas / Procedimentos**
+
+- Execução de testes funcionais manuais para validação das funcionalidades do sistema.
+- Utilização de testes automatizados para validar regras de negócio críticas.
+- Criação e execução de cenários de teste baseados nos requisitos do sistema.
+- Registro e acompanhamento de falhas em ferramentas de controle de bugs.
+- Revisão das funcionalidades implementadas em relação aos requisitos definidos.
+
+
+---
+
+## Índice: Adequação Funcional
+
+**Definição**
+
+Refere-se ao grau em que as funcionalidades do sistema facilitam a realização de tarefas e objetivos específicos pelos usuários.
+
+**Justificativa**
+
+Garantir a adequação funcional é importante para que o sistema ofereça funcionalidades realmente úteis para os usuários idosos, permitindo que eles realizem suas atividades de maneira simples e eficiente.
+
+**Metas Quantitativas**
+
+- Pelo menos **90% das tarefas principais do sistema devem poder ser realizadas com até 3 interações do usuário**.
+- Pelo menos **90% dos usuários devem conseguir realizar as atividades principais do sistema sem necessidade de assistência**.
+- Pelo menos **95% das funcionalidades implementadas devem estar diretamente relacionadas às necessidades identificadas nos requisitos do sistema**.
+- O sistema deve permitir que **95% das tarefas principais sejam concluídas sem erros operacionais**.
+
+**Métricas Utilizadas**
+
+- Número médio de interações necessárias para completar tarefas principais.
+- Taxa de sucesso dos usuários ao executar atividades no sistema.
+- Percentual de funcionalidades relacionadas diretamente aos requisitos levantados.
+- Taxa de conclusão de tarefas sem erro.
+- Tempo médio necessário para executar as funcionalidades principais.
+
+**Ferramentas / Procedimentos**
+
+- Realização de testes de usabilidade com usuários para validar se as funcionalidades ajudam na execução das tarefas.
+- Criação de cenários de uso representando atividades reais dos usuários.
+- Avaliação da quantidade de interações necessárias para executar cada funcionalidade.
+- Coleta de feedback dos usuários durante testes de utilização do sistema.
+- Análise dos requisitos do sistema para garantir que as funcionalidades implementadas correspondam às necessidades definidas.
 ----
 
 # Eficiência de Desempenho
