@@ -1,9 +1,103 @@
 
 # Adequação funcional
- ---
 
-# Eficiencia de desempenho 
- ---
+----
+
+# Eficiência de Desempenho
+
+## Índice: Comportamento Temporal
+
+### Justificativa
+O comportamento temporal refere-se ao tempo de resposta e processamento do sistema ao executar suas funcionalidades. No contexto do Amparo, essa característica é importante porque os usuários precisam acessar rapidamente informações críticas, como horários de medicamentos, consultas médicas e tarefas diárias do idoso. Atrasos no carregamento da agenda, no registro de medicamentos ou na exibição de notificações podem comprometer a experiência de uso e até gerar falhas no acompanhamento da rotina do idoso.
+
+Garantir tempos de resposta baixos contribui para que o sistema seja percebido como confiável e eficiente, permitindo que familiares registrem e consultem informações importantes de forma rápida e sem frustração.
+
+### Metas quantitativas ou critérios mensuráveis
+
+Tempo máximo de 2 segundos para carregamento da agenda do idoso.  
+Tempo máximo de 1 segundo para abertura de telas principais do aplicativo.  
+Tempo máximo de 2 segundos para registro ou atualização de tarefas e medicamentos.  
+Tempo máximo de 5 segundos para sincronização de dados com o servidor em condições normais de rede.
+
+### Métricas utilizadas
+
+Métrica                              | Descrição
+------------------------------------ | -----------------------------------------------------------------------
+Tempo médio de resposta da API       | Tempo médio necessário para o servidor responder às requisições do aplicativo
+Tempo de carregamento de telas       | Tempo necessário para abrir telas principais do sistema
+Tempo de sincronização de dados      | Tempo necessário para salvar ou recuperar dados do servidor
+Tempo de execução de operações       | Tempo para registrar tarefas, consultas ou medicamentos
+
+### Ferramentas/Procedimentos
+
+Testes de desempenho da API utilizando ferramentas como Postman, K6 ou Apache JMeter.  
+Monitoramento de tempo de resposta das requisições durante testes de uso do aplicativo.  
+Testes manuais e automatizados para medir tempo de carregamento das telas principais.  
+Monitoramento de logs do backend para identificar requisições com tempo de resposta elevado.
+
+---
+
+## Índice: Utilização de Recursos
+
+### Justificativa
+A utilização de recursos refere-se à quantidade de recursos computacionais que o sistema consome durante sua execução, como memória, CPU e rede. Como o Amparo será utilizado em dispositivos móveis com diferentes níveis de capacidade de hardware, é essencial que o aplicativo utilize esses recursos de forma eficiente.
+
+Um consumo excessivo de memória ou processamento pode causar lentidão no dispositivo, aumento no consumo de bateria ou até o fechamento automático do aplicativo pelo sistema operacional. Garantir uma boa utilização de recursos contribui para uma experiência de uso estável, permitindo que o aplicativo funcione corretamente mesmo em dispositivos mais simples.
+
+### Metas quantitativas ou critérios mensuráveis
+
+Consumo médio de memória do aplicativo inferior a 200 MB durante uso normal.  
+Uso médio de CPU inferior a 40% durante operações comuns do aplicativo.  
+Consumo de bateria reduzido, sem impacto perceptível após 30 minutos de uso contínuo.  
+Uso de rede otimizado, evitando requisições redundantes ou excessivas ao servidor.
+
+### Métricas utilizadas
+
+Métrica                         | Descrição
+------------------------------- | -------------------------------------------------------------------
+Consumo médio de memória        | Quantidade média de memória utilizada pelo aplicativo durante o uso
+Uso de CPU                      | Percentual médio de utilização do processador durante a execução
+Consumo de bateria              | Impacto estimado do aplicativo no consumo de bateria do dispositivo
+Uso de rede                     | Volume de dados transmitidos entre aplicativo e servidor
+
+### Ferramentas/Procedimentos
+
+Monitoramento de desempenho com ferramentas de profiling do Android Studio e Xcode Instruments.  
+Testes de uso contínuo do aplicativo para avaliar consumo de memória e CPU.  
+Análise do consumo de rede utilizando ferramentas de inspeção de tráfego.  
+Monitoramento do impacto do aplicativo na bateria durante testes prolongados.
+
+---
+
+## Índice: Capacidade
+
+### Justificativa
+A capacidade refere-se à habilidade do sistema de suportar diferentes volumes de uso e crescimento no número de usuários ou dados armazenados. No caso do Amparo, o sistema pode ser utilizado por diversas famílias simultaneamente, armazenando informações como agendas médicas, documentos, tarefas e histórico de medicamentos.
+
+Com o crescimento do número de usuários e do volume de dados armazenados, é importante que o sistema continue funcionando de forma estável e sem degradação significativa de desempenho. Garantir capacidade adequada evita lentidão, falhas de sincronização e indisponibilidade do sistema.
+
+### Metas quantitativas ou critérios mensuráveis
+
+Suportar pelo menos 1000 usuários ativos simultaneamente sem degradação significativa de desempenho.  
+Tempo de resposta médio da API inferior a 2 segundos mesmo sob carga elevada.  
+Capacidade de armazenamento crescente sem perda de desempenho perceptível para o usuário.  
+Taxa de sucesso superior a 99% nas requisições realizadas ao servidor.
+
+### Métricas utilizadas
+
+Métrica                              | Descrição
+------------------------------------ | -------------------------------------------------------------------------
+Número de usuários simultâneos       | Quantidade de usuários que utilizam o sistema ao mesmo tempo
+Tempo de resposta sob carga          | Tempo médio de resposta da API durante testes de carga
+Taxa de sucesso das requisições      | Percentual de requisições processadas com sucesso pelo servidor
+Volume de dados armazenados          | Quantidade de dados mantidos no sistema sem degradação de desempenho
+
+### Ferramentas/Procedimentos
+
+Testes de carga utilizando ferramentas como Apache JMeter ou K6 para simular múltiplos usuários simultâneos.  
+Monitoramento de desempenho do servidor durante testes de estresse.  
+Análise de logs do sistema para identificar falhas ou requisições não concluídas.  
+Monitoramento da infraestrutura com ferramentas de observabilidade como Grafana ou Datadog.
 
 
 # Compatibilidade
