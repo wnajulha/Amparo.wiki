@@ -10,7 +10,6 @@
 <hr class="border-border-200 border-t-0.5 my-3 mx-1.5">
 <h2 class="text-text-100 mt-3 -mb-1 text-[1.125rem] font-bold">Tabela FMEA — Sistema Amparo</h2>
 <div class="overflow-x-auto w-full px-2 mb-6">
-# 📊 Tabela FMEA – Sistema Amparo
 
 | ID | Função do Sistema | Modo de Falha | Efeito da Falha | Causa Potencial | Referência | S | O | D | RPN | Ação de Controle Proposta |
 |----|------------------|--------------|----------------|----------------|------------|---|---|---|-----|---------------------------|
