@@ -90,26 +90,26 @@ Esta página documenta a Matriz de Rastreabilidade do projeto Amparo, correlacio
 ## 3. Definição dos Índices
 
 ### Requisitos (R#)
-*   **RF1:** Cadastrar Usuário
-*   **RF2:** Realizar Login
-*   **RF3:** Excluir Conta
-*   **RF4:** Atualizar Dados do Perfil
-*   **RF5:** Cadastrar idoso
-*   **RF6:** Editar os dados do idoso
-*   **RF7:** Visualizar dados do idosos
-*   **RF8:** Criar uma Família
-*   **RF9:** Criar Tarefas
-*   **RF10:** Definir Tipos de Tarefas
-*   **RF11:** Visualizar Tarefas
-*   **RF12:** Filtrar Visualização por Tarefa
-*   **RF13:** Definir Responsável pela Tarefa
-*   **RF14:** Alterar Status de uma Tarefa
-*   **RF15:** Notificar Tarefa
-*   **RF16:** Configurar Notificações
-*   **RF17:** Excluir Tarefa
-*   **RF18:** Importar documentos
-*   **RF19:** Exportar documentos
-*   **RF20:** Visualizar documentos
+*   **R1:** Cadastrar Usuário
+*   **R2:** Realizar Login
+*   **R3:** Excluir Conta
+*   **R4:** Atualizar Dados do Perfil
+*   **R5:** Cadastrar idoso
+*   **R6:** Editar os dados do idoso
+*   **R7:** Visualizar dados do idosos
+*   **R8:** Criar uma Família
+*   **R9:** Criar Tarefas
+*   **R10:** Definir Tipos de Tarefas
+*   **R11:** Visualizar Tarefas
+*   **R12:** Filtrar Visualização por Tarefa
+*   **R13:** Definir Responsável pela Tarefa
+*   **R14:** Alterar Status de uma Tarefa
+*   **R15:** Notificar Tarefa
+*   **R16:** Configurar Notificações
+*   **R17:** Excluir Tarefa
+*   **R18:** Importar documentos
+*   **R19:** Exportar documentos
+*   **R20:** Visualizar documentos
 
 ### Modos de Falha (F#) - lembrar de adicionar os modos de falha aqui
 
@@ -117,7 +117,7 @@ Esta página documenta a Matriz de Rastreabilidade do projeto Amparo, correlacio
 
 ## 4. Detalhamento dos Testes
 
-### Testes de Aceite (T1 - T15)
+### Testes de Aceite (T1 - T20)
 1.  **T1:** 
 2.  **T2:** 
 3.  **T3:**
@@ -125,7 +125,7 @@ Esta página documenta a Matriz de Rastreabilidade do projeto Amparo, correlacio
 5.  **T5:** 
 
 
-### Testes de Controle de Falha (TF1 - TF15)
+### Testes de Controle de Falha (TF1 - TF#)
 1.  **TF1:** 
 2.  **TF2:** 
 3.  **TF3:** 
