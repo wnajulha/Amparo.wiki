@@ -74,3 +74,28 @@
 - **Descrição:** Validar que arquivo exportado mantém integridade.
 - **Modo de falha relacionado:** F8
 - **Referência:** RF19, RNF13
+
+## Teste 16 - Verificação de formato no download
+- **Descrição:** Validar que o arquivo exportado é gerado no formato correto e sem perda de dados.
+- **Modo de falha relacionado: ** F8
+- **Referência:** RF19, RNF 13
+
+## Teste 17 - Imutabilidade do histórico
+- **Descrição:** Verificar que registros do histórico de tarefas não podem ser editados ou excluídos após gravação.
+- **Modo de falha relacionado: ** F9
+- **Referência:** R10, RNF06
+
+## Teste 18 - Integridade do histórico
+- **Descrição:** Validar que todas as alterações de tarefas são registradas corretamente no histórico.
+- **Modo de falha relacionado: ** F9
+- **Referência:** R10, RNF06
+
+## Teste 19 - Validação de formato no upload
+- **Descrição:** Verificar que o sistema rejeita arquivos em formatos não suportados como .docx e .mp4.
+- **Modo de falha relacionado: ** F10
+- **Referência:** RF18, R12, RNF12
+
+## Teste 20 - Validação de tipo MIME no backend
+- **Descrição:** Validar que a verificação de formato do arquivo é feita no backend e não apenas no frontend.
+- **Modo de falha relacionado: ** F10
+- **Referência:** RF18, R12, RNF12
