@@ -81,20 +81,24 @@ Esta página documenta a Matriz de Rastreabilidade do projeto Amparo, correlacio
 
 ### Testes de Aceite (T1 - T35)
 
-- **T1:** Verificar cadastro de usuário com dados válidos  
-- **T2:** Verificar login com credenciais corretas  
-- **T3:** Verificar exclusão de conta  
-- **T4:** Verificar atualização de dados do perfil  
-- **T5:** Verificar cadastro de idoso  
+. Usuário / Autenticação
+
+- **T1:** Cadastrar usuário com nome, email válido e senha ≥ 8 caracteres  
+- **T2:** Impedir cadastro com email já existente 
+- **T3:** Realizar login com email e senha corretos
+- **T4:** Bloquear login com senha incorreta após 3 tentativas 
+- **T5:** Excluir conta autenticada com confirmação por senha  
 
 ---
 
 ### Testes de Controle de Falha (TF1 - TF35)
 
-- **TF1:** Testar cadastro de medicamento sem campos obrigatórios  
-- **TF2:** Testar falha no disparo de notificações  
-- **TF3:** Testar acesso sem autenticação  
-- **TF4:** Testar erro na geração de recorrência  
-- **TF5:** Testar falha na atualização automática de status  
+. Alto risco
+
+- **TF1:** Tentar salvar medicamento sem nome → sistema deve bloquear  
+- **TF2:** Tentar salvar medicamento sem horário → erro exibido
+- **TF3:** Criar tarefa com notificação ativa e verificar se não dispara  
+- **TF4:** Simular falha no serviço de notificação 
+- **TF5:** Acessar sistema sem login → redirecionamento obrigatório
 
 ---
