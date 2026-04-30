@@ -24,3 +24,28 @@
 - **Descrição:** Garantir que rotas protegidas não sejam acessadas sem login.
 - **Modo de falha relacionado:** F3
 - **Referência:** RF2, RNF01
+
+## Teste 6 – Acesso com autenticação válida
+* **Descrição:** Validar que usuário autenticado acessa corretamente o sistema.
+* **Modo de falha relacionado:** F3
+* **Referência:** RF2, RNF01
+
+## Teste 7 – Geração de recorrência
+* **Descrição:** Verificar criação automática de tarefas recorrentes.
+* **Modo de falha relacionado:** F4
+* **Referência:** RF9, RNF05
+
+## Teste 8 – Frequência da recorrência
+* **Descrição:** Validar se periodicidade (diária/semanal) está correta.
+* **Modo de falha relacionado:** F4
+* **Referência:** RF9
+
+## Teste 9 – Atualização automática de status
+* **Descrição:** Verificar mudança automática para "Atrasada" ou "Perdida".
+* **Modo de falha relacionado:** F5
+* **Referência:** RF14
+
+## Teste 10 – Persistência do status
+* **Descrição:** Validar se status atualizado permanece salvo.
+* **Modo de falha relacionado:** F5
+* **Referência:** RF14
