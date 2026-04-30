@@ -91,11 +91,11 @@ Esta página documenta a Matriz de Rastreabilidade do projeto Amparo, correlacio
 
 . Perfil
 
--**T6:** Atualizar nome do usuário e persistir alteração
--**T7:** Atualizar email com formato válido
--**T8:** Impedir atualização com email inválido
--**T9:** Alterar senha informando senha atual correta
--**T10:** Impedir alteração de senha com senha atual incorreta
+- **T6:** Atualizar nome do usuário e persistir alteração
+- **T7:** Atualizar email com formato válido
+- **T8:** Impedir atualização com email inválido
+- **T9:** Alterar senha informando senha atual correta
+- **T10:** Impedir alteração de senha com senha atual incorreta
 
 ---
 
