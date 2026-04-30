@@ -20,14 +20,14 @@ Esta página documenta a Matriz de Rastreabilidade do projeto Amparo, correlacio
 | Teste | R1 | R2 | R3 | R4 | R5 | R6 | R7 | R8 | R9 | R10 | R11 | R12 | R13 | R14 | R15 | R16 | R17 | R18 | R19 | R20 | F1 | F2 | F3 | F4 | F5 | F6 | F7 | F8 | F9 | F10 |
 |------|----|----|----|----|----|----|----|----|----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|----|----|----|----|----|----|----|----|----|-----|
 | T1   | P  | -  | -  | -  | -  | -  | -  | -  | -  | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -  | -  | -  | -  | -  | -  | -  | -  | -  | -   |
-| T2   | -  | C  | -  | -  | -  | -  | -  | -  | -  | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -  | -  | -  | -  | -  | -  | -  | -  | -  | -   |
-| T3   | -  | -  | A  | -  | -  | -  | -  | -  | -  | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -  | -  | -  | -  | -  | -  | -  | -  | -  | -   |
-| T4   | -  | -  | -  | I  | -  | -  | -  | -  | -  | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -  | -  | -  | -  | -  | -  | -  | -  | -  | -   |
+| T2   | -  | P  | -  | -  | -  | -  | -  | -  | -  | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -  | -  | -  | -  | -  | -  | -  | -  | -  | -   |
+| T3   | -  | -  | P  | -  | -  | -  | -  | -  | -  | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -  | -  | -  | -  | -  | -  | -  | -  | -  | -   |
+| T4   | -  | -  | -  | P  | -  | -  | -  | -  | -  | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -  | -  | -  | -  | -  | -  | -  | -  | -  | -   |
 | T5   | -  | -  | -  | -  | P  | -  | -  | -  | -  | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -  | -  | -  | -  | -  | -  | -  | -  | -  | -   |
-| TF1  | -  | -  | -  | -  | -  | -  | -  | -  | -  | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | A  | -  | -  | -  | -  | -  | -  | -  | -  | -   |
-| TF2  | -  | -  | -  | -  | -  | -  | -  | -  | -  | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -  | R  | -  | -  | -  | -  | -  | -  | -  | -   |
-| TF3  | -  | -  | -  | -  | -  | -  | -  | -  | -  | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -  | -  | A  | -  | -  | -  | -  | -  | -  | -   |
-| TF4  | -  | -  | -  | -  | -  | -  | -  | -  | -  | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -  | -  | -  | C  | -  | -  | -  | -  | -  | -   |
+| TF1  | -  | -  | -  | -  | -  | -  | -  | -  | -  | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | P  | -  | -  | -  | -  | -  | -  | -  | -  | -   |
+| TF2  | -  | -  | -  | -  | -  | -  | -  | -  | -  | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -  | P  | -  | -  | -  | -  | -  | -  | -  | -   |
+| TF3  | -  | -  | -  | -  | -  | -  | -  | -  | -  | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -  | -  | P  | -  | -  | -  | -  | -  | -  | -   |
+| TF4  | -  | -  | -  | -  | -  | -  | -  | -  | -  | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -  | -  | -  | P  | -  | -  | -  | -  | -  | -   |
 | TF5  | -  | -  | -  | -  | -  | -  | -  | -  | -  | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -  | -  | -  | -  | P  | -  | -  | -  | -  | -   |
 ---
 
@@ -59,20 +59,42 @@ Esta página documenta a Matriz de Rastreabilidade do projeto Amparo, correlacio
 ---
 
 ### Modos de Falha (F#)
- 
+
+**🔴 Alto risco:**
+- F1: Medicamento sem campos obrigatórios (RPN = 216)  
+- F2: Notificação não disparada (RPN = 192)  
+- F3: Acesso sem autenticação (RPN = 180)  
+- F4: Recorrência não gerada (RPN = 135)  
+- F5: Status não atualizado automaticamente (RPN = 128)  
+- F6: Tarefa salva sem responsável (RPN = 112)  
+- F7: Exclusão indevida por membro comum (RPN = 105)  
+- F8: Exportação com dados corrompidos (RPN = 105)  
+
+**🟡 Médio risco:**
+- F9: Histórico mutável (RPN = 96)  
+- F10: Upload de formato inválido aceito (RPN = 80)  
+
 
 ---
 
 ## 4. Detalhamento dos Testes
 
-### Testes de Aceite (T1 - T5)
+### Testes de Aceite (T1 - T35)
 
-
+- **T1:** Verificar cadastro de usuário com dados válidos  
+- **T2:** Verificar login com credenciais corretas  
+- **T3:** Verificar exclusão de conta  
+- **T4:** Verificar atualização de dados do perfil  
+- **T5:** Verificar cadastro de idoso  
 
 ---
 
-### Testes de Controle de Falha (TF1 - TF5)
+### Testes de Controle de Falha (TF1 - TF35)
 
- 
+- **TF1:** Testar cadastro de medicamento sem campos obrigatórios  
+- **TF2:** Testar falha no disparo de notificações  
+- **TF3:** Testar acesso sem autenticação  
+- **TF4:** Testar erro na geração de recorrência  
+- **TF5:** Testar falha na atualização automática de status  
 
 ---
