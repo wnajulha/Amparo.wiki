@@ -88,13 +88,14 @@ Esta página documenta a Matriz de Rastreabilidade do projeto Amparo, correlacio
 - **T3:** Realizar login com email e senha corretos
 - **T4:** Bloquear login com senha incorreta após 3 tentativas 
 - **T5:** Excluir conta autenticada com confirmação por senha  
+
 . Perfil
 
-T6: Atualizar nome do usuário e persistir alteração
-T7: Atualizar email com formato válido
-T8: Impedir atualização com email inválido
-T9: Alterar senha informando senha atual correta
-T10: Impedir alteração de senha com senha atual incorreta
+-**T6:** Atualizar nome do usuário e persistir alteração
+-**T7:** Atualizar email com formato válido
+-**T8:** Impedir atualização com email inválido
+-**T9:** Alterar senha informando senha atual correta
+-**T10:** Impedir alteração de senha com senha atual incorreta
 
 ---
 
@@ -107,5 +108,10 @@ T10: Impedir alteração de senha com senha atual incorreta
 - **TF3:** Criar tarefa com notificação ativa e verificar se não dispara  
 - **TF4:** Simular falha no serviço de notificação 
 - **TF5:** Acessar sistema sem login → redirecionamento obrigatório
+- **TF6:** Acessar endpoint protegido sem token
+- **TF7:** Criar tarefa recorrente e verificar ausência de repetições
+- **TF8:** Validar geração automática de recorrência diária
+- **TF9:** Concluir tarefa e verificar se status não atualiza
+- **TF10:** Atualizar status sem persistência no banco
 
 ---
