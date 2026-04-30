@@ -49,3 +49,28 @@
 * **Descrição:** Validar se status atualizado permanece salvo.
 * **Modo de falha relacionado:** F5
 * **Referência:** RF14
+
+## Teste 11 – Validação de responsável
+- **Descrição:** Garantir que tarefas não sejam criadas sem responsável.
+- **Modo de falha relacionado:** F6
+- **Referência:** RF9, RF13
+
+## Teste 12 – Atribuição correta de responsável
+- **Descrição:** Validar associação correta do responsável à tarefa.
+- **Modo de falha relacionado:** F6
+- **Referência:** RF13
+
+## Teste 13 – Exclusão por administrador
+- **Descrição:** Verificar que admin consegue excluir tarefas.
+- **Modo de falha relacionado:** F7
+- **Referência:** RF17, RNF03
+
+## Teste 14 – Bloqueio de exclusão indevida
+- **Descrição:** Garantir que membro comum não exclua tarefas.
+- **Modo de falha relacionado:** F7
+- **Referência:** RF17, RNF03
+
+## Teste 15 – Exportação de documentos
+- **Descrição:** Validar que arquivo exportado mantém integridade.
+- **Modo de falha relacionado:** F8
+- **Referência:** RF19, RNF13
