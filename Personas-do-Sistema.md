@@ -4,7 +4,7 @@ As personas são os tipos de usuário do sistmea, ou seja os tipos de perfis que
 
 ---
 
-## 👴 Idoso
+## Idoso
 Usuário assistido pelo grupo familiar. É o sujeito central do cuidado e 
 destinatário de todas as tarefas e compromissos registrados no sistema.
 
@@ -14,7 +14,7 @@ destinatário de todas as tarefas e compromissos registrados no sistema.
 
 ---
 
-## 👤 Membro da Família
+## Membro da Família
 Familiar ou cuidador que integra o grupo. Participa ativamente da rotina 
 de cuidados do idoso, podendo criar e acompanhar tarefas. Não tem capacidade de alterar tarefas criadas por outros membros, nem realizar ações críticas, como deleções de atividade
 
@@ -27,7 +27,7 @@ de cuidados do idoso, podendo criar e acompanhar tarefas. Não tem capacidade de
 
 ---
 
-## ✅ Responsável
+## Responsável
 Membro da família que foi atribuído à execução de uma tarefa específica. 
 Não é um papel fixo qualquer Membro pode se tornar Responsável ao ser 
 vinculado a uma tarefa.
@@ -39,7 +39,7 @@ vinculado a uma tarefa.
 
 ---
 
-## 🛡️ Admin
+## Admin
 Membro com permissões elevadas dentro do grupo familiar.  
 O papel é atribuído ao criador da família no sistema.
 
