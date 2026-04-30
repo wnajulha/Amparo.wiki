@@ -97,6 +97,14 @@ Esta página documenta a Matriz de Rastreabilidade do projeto Amparo, correlacio
 - **T9:** Alterar senha informando senha atual correta
 - **T10:** Impedir alteração de senha com senha atual incorreta
 
+. Idoso
+
+- **T11:** Cadastrar idoso com nome, data de nascimento e contato
+- **T12:** Impedir cadastro de idoso com campos obrigatórios vazios
+- **T13:** Editar dados do idoso (nome e telefone)
+- **T14:** Visualizar lista de idosos cadastrados
+- **T15:** Visualizar detalhes completos de um idoso
+
 ---
 
 ### Testes de Controle de Falha (TF1 - TF35)
@@ -113,5 +121,10 @@ Esta página documenta a Matriz de Rastreabilidade do projeto Amparo, correlacio
 - **TF8:** Validar geração automática de recorrência diária
 - **TF9:** Concluir tarefa e verificar se status não atualiza
 - **TF10:** Atualizar status sem persistência no banco
+- **TF11:** Criar tarefa sem responsável → deve falhar
+- **TF12:** Remover responsável e salvar tarefa
+- **TF13:** Usuário comum tentar excluir tarefa de outro
+- **TF14:** Usuário sem permissão tentar excluir conta alheia
+- **TF15:** Exportar documento e verificar corrupção do arquivo
 
 ---
