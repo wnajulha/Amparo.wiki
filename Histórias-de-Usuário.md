@@ -1,5 +1,7 @@
 # Histórias de Usuário 
 
+## Para essas histórias de usuários serão utilizadas como referência, as personas que estão declaradas na página de Wiki https://github.com/wnajulha/Amparo/wiki/Personas-do-Sistema
+
 ## Estrutura Padrão
 Como - Personal/Perfil ("Como um idoso....")
 Quero  - Funcionalidade
