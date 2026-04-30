@@ -1,15 +1,13 @@
-<html>
-<body>
-<!--StartFragment--><p class="font-claude-response-body break-words whitespace-normal leading-[1.7]"><strong>Escala de pontuação:</strong></p>
-<ul class="[li_&amp;]:mb-0 [li_&amp;]:mt-1 [li_&amp;]:gap-1 [&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-disc flex flex-col gap-1 pl-8 mb-3">
-<li class="whitespace-normal break-words pl-2"><strong>Severidade (S):</strong> 1 (sem impacto) → 10 (catastrófico para o usuário)</li>
-<li class="whitespace-normal break-words pl-2"><strong>Ocorrência (O):</strong> 1 (extremamente improvável) → 10 (praticamente certo)</li>
-<li class="whitespace-normal break-words pl-2"><strong>Detecção (D):</strong> 1 (falha facilmente detectável) → 10 (impossível de detectar antes de afetar o usuário)</li>
-<li class="whitespace-normal break-words pl-2"><strong>RPN = S × O × D</strong> — quanto maior, maior a prioridade de ação</li>
-</ul>
-<hr class="border-border-200 border-t-0.5 my-3 mx-1.5">
-<h2 class="text-text-100 mt-3 -mb-1 text-[1.125rem] font-bold">Tabela FMEA — Sistema Amparo</h2>
-<div class="overflow-x-auto w-full px-2 mb-6">
+### **Escala de pontuação:**
+
+- **Severidade (S):** 1 (sem impacto) → 10 (catastrófico para o usuário)  
+- **Ocorrência (O):** 1 (extremamente improvável) → 10 (praticamente certo)  
+- **Detecção (D):** 1 (falha facilmente detectável) → 10 (impossível de detectar antes de afetar o usuário)  
+- **RPN = S × O × D** — quanto maior, maior a prioridade de ação  
+
+---
+
+## **Tabela FMEA — Sistema Amparo**
 
 | ID | Função do Sistema | Modo de Falha | Efeito da Falha | Causa Potencial | Referência | S | O | D | RPN | Ação de Controle Proposta |
 |----|------------------|--------------|----------------|----------------|------------|---|---|---|-----|---------------------------|
@@ -24,26 +22,23 @@
 | F9 | Garantir imutabilidade do histórico de tarefas após registro | Sistema permite que registros do histórico sejam alterados ou excluídos após sua gravação | Perda de rastreabilidade dos cuidados prestados; log de auditoria comprometido, violando RNF06 | Ausência de restrição de escrita na tabela de histórico; endpoint sem bloqueio de exclusão | R10, RNF06 | 8 | 3 | 4 | 96 | Teste de imutabilidade — tentativa de editar ou excluir registro do histórico deve retornar erro |
 | F10 | Importar documentos médicos somente nos formatos suportados (PDF, PNG, CSV) | Sistema aceita upload de arquivo em formato não suportado (ex.: .docx, .mp4) sem exibir erro | Documento inválido é armazenado; impossível visualizar ou exportar corretamente posteriormente | Validação de tipo MIME ausente ou feita apenas no frontend, sem verificação no backend | RF18, R12, RNF12 | 5 | 4 | 4 | 80 | Teste de validação de formato — upload de arquivo em formato não suportado deve ser rejeitado |
 
-</div>
-<h3 class="text-text-100 mt-2 -mb-1 text-base font-bold">Classificação dos modos de falha por zona</h3>
-<p class="font-claude-response-body break-words whitespace-normal leading-[1.7]"><strong>🔴 Alto risco (RPN &gt; 100):</strong></p>
-<ul class="[li_&amp;]:mb-0 [li_&amp;]:mt-1 [li_&amp;]:gap-1 [&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-disc flex flex-col gap-1 pl-8 mb-3">
-<li class="whitespace-normal break-words pl-2">F1 — Medicamento sem campos obrigatórios (RPN = 216)</li>
-<li class="whitespace-normal break-words pl-2">F2 — Notificação não disparada (RPN = 192)</li>
-<li class="whitespace-normal break-words pl-2">F3 — Acesso sem autenticação (RPN = 180)</li>
-<li class="whitespace-normal break-words pl-2">F4 — Recorrência não gerada (RPN = 135)</li>
-<li class="whitespace-normal break-words pl-2">F5 — Status não atualizado automaticamente (RPN = 128)</li>
-<li class="whitespace-normal break-words pl-2">F6 — Tarefa salva sem responsável (RPN = 112)</li>
-<li class="whitespace-normal break-words pl-2">F7 — Exclusão indevida por membro comum (RPN = 105)</li>
-<li class="whitespace-normal break-words pl-2">F8 — Exportação com dados corrompidos (RPN = 105)</li>
-</ul>
-<p class="font-claude-response-body break-words whitespace-normal leading-[1.7]"><strong>🟡 Médio risco (RPN 50–100):</strong></p>
-<ul class="[li_&amp;]:mb-0 [li_&amp;]:mt-1 [li_&amp;]:gap-1 [&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-disc flex flex-col gap-1 pl-8 mb-3">
-<li class="whitespace-normal break-words pl-2">F9 — Histórico mutável (RPN = 96)</li>
-<li class="whitespace-normal break-words pl-2">F10 — Upload de formato inválido aceito (RPN = 80)</li>
-</ul>
-<p class="font-claude-response-body break-words whitespace-normal leading-[1.7]"><strong>🟢 Baixo risco (RPN &lt; 50):</strong></p>
-<ul class="[li_&amp;]:mb-0 [li_&amp;]:mt-1 [li_&amp;]:gap-1 [&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-disc flex flex-col gap-1 pl-8 mb-3">
-<li class="whitespace-normal break-words pl-2">Nenhum modo de falha identificado nesta zona para o escopo atual.</li></ul><!--EndFragment-->
-</body>
-</html>
+---
+
+### **Classificação dos modos de falha por zona**
+
+#### 🔴 **Alto risco (RPN > 100):**
+- F1 — Medicamento sem campos obrigatórios (RPN = 216)  
+- F2 — Notificação não disparada (RPN = 192)  
+- F3 — Acesso sem autenticação (RPN = 180)  
+- F4 — Recorrência não gerada (RPN = 135)  
+- F5 — Status não atualizado automaticamente (RPN = 128)  
+- F6 — Tarefa salva sem responsável (RPN = 112)  
+- F7 — Exclusão indevida por membro comum (RPN = 105)  
+- F8 — Exportação com dados corrompidos (RPN = 105)  
+
+#### 🟡 **Médio risco (RPN 50–100):**
+- F9 — Histórico mutável (RPN = 96)  
+- F10 — Upload de formato inválido aceito (RPN = 80)  
+
+#### 🟢 **Baixo risco (RPN < 50):**
+- Nenhum modo de falha identificado nesta zona para o escopo atual.
