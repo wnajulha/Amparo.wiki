@@ -271,3 +271,66 @@
 **Resultado Obtido:** —
 
 **Status:** P
+
+# CT-PE-10 — Upload de documento em formato válido e inválido
+
+| Campo | Valor |
+|---|---|
+| **ID** | CT-PE-10 |
+| **Título** | Upload de documento em formato válido e inválido |
+| **Técnica** | Partição de Equivalência |
+| **Tipo** | Teste de Controle de Falha |
+| **Referência** | R18, F10, TF18, TF19 |
+
+---
+
+## Classes de Equivalência
+
+| Classe | Tipo | Descrição |
+|---|---|---|
+| CE1 | Válida | Arquivo PDF |
+| CE2 | Válida | Arquivo PNG |
+| CE3 | Válida | Arquivo CSV |
+| CE4 | Inválida | Arquivo .docx |
+| CE5 | Inválida | Arquivo .exe |
+| CE6 | Inválida | Arquivo com extensão mascarada (.pdf.exe) |
+
+---
+
+## Caso de Teste — CE1 (válida)
+
+**Pré-condições:** Usuário autenticado com permissão para importar documentos.
+
+**Entradas:**
+- Arquivo: "exame_sangue.pdf" (formato válido)
+
+**Passos:**
+1. Acessar módulo de documentos da família
+2. Selecionar opção de importar documento
+3. Selecionar arquivo PDF
+4. Confirmar upload
+
+**Resultado Esperado:** Upload realizado com sucesso e documento disponível para visualização.
+
+**Resultado Obtido:** —
+
+**Status:** P
+
+---
+
+## Caso de Teste — CE4 (inválida)
+
+**Entradas:**
+- Arquivo: "receita.docx"
+
+**Passos:**
+1. Acessar módulo de documentos da família
+2. Selecionar opção de importar documento
+3. Selecionar arquivo .docx
+4. Tentar confirmar upload
+
+**Resultado Esperado:** Sistema rejeita o arquivo e exibe mensagem informando que apenas PDF, PNG e CSV são aceitos.
+
+**Resultado Obtido:** —
+
+**Status:** P
