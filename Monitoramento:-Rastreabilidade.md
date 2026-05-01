@@ -162,6 +162,7 @@ Esta página documenta a Matriz de Rastreabilidade do projeto Amparo, correlacio
 - **T24**: Filtrar tarefas por status (pendente/concluída)
 - **T25**: Atribuir responsável à tarefa
 
+. Status e Notificação
 - **T26**: Alterar status da tarefa para concluída
 - **T27**: Notificar responsável ao criar tarefa
 - **T28**: Configurar preferência de notificação
