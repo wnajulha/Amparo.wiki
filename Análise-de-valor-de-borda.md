@@ -219,3 +219,71 @@
 **Resultado Obtido:** —
 
 **Status:** P
+
+# CT-AVB-11 — Limite de imutabilidade do histórico
+
+| Campo | Valor |
+|---|---|
+| **ID** | CT-AVB-11 |
+| **Título** | Tentativa de edição do histórico em diferentes momentos |
+| **Técnica** | Análise de Valor de Borda |
+| **Tipo** | Teste de Controle de Falha |
+| **Referência** | R14, F9, TF16, TF17 |
+
+## Definição dos Limites
+> Histórico é imutável após registro (t=0 até ∞)
+
+| Valor de Borda | Descrição |
+|---|---|
+| Imediatamente após registro | Deve bloquear edição |
+| 1 hora após registro | Deve bloquear edição |
+| 30 dias após registro | Deve bloquear edição |
+
+## Casos de Teste
+
+### Imediatamente após registro
+**Resultado Esperado:** Tentativa de edição retorna erro — registro imutável.
+
+### 1 hora após registro
+**Resultado Esperado:** Tentativa de edição retorna erro — registro imutável.
+
+### 30 dias após registro
+**Resultado Esperado:** Tentativa de edição retorna erro — registro imutável.
+
+**Resultado Obtido:** —
+
+**Status:** P
+
+# CT-AVB-12 — Timeout de sessão após inatividade
+
+| Campo | Valor |
+|---|---|
+| **ID** | CT-AVB-12 |
+| **Título** | Expiração de sessão após período de inatividade |
+| **Técnica** | Análise de Valor de Borda |
+| **Tipo** | Teste de Controle de Falha |
+| **Referência** | R2, F3, TF30 |
+
+## Definição dos Limites
+> Timeout de sessão: 30 minutos de inatividade
+
+| Valor de Borda | Descrição |
+|---|---|
+| 29 minutos | Sessão ainda válida |
+| 30 minutos | Sessão expira |
+| 31 minutos | Sessão definitivamente expirada |
+
+## Casos de Teste
+
+### 29 minutos de inatividade
+**Resultado Esperado:** Usuário ainda autenticado, acesso permitido.
+
+### 30 minutos de inatividade
+**Resultado Esperado:** Sessão expirada, usuário redirecionado para login.
+
+### 31 minutos de inatividade
+**Resultado Esperado:** Sessão expirada, acesso negado sem novo login.
+
+**Resultado Obtido:** —
+
+**Status:** P
