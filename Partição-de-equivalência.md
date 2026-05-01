@@ -574,3 +574,121 @@
 **Status:** P
 
 
+# CT-PE-13 — Criação de família com estrutura válida e inválida
+
+| Campo | Valor |
+|---|---|
+| **ID** | CT-PE-13 |
+| **Título** | Criação de família com estrutura válida e inválida |
+| **Técnica** | Partição de Equivalência |
+| **Tipo** | Teste de Aceite |
+| **Referência** | R8, T16, T18 |
+
+---
+
+## Classes de Equivalência
+
+| Classe | Tipo | Descrição |
+|---|---|---|
+| CE1 | Válida | Família com nome válido |
+| CE2 | Inválida | Família sem nome |
+| CE3 | Inválida | Nome com apenas espaços em branco |
+
+---
+
+## Caso de Teste — CE1 (válida)
+
+**Pré-condições:** Usuário autenticado sem família criada.
+
+**Entradas:**
+- Nome da família: "Família Silva"
+
+**Passos:**
+1. Acessar opção de criar família
+2. Preencher nome da família
+3. Confirmar criação
+
+**Resultado Esperado:** Família criada com sucesso e usuário definido como Administrador do grupo.
+
+**Resultado Obtido:** —
+
+**Status:** P
+
+---
+
+## Caso de Teste — CE2 (inválida)
+
+**Entradas:**
+- Nome da família: (vazio)
+
+**Passos:**
+1. Acessar opção de criar família
+2. Deixar o campo nome vazio
+3. Tentar confirmar criação
+
+**Resultado Esperado:** Sistema bloqueia a criação e exibe mensagem indicando que o nome é obrigatório.
+
+**Resultado Obtido:** —
+
+**Status:** P
+
+# CT-PE-14 — Alteração de status de tarefa por perfil válido e inválido
+
+| Campo | Valor |
+|---|---|
+| **ID** | CT-PE-14 |
+| **Título** | Alteração de status de tarefa por perfil válido e inválido |
+| **Técnica** | Partição de Equivalência |
+| **Tipo** | Teste de Aceite |
+| **Referência** | R14, T26 |
+
+---
+
+## Classes de Equivalência
+
+| Classe | Tipo | Descrição |
+|---|---|---|
+| CE1 | Válida | Responsável pela tarefa altera o status |
+| CE2 | Válida | Administrador altera o status de qualquer tarefa |
+| CE3 | Inválida | Membro sem vínculo à tarefa tenta alterar o status |
+
+---
+
+## Caso de Teste — CE1 (válida)
+
+**Pré-condições:** Usuário autenticado e definido como responsável pela tarefa.
+
+**Entradas:**
+- Tarefa: "Losartana 50mg" (status atual: Criada)
+- Novo status: Concluída
+
+**Passos:**
+1. Acessar a tarefa da qual é responsável
+2. Alterar status para "Concluída"
+3. Confirmar alteração
+
+**Resultado Esperado:** Status atualizado para "Concluída" e alteração registrada no histórico.
+
+**Resultado Obtido:** —
+
+**Status:** P
+
+---
+
+## Caso de Teste — CE3 (inválida)
+
+**Pré-condições:** Usuário autenticado como membro comum sem vínculo à tarefa.
+
+**Passos:**
+1. Acessar tarefa de outro membro
+2. Tentar alterar o status
+
+**Resultado Esperado:** Sistema bloqueia a alteração ou não exibe a opção para usuários sem vínculo à tarefa.
+
+**Resultado Obtido:** —
+
+**Status:** P
+
+
+
+
