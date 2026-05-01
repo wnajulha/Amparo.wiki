@@ -126,7 +126,30 @@
 - *Modo de falha relacionado:* F13
 - *Referência:* RF14, R08
 
+## Teste 26 – Criação de tarefa sem responsável
+- *Descrição:* Testar criação de tarefa sem responsável, verificando que o sistema bloqueia o salvamento e exibe mensagem de erro.
+- *Modo de falha relacionado:* F13
+- *Referência:* RF9, R04, R09
 
+## Teste 27 – Alteração e remoção de responsável
+- *Descrição:* Verificar alteração e remoção de responsável da tarefa, garantindo que as mudanças são persistidas corretamente.
+- *Modo de falha relacionado:* F14
+- *Referência:* RF13, R09
+
+## Teste 28 – Exclusão de tarefa por usuário sem permissão
+- *Descrição:* Testar exclusão de tarefa por usuário sem permissão, verificando que o sistema retorna erro 403 e bloqueia a ação.
+- *Modo de falha relacionado:* F14
+- *Referência:* RF17, R05
+
+## Teste 29 – Exportação de documento com muitos dados
+- *Descrição:* Validar exportação de documento com muitos dados, verificando que o arquivo gerado mantém integridade e completude.
+- *Modo de falha relacionado:* F15
+- *Referência:* RF19, RNF13
+
+## Teste 30 – Upload de arquivo com conteúdo corrompido
+- *Descrição:* Testar upload de arquivo com conteúdo corrompido, verificando que o sistema rejeita ou sinaliza o erro adequadamente.
+- *Modo de falha relacionado:* F15
+- *Referência:* RF18, R12, RNF12
 
 ## Teste 31 -- Expiração de token durante uso
 
