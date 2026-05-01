@@ -258,3 +258,76 @@
 **Resultado Obtido:** —
 
 **Status:** P
+
+
+# CT-TD-13 — Exclusão de conta conforme autenticação
+
+| Campo | Valor |
+|---|---|
+| **ID** | CT-TD-13 |
+| **Título** | Exclusão de conta própria conforme autenticação e confirmação |
+| **Técnica** | Tabela de Decisão |
+| **Tipo** | Teste de Aceite |
+| **Referência** | R3, T5 |
+
+## Tabela de Decisão
+
+| Condição / Ação | Regra 1 | Regra 2 | Regra 3 |
+|---|---|---|---|
+| **Usuário autenticado** | Sim | Sim | Não |
+| **Senha de confirmação correta** | Sim | Não | — |
+| → **Exclusão permitida** | ✅ | ❌ | ❌ |
+
+## Casos de Teste
+
+### Regra 1 — Autenticado com senha correta
+**Resultado Esperado:** Conta excluída logicamente com sucesso.
+
+### Regra 2 — Autenticado com senha incorreta
+**Resultado Esperado:** Exclusão bloqueada, mensagem de senha incorreta.
+
+### Regra 3 — Não autenticado
+**Resultado Esperado:** Redirecionado para tela de login.
+
+**Resultado Obtido:** —
+
+**Status:** P
+
+# CT-TD-14 — Validação de campos obrigatórios no cadastro de idoso
+
+| Campo | Valor |
+|---|---|
+| **ID** | CT-TD-14 |
+| **Título** | Validação de combinações de campos obrigatórios no cadastro de idoso |
+| **Técnica** | Tabela de Decisão |
+| **Tipo** | Teste de Aceite |
+| **Referência** | R5, T11, T12 |
+
+## Tabela de Decisão
+
+| Condição / Ação | Regra 1 | Regra 2 | Regra 3 | Regra 4 |
+|---|---|---|---|---|
+| **Nome preenchido** | Sim | Não | Sim | Sim |
+| **Data de nascimento preenchida** | Sim | Sim | Não | Sim |
+| **Contato de emergência preenchido** | Sim | Sim | Sim | Não |
+| → **Cadastro permitido** | ✅ | ❌ | ❌ | ❌ |
+
+## Casos de Teste
+
+### Regra 1 — Todos os campos preenchidos
+**Resultado Esperado:** Idoso cadastrado com sucesso.
+
+### Regra 2 — Nome ausente
+**Resultado Esperado:** Cadastro bloqueado, campo Nome obrigatório.
+
+### Regra 3 — Data de nascimento ausente
+**Resultado Esperado:** Cadastro bloqueado, campo Data de Nascimento obrigatório.
+
+### Regra 4 — Contato de emergência ausente
+**Resultado Esperado:** Cadastro bloqueado, campo Contato de Emergência obrigatório.
+
+**Resultado Obtido:** —
+
+**Status:** P
+
+
