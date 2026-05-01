@@ -334,3 +334,71 @@
 **Resultado Obtido:** —
 
 **Status:** P
+
+
+# CT-PE-06 — Cadastro de idoso com campos válidos e inválidos
+
+| Campo | Valor |
+|---|---|
+| **ID** | CT-PE-06 |
+| **Título** | Cadastro de idoso com campos válidos e inválidos |
+| **Técnica** | Partição de Equivalência |
+| **Tipo** | Teste de Aceite |
+| **Referência** | R5, T11, T12 |
+
+---
+
+## Classes de Equivalência
+
+| Classe | Tipo | Descrição |
+|---|---|---|
+| CE1 | Válida | Todos os campos obrigatórios preenchidos corretamente |
+| CE2 | Inválida | Nome ausente |
+| CE3 | Inválida | Data de nascimento ausente |
+| CE4 | Inválida | Contato de emergência ausente |
+
+---
+
+## Caso de Teste — CE1 (válida)
+
+**Pré-condições:** Usuário autenticado com acesso à área de dependentes.
+
+**Entradas:**
+- Nome: "Maria Silva"
+- Data de nascimento: "15/03/1945"
+- Condições médicas: "Diabetes"
+- Alergias: "Penicilina"
+- Contato de emergência: "(61) 99999-0000"
+
+**Passos:**
+1. Acessar área de dependentes
+2. Selecionar opção de cadastrar idoso
+3. Preencher todos os campos
+4. Confirmar cadastro
+
+**Resultado Esperado:** Idoso cadastrado com sucesso e vinculado ao usuário responsável.
+
+**Resultado Obtido:** —
+
+**Status:** P
+
+---
+
+## Caso de Teste — CE2 (inválida)
+
+**Entradas:**
+- Nome: (vazio)
+- Data de nascimento: "15/03/1945"
+- Contato de emergência: "(61) 99999-0000"
+
+**Passos:**
+1. Acessar área de dependentes
+2. Selecionar opção de cadastrar idoso
+3. Deixar o campo Nome vazio
+4. Tentar confirmar cadastro
+
+**Resultado Esperado:** Sistema bloqueia o cadastro e exibe mensagem indicando que o campo Nome é obrigatório.
+
+**Resultado Obtido:** —
+
+**Status:** P
