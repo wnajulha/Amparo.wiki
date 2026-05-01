@@ -118,12 +118,17 @@ Esta página documenta a Matriz de Rastreabilidade do projeto Amparo, correlacio
 - F26: Acesso com token inválido permitido (RPN = 108)  
 - F27: Falha na geração/edição de tarefas recorrentes (RPN = 140)  
 - F28: Conflito não resolvido entre status manual e automático (RPN = 150)  
+- F31: Token expirado ainda aceito (RPN = 144)  
+- F32: Criação duplicada de tarefas (RPN = 150)  
+- F33: Falha sem rollback em edição (RPN = 112)  
+- F34: Concorrência não tratada (RPN = 175)  
 
 **🟡 Médio risco:**
 - F9: Histórico mutável (RPN = 96)  
 - F10: Upload de formato inválido aceito (RPN = 80)  
 - F29: Alteração manual de status não persistida corretamente (RPN = 96)  
 - F30: Parâmetros inválidos de recorrência aceitos (RPN = 80)  
+- F35: Upload acima do limite permitido (RPN = 80)  
 
 ---
 
