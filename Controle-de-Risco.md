@@ -99,3 +99,29 @@
 - **Descrição:** Testar acesso com sessão expirada, verificando que o sistema bloqueia e redireciona para a tela de login.
 - **Modo de falha relacionado:** F10
 - **Referência:** RF2, RNF01, RNF02
+
+
+## Teste 21 – Acesso com token inválido
+- *Descrição:* Validar acesso com token inválido, verificando que o sistema retorna HTTP 401 e nega o acesso.
+- *Modo de falha relacionado:* F11
+- *Referência:* RF2, RNF01, RNF02
+
+## Teste 22 – Geração automática de tarefas recorrentes
+- *Descrição:* Verificar geração automática de tarefas recorrentes nos intervalos diário, semanal e mensal configurados.
+- *Modo de falha relacionado:* F11
+- *Referência:* RF9, R07
+
+## Teste 23 – Edição de tarefa recorrente já criada
+- *Descrição:* Testar edição de tarefa recorrente já criada, verificando que as instâncias futuras são atualizadas corretamente.
+- *Modo de falha relacionado:* F12
+- *Referência:* RF9, R07
+
+## Teste 24 – Alteração manual de status da tarefa
+- *Descrição:* Testar alteração manual de status da tarefa, verificando que a mudança é salva e refletida corretamente.
+- *Modo de falha relacionado:* F12
+- *Referência:* RF14, R08
+
+## Teste 25 – Conflito entre status automático e manual
+- *Descrição:* Validar conflito entre status automático e manual, verificando que o sistema resolve corretamente a situação.
+- *Modo de falha relacionado:* F13
+- *Referência:* RF14, R08
