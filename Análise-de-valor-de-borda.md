@@ -1,0 +1,74 @@
+# CT-AVB-01 — Limite mínimo de caracteres na senha
+
+| Campo | Valor |
+|---|---|
+| **ID** | CT-AVB-01 |
+| **Título** | Limite mínimo de caracteres na senha no cadastro |
+| **Técnica** | Análise de Valor de Borda |
+| **Tipo** | Teste de Controle de Falha |
+| **Referência** | R1, TF22 |
+
+## Definição dos Limites
+> Mínimo exigido: 8 caracteres
+
+| Valor de Borda | Descrição |
+|---|---|
+| 7 caracteres | Abaixo do limite — deve ser rejeitado |
+| 8 caracteres | Exatamente no limite — deve ser aceito |
+| 9 caracteres | Acima do limite — deve ser aceito |
+
+## Casos de Teste
+
+### 7 caracteres (inválido)
+**Entradas:** Senha: "Abc@123" (7 chars)
+**Resultado Esperado:** Sistema bloqueia e exibe mensagem de senha muito curta.
+
+### 8 caracteres (válido)
+**Entradas:** Senha: "Abc@1234" (8 chars)
+**Resultado Esperado:** Senha aceita com sucesso.
+
+### 9 caracteres (válido)
+**Entradas:** Senha: "Abc@12345" (9 chars)
+**Resultado Esperado:** Senha aceita com sucesso.
+
+**Resultado Obtido:** —
+
+**Status:** P
+
+# CT-AVB-02 — Limite de tamanho de arquivo no upload
+
+| Campo | Valor |
+|---|---|
+| **ID** | CT-AVB-02 |
+| **Título** | Limite de tamanho de arquivo no upload de documentos |
+| **Técnica** | Análise de Valor de Borda |
+| **Tipo** | Teste de Controle de Falha |
+| **Referência** | R18, F10, TF20 |
+
+## Definição dos Limites
+> Limite máximo: 10 MB
+
+| Valor de Borda | Descrição |
+|---|---|
+| 9,99 MB | Abaixo do limite — deve ser aceito |
+| 10 MB | Exatamente no limite — deve ser aceito |
+| 10,01 MB | Acima do limite — deve ser rejeitado |
+
+## Casos de Teste
+
+### 9,99 MB (válido)
+**Entradas:** Arquivo PDF de 9,99 MB
+**Resultado Esperado:** Upload realizado com sucesso.
+
+### 10 MB (válido)
+**Entradas:** Arquivo PDF de exatamente 10 MB
+**Resultado Esperado:** Upload realizado com sucesso.
+
+### 10,01 MB (inválido)
+**Entradas:** Arquivo PDF de 10,01 MB
+**Resultado Esperado:** Sistema rejeita e exibe mensagem de tamanho excedido.
+
+**Resultado Obtido:** —
+
+**Status:** P
+
