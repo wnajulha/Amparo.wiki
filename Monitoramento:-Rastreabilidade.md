@@ -44,6 +44,11 @@ Esta página documenta a Matriz de Rastreabilidade do projeto Amparo, correlacio
 | TF23 | -  | -  | P  | -  | -  | -  | -  | P  | -  | -   | -   | -   | -   | -   | -   | -   | -   | P   | -   | -   | -  | -  | -  | -  | -  | -  | -  | -  | -  | -   |
 | TF24 | -  | P  | -  | -  | -  | -  | -  | -  | -  | -   | -   | -   | -   | -   | -   | -   | -   | P   | -   | -   | -  | -  | -  | -  | -  | -  | -  | -  | -  | P   |
 | TF25 | -  | P  | -  | -  | -  | -  | -  | -  | -  | -   | -   | -   | -   | -   | -   | -   | -   | P   | -   | -   | -  | -  | -  | -  | -  | -  | -  | -  | -  | -   |
+| TF26 | -  | -  | -  | -  | P  | -  | -  | -  | -  | -   | -   | -   | -   | -   | -   | -   | -   | P   | -   | -   | -  | -  | -  | -  | -  | -  | -  | -  | -  | -   |
+| TF27 | -  | -  | -  | -  | -  | -  | -  | -  | P  | -   | -   | -   | -   | -   | -   | -   | -   | P   | -   | -   | -  | -  | -  | -  | -  | -  | -  | -  | -  | -   |
+| TF28 | -  |   | -  | -  | -  | -  | -  | -  | -  | -   | -   | -   | P   | -   | -   | -   | -   | P   | -   | -   | -  | -  | -  | -  | -  | -  | -  | -  | -  | -   |
+| TF29 | -  | P  | -  | -  | -  | -  | -  | -  | -  | -   | -   | -   | -   | -   | -   | -   | -   | P   | -   | -   | -  | -  | -  | -  | -  | -  | -  | -  | -  | -   |
+| TF30 | -  | -  | -  | -  | -  | -  | -  | -  | -  | -   | P   | -   | -   | -   | -   | -   | -   | P   | -   | -   | -  | -  | -  | -  | -  | -  | -  | -  | -  | -   |
 ---
 
 ## 3. Definição dos Índices
@@ -138,6 +143,12 @@ Esta página documenta a Matriz de Rastreabilidade do projeto Amparo, correlacio
 - **T24**: Filtrar tarefas por status (pendente/concluída)
 - **T25**: Atribuir responsável à tarefa
 
+- **T26**: Alterar status da tarefa para concluída
+- **T27**: Notificar responsável ao criar tarefa
+- **T28**: Configurar preferência de notificação
+- **T29**: Excluir tarefa existente
+- **T30**: Impedir exclusão de tarefa inexistente
+
 ---
 
 ### Testes de Controle de Falha (TF1 - TF35)
@@ -172,5 +183,11 @@ Esta página documenta a Matriz de Rastreabilidade do projeto Amparo, correlacio
 - **TF18:** Upload de arquivo .exe aceito indevidamente
 - **TF19:** Upload de arquivo com extensão mascarada (.pdf.exe)
 - **TF20:** Upload acima do tamanho permitido
+
+- **TF26:** Duplo clique criando tarefa duplicada
+- **TF27:** Exclusão concorrente da mesma tarefa
+- **TF28:** Falha ao carregar lista de tarefas
+- **TF29:** API retornando erro 500 em consulta
+- **TF30:** Perda de sessão após login
 
 ---
