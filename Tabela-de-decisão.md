@@ -193,3 +193,68 @@
 
 **Status:** P
 
+# CT-TD-11 — Atribuição de responsável conforme perfil
+
+| Campo | Valor |
+|---|---|
+| **ID** | CT-TD-11 |
+| **Título** | Atribuição de responsável a tarefa conforme perfil do usuário |
+| **Técnica** | Tabela de Decisão |
+| **Tipo** | Teste de Aceite |
+| **Referência** | R13, F6, T25 |
+
+## Tabela de Decisão
+
+| Condição / Ação | Regra 1 | Regra 2 | Regra 3 |
+|---|---|---|---|
+| **Usuário é Administrador** | Sim | Não | Não |
+| **Usuário se auto-atribui** | — | Sim | Não |
+| → **Atribuição permitida** | ✅ | ✅ | ❌ |
+
+## Casos de Teste
+
+### Regra 1 — Administrador atribuindo qualquer membro
+**Resultado Esperado:** Responsável atribuído com sucesso.
+
+### Regra 2 — Membro se auto-atribuindo
+**Resultado Esperado:** Responsável atribuído com sucesso.
+
+### Regra 3 — Membro atribuindo outro membro sem ser admin
+**Resultado Esperado:** Operação bloqueada.
+
+**Resultado Obtido:** —
+
+**Status:** P
+
+# CT-TD-12 — Remoção de responsável conforme perfil
+
+| Campo | Valor |
+|---|---|
+| **ID** | CT-TD-12 |
+| **Título** | Remoção de responsável de tarefa conforme perfil |
+| **Técnica** | Tabela de Decisão |
+| **Tipo** | Teste de Aceite |
+| **Referência** | R13, F6 |
+
+## Tabela de Decisão
+
+| Condição / Ação | Regra 1 | Regra 2 | Regra 3 |
+|---|---|---|---|
+| **Usuário é Administrador** | Sim | Não | Não |
+| **Usuário se remove** | — | Sim | Não |
+| → **Remoção permitida** | ✅ | ✅ | ❌ |
+
+## Casos de Teste
+
+### Regra 1 — Administrador removendo qualquer responsável
+**Resultado Esperado:** Responsável removido com sucesso.
+
+### Regra 2 — Responsável se removendo
+**Resultado Esperado:** Responsável removido com sucesso.
+
+### Regra 3 — Membro removendo responsável de outro sem ser admin
+**Resultado Esperado:** Operação bloqueada.
+
+**Resultado Obtido:** —
+
+**Status:** P
