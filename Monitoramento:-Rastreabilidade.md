@@ -159,6 +159,14 @@ Esta página documenta a Matriz de Rastreabilidade do projeto Amparo, correlacio
 - **T29**: Excluir tarefa existente
 - **T30**: Impedir exclusão de tarefa inexistente
 
+. Documentos
+
+- **T31**: Importar documento PDF válido
+- **T32**: Impedir upload de arquivo não suportado
+- **T33**: Exportar documento sem perda de dados
+- **T34**: Visualizar documento importado
+- **T35**: Listar documentos associados ao idoso
+
 ---
 
 ### Testes de Controle de Falha (TF1 - TF35)
@@ -199,5 +207,11 @@ Esta página documenta a Matriz de Rastreabilidade do projeto Amparo, correlacio
 - **TF28:** Falha ao carregar lista de tarefas
 - **TF29:** API retornando erro 500 em consulta
 - **TF30:** Perda de sessão após login
+- ⁠**TF31**: Falha ao atualizar perfil
+- ⁠**TF32**: Conflito de edição simultânea de dados
+- ⁠**TF33**: Notificação duplicada enviada
+- ⁠**TF34**:Falha ao sincronizar dados offline
+- ⁠**TF35**: Dados inconsistentes após atualização
+
 
 ---
