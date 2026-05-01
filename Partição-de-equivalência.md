@@ -102,3 +102,109 @@
 **Resultado Obtido:** —
 
 **Status:** P
+
+# CT-PE-03 — Login com credenciais corretas e incorretas
+
+| Campo | Valor |
+|---|---|
+| **ID** | CT-PE-03 |
+| **Título** | Login com credenciais corretas e incorretas |
+| **Técnica** | Partição de Equivalência |
+| **Tipo** | Teste de Aceite |
+| **Referência** | R2, T3 |
+
+---
+
+## Classes de Equivalência
+
+| Classe | Tipo | Descrição |
+|---|---|---|
+| CE1 | Válida | Credenciais corretas (email e senha válidos) |
+| CE2 | Inválida | Senha incorreta |
+| CE3 | Inválida | Email não cadastrado |
+
+---
+
+## Caso de Teste — CE1 (válida)
+
+**Pré-condições:** Usuário previamente cadastrado.
+
+**Entradas:**
+- E-mail: "joao@email.com"
+- Senha: "Senha@123"
+
+**Passos:**
+1. Acessar tela de login
+2. Inserir credenciais válidas
+3. Confirmar login
+
+**Resultado Esperado:** Usuário autenticado com sucesso e redirecionado para a tela inicial.
+
+**Resultado Obtido:** —
+
+**Status:** P
+
+---
+
+## Caso de Teste — CE2 (inválida)
+
+**Entradas:**
+- E-mail: "joao@email.com"
+- Senha: "SenhaErrada"
+
+**Resultado Esperado:** Sistema bloqueia acesso e exibe erro de credenciais inválidas.
+
+**Resultado Obtido:** —
+
+**Status:** P
+
+# CT-PE-04 — Exclusão de conta com e sem confirmação de senha
+
+| Campo | Valor |
+|---|---|
+| **ID** | CT-PE-04 |
+| **Título** | Exclusão de conta com e sem confirmação de senha |
+| **Técnica** | Partição de Equivalência |
+| **Tipo** | Teste de Aceite |
+| **Referência** | R3, T5 |
+
+---
+
+## Classes de Equivalência
+
+| Classe | Tipo | Descrição |
+|---|---|---|
+| CE1 | Válida | Senha correta confirmada |
+| CE2 | Inválida | Senha incorreta |
+
+---
+
+## Caso de Teste — CE1 (válida)
+
+**Pré-condições:** Usuário autenticado.
+
+**Entradas:**
+- Senha: "Senha@123"
+
+**Passos:**
+1. Solicitar exclusão de conta
+2. Confirmar senha correta
+
+**Resultado Esperado:** Conta excluída com sucesso.
+
+**Resultado Obtido:** —
+
+**Status:** P
+
+---
+
+## Caso de Teste — CE2 (inválida)
+
+**Entradas:**
+- Senha: "SenhaErrada"
+
+**Resultado Esperado:** Sistema impede exclusão e exibe erro.
+
+**Resultado Obtido:** —
+
+**Status:** P
