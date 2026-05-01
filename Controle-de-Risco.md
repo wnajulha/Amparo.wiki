@@ -75,27 +75,27 @@
 - **Modo de falha relacionado:** F8
 - **Referência:** RF19, RNF13
 
-## Teste 16 - Verificação de formato no download
-- **Descrição:** Validar que o arquivo exportado é gerado no formato correto e sem perda de dados.
+## Teste 16 - Criação de tarefa com campos obrigatórios faltando
+- **Descrição:** Verificar criação de tarefa com campos obrigatórios faltando, garantindo que o sistema bloqueia e exibe mensagem de erro.
 - **Modo de falha relacionado:** F8
-- **Referência:** RF19, RNF 13
+- **Referência:** RF9, RNF04
 
-## Teste 17 - Imutabilidade do histórico
-- **Descrição:** Verificar que registros do histórico de tarefas não podem ser editados ou excluídos após gravação.
+## Teste 17 - Inserção de valores inválidos
+- **Descrição:** Testar inserção de valores inválidos como dose negativa, verificando que o sistema rejeita e exibe mensagem de erro.
 - **Modo de falha relacionado:** F9
-- **Referência:** R10, RNF06
+- **Referência:** R9, RNF04
 
-## Teste 18 - Integridade do histórico
-- **Descrição:** Validar que todas as alterações de tarefas são registradas corretamente no histórico.
+## Teste 18 - Envio de notificação no horário correto
+- **Descrição:** Validar envio de notificação no horário correto, verificando que o disparo ocorre no momento configurado da tarefa.
 - **Modo de falha relacionado:** F9
-- **Referência:** R10, RNF06
+- **Referência:** RF15, R11, RNF10
 
-## Teste 19 - Validação de formato no upload
-- **Descrição:** Verificar que o sistema rejeita arquivos em formatos não suportados como .docx e .mp4.
+## Teste 19 - Notificação com dispositivo offline
+- **Descrição:** Testar notificação com dispositivo offline, verificando que o sistema enfileira e envia ao reconectar.
 - **Modo de falha relacionado:** F10
-- **Referência:** RF18, R12, RNF12
+- **Referência:** RF15, RNF10
 
-## Teste 20 - Validação de tipo MIME no backend
-- **Descrição:** Validar que a verificação de formato do arquivo é feita no backend e não apenas no frontend.
+## Teste 20 - Acesso com sessão expirada
+- **Descrição:** Testar acesso com sessão expirada, verificando que o sistema bloqueia e redireciona para a tela de login.
 - **Modo de falha relacionado:** F10
-- **Referência:** RF18, R12, RNF12
+- **Referência:** RF2, RNF01, RNF02
