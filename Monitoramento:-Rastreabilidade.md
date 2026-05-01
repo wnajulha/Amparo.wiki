@@ -110,6 +110,11 @@ Esta página documenta a Matriz de Rastreabilidade do projeto Amparo, correlacio
 - F13 — Responsável incorreto atribuído à tarefa (RPN = 108)
 - F14 — Administrador não consegue excluir tarefa (RPN = 115)
 - F15 — Membro comum consegue excluir tarefa indevidamente (RPN = 112)
+- F16 — Criação de tarefa com campos obrigatórios faltando
+- F17 — Inserção de valores inválidos
+- F18 — Envio de notificação no horário correto
+- F19 — Notificação com dispositivo offline
+- F20 — Acesso com sessão expirada
 - F26: Acesso com token inválido permitido (RPN = 108)  
 - F27: Falha na geração/edição de tarefas recorrentes (RPN = 140)  
 - F28: Conflito não resolvido entre status manual e automático (RPN = 150)  
