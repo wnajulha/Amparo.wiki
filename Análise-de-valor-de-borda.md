@@ -147,3 +147,37 @@
 ## Caso de Teste — VB3
 
 **Resultado Esperado:** Conta permanece bloqueada.
+
+# CT-AVB-05 — Margem de tolerância de atraso de tarefa
+
+| Campo | Valor |
+|---|---|
+| **ID** | CT-AVB-05 |
+| **Título** | Transição de status no limite da margem de tolerância |
+| **Técnica** | Análise de Valor de Borda |
+| **Tipo** | Teste de Controle de Falha |
+| **Referência** | R14, F5, TF9, TF10 |
+
+## Definição dos Limites
+> Margem de tolerância: 30 minutos após o horário da tarefa
+
+| Valor de Borda | Descrição |
+|---|---|
+| T+29min | Dentro da tolerância — status: "Atrasada" |
+| T+30min | Exatamente no limite — transição para "Perdida" |
+| T+31min | Fora da tolerância — status: "Perdida" |
+
+## Casos de Teste
+
+### T+29min
+**Resultado Esperado:** Status exibido como "Atrasada".
+
+### T+30min
+**Resultado Esperado:** Status transiciona para "Perdida".
+
+### T+31min
+**Resultado Esperado:** Status exibido como "Perdida".
+
+**Resultado Obtido:** —
+
+**Status:** P
