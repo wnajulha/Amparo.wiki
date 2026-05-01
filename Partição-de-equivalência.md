@@ -461,3 +461,116 @@
 
 **Status:** P
 
+# CT-PE-11 — Exportação de documento com e sem integridade
+
+| Campo | Valor |
+|---|---|
+| **ID** | CT-PE-11 |
+| **Título** | Exportação de documento com e sem integridade |
+| **Técnica** | Partição de Equivalência |
+| **Tipo** | Teste de Controle de Falha |
+| **Referência** | R19, F8, TF15 |
+
+---
+
+## Classes de Equivalência
+
+| Classe | Tipo | Descrição |
+|---|---|---|
+| CE1 | Válida | Documento exportado idêntico ao original armazenado |
+| CE2 | Inválida | Documento exportado com dados corrompidos ou incompletos |
+
+---
+
+## Caso de Teste — CE1 (válida)
+
+**Pré-condições:** Usuário autenticado com permissão de exportação. Documento previamente importado e armazenado.
+
+**Entradas:**
+- Documento selecionado: "laudo_medico.pdf"
+
+**Passos:**
+1. Acessar módulo de documentos da família
+2. Selecionar documento para exportar
+3. Confirmar exportação
+4. Comparar hash do arquivo baixado com o hash do arquivo original armazenado
+
+**Resultado Esperado:** Arquivo baixado é idêntico ao original (hash igual). Nenhuma informação perdida.
+
+**Resultado Obtido:** —
+
+**Status:** P
+
+---
+
+## Caso de Teste — CE2 (inválida)
+
+**Pré-condições:** Simular falha no processo de exportação (ex: interrupção de rede durante o download).
+
+**Passos:**
+1. Iniciar exportação do documento
+2. Interromper conexão durante o processo
+3. Verificar arquivo baixado parcialmente
+
+**Resultado Esperado:** Sistema detecta a falha e não entrega arquivo corrompido — exibe mensagem de erro e oferece nova tentativa.
+
+**Resultado Obtido:** —
+
+**Status:** P
+
+# CT-PE-12 — Visualização de documentos com e sem permissão
+
+| Campo | Valor |
+|---|---|
+| **ID** | CT-PE-12 |
+| **Título** | Visualização de documentos com e sem permissão |
+| **Técnica** | Partição de Equivalência |
+| **Tipo** | Teste de Aceite |
+| **Referência** | R20, T34, T35 |
+
+---
+
+## Classes de Equivalência
+
+| Classe | Tipo | Descrição |
+|---|---|---|
+| CE1 | Válida | Usuário membro da família visualizando documento da própria família |
+| CE2 | Inválida | Usuário tentando visualizar documento de outra família |
+
+---
+
+## Caso de Teste — CE1 (válida)
+
+**Pré-condições:** Usuário autenticado e membro da família que possui o documento.
+
+**Entradas:**
+- Documento: "exame_sangue.pdf" da família do usuário
+
+**Passos:**
+1. Acessar módulo de documentos
+2. Selecionar documento da própria família
+3. Abrir visualização
+
+**Resultado Esperado:** Documento exibido corretamente inline no sistema.
+
+**Resultado Obtido:** —
+
+**Status:** P
+
+---
+
+## Caso de Teste — CE2 (inválida)
+
+**Pré-condições:** Usuário autenticado tentando acessar documento de outra família via URL direta.
+
+**Passos:**
+1. Tentar acessar URL de documento pertencente a outra família
+2. Verificar resposta do sistema
+
+**Resultado Esperado:** Sistema bloqueia o acesso e retorna erro de permissão (HTTP 403).
+
+**Resultado Obtido:** —
+
+**Status:** P
+
+
