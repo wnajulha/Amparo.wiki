@@ -193,6 +193,70 @@
 
 **Status:** P
 
+
+# CT-TD-07 — Controle de acesso à edição de dados do idoso
+
+| Campo | Valor |
+|---|---|
+| **ID** | CT-TD-07 |
+| **Título** | Permissões de edição de dados do idoso por perfil |
+| **Técnica** | Tabela de Decisão |
+| **Tipo** | Teste de Aceite |
+| **Referência** | R6, T13 |
+
+## Tabela de Decisão
+
+| Condição / Ação | Regra 1 | Regra 2 |
+|---|---|---|
+| **Usuário é Administrador ou responsável** | Sim | Não |
+| → **Edição permitida** | ✅ | ❌ |
+
+## Casos de Teste
+
+### Regra 1 — Administrador editando dados do idoso
+**Resultado Esperado:** Dados atualizados com sucesso.
+
+### Regra 2 — Membro comum sem permissão editando dados do idoso
+**Resultado Esperado:** Operação bloqueada, erro de permissão exibido.
+
+**Resultado Obtido:** —
+
+**Status:** P
+
+
+# CT-TD-08 — Exportação de documento conforme permissão
+
+| Campo | Valor |
+|---|---|
+| **ID** | CT-TD-08 |
+| **Título** | Exportação de documento conforme permissão do usuário |
+| **Técnica** | Tabela de Decisão |
+| **Tipo** | Teste de Controle de Falha |
+| **Referência** | R19, F8, TF15 |
+
+## Tabela de Decisão
+
+| Condição / Ação | Regra 1 | Regra 2 | Regra 3 |
+|---|---|---|---|
+| **Usuário é membro da família** | Sim | Não | Sim |
+| **Documento pertence à família** | Sim | — | Não |
+| → **Exportação permitida** | ✅ | ❌ | ❌ |
+
+## Casos de Teste
+
+### Regra 1 — Membro exportando documento da própria família
+**Resultado Esperado:** Download iniciado com arquivo íntegro.
+
+### Regra 2 — Usuário não membro tentando exportar
+**Resultado Esperado:** HTTP 403, acesso negado.
+
+### Regra 3 — Membro tentando exportar documento de outra família
+**Resultado Esperado:** HTTP 403, acesso negado.
+
+**Resultado Obtido:** —
+
+**Status:** P
+
 # CT-TD-11 — Atribuição de responsável conforme perfil
 
 | Campo | Valor |
