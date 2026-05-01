@@ -208,3 +208,66 @@
 **Resultado Obtido:** —
 
 **Status:** P
+
+# CT-PE-09 — Criação de tarefa com e sem responsável
+
+| Campo | Valor |
+|---|---|
+| **ID** | CT-PE-09 |
+| **Título** | Criação de tarefa com e sem responsável |
+| **Técnica** | Partição de Equivalência |
+| **Tipo** | Teste de Controle de Falha |
+| **Referência** | R9, R13, F6, TF11 |
+
+---
+
+## Classes de Equivalência
+
+| Classe | Tipo | Descrição |
+|---|---|---|
+| CE1 | Válida | Tarefa com pelo menos um responsável atribuído |
+| CE2 | Inválida | Tarefa sem responsável |
+
+---
+
+## Caso de Teste — CE1 (válida)
+
+**Pré-condições:** Usuário autenticado, membro de família com idoso cadastrado.
+
+**Entradas:**
+- Nome da tarefa: "Consulta cardiologista"
+- Tipo: Consultas Médicas
+- Frequência: Avulsa
+- Data de início: 2025-06-10
+- Responsável: [membro selecionado]
+
+**Passos:**
+1. Acessar tela de criação de tarefa
+2. Preencher todos os campos incluindo responsável
+3. Confirmar criação
+
+**Resultado Esperado:** Tarefa criada com sucesso com responsável vinculado.
+
+**Resultado Obtido:** —
+
+**Status:** P
+
+---
+
+## Caso de Teste — CE2 (inválida)
+
+**Entradas:**
+- Nome da tarefa: "Consulta cardiologista"
+- Tipo: Consultas Médicas
+- Responsável: (nenhum selecionado)
+
+**Passos:**
+1. Acessar tela de criação de tarefa
+2. Preencher todos os campos exceto responsável
+3. Tentar confirmar criação
+
+**Resultado Esperado:** Sistema bloqueia o salvamento e exibe mensagem indicando que ao menos um responsável é obrigatório.
+
+**Resultado Obtido:** —
+
+**Status:** P
