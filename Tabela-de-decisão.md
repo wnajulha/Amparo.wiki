@@ -120,3 +120,76 @@
 - Regra 1: Edição permitida
 - Regra 2: Edição permitida
 - Regra 3: Edição bloqueada com mensagem de permissão insuficiente
+
+# CT-TD-05 — Geração de recorrência conforme tipo de frequência
+
+| Campo | Valor |
+|---|---|
+| **ID** | CT-TD-05 |
+| **Título** | Geração correta de instâncias conforme frequência configurada |
+| **Técnica** | Tabela de Decisão |
+| **Tipo** | Teste de Controle de Falha |
+| **Referência** | R9, F4, TF7, TF8 |
+
+## Tabela de Decisão
+
+| Condição / Ação | Regra 1 | Regra 2 | Regra 3 | Regra 4 |
+|---|---|---|---|---|
+| **Frequência: Diária** | Sim | Não | Não | Não |
+| **Frequência: Semanal** | Não | Sim | Não | Não |
+| **Frequência: Mensal** | Não | Não | Sim | Não |
+| **Tarefa avulsa** | Não | Não | Não | Sim |
+| → **Instâncias geradas** | A cada 1 dia | A cada 7 dias | A cada 30 dias | Apenas 1 |
+
+## Casos de Teste
+
+### Regra 1 — Diária
+**Resultado Esperado:** Nova instância gerada a cada 1 dia a partir da data de início.
+
+### Regra 2 — Semanal
+**Resultado Esperado:** Nova instância gerada a cada 7 dias.
+
+### Regra 3 — Mensal
+**Resultado Esperado:** Nova instância gerada a cada 30 dias.
+
+### Regra 4 — Avulsa
+**Resultado Esperado:** Apenas 1 instância gerada, sem repetições.
+
+**Resultado Obtido:** —
+
+**Status:** P
+
+# CT-TD-06 — Notificação conforme status da tarefa
+
+| Campo | Valor |
+|---|---|
+| **ID** | CT-TD-06 |
+| **Título** | Disparo de notificação conforme status e configuração da tarefa |
+| **Técnica** | Tabela de Decisão |
+| **Tipo** | Teste de Controle de Falha |
+| **Referência** | R15, R16, F2, TF3, TF4 |
+
+## Tabela de Decisão
+
+| Condição / Ação | Regra 1 | Regra 2 | Regra 3 |
+|---|---|---|---|
+| **Tarefa ativa e no prazo** | Sim | Não | Não |
+| **Notificação habilitada pelo usuário** | Sim | Sim | Não |
+| **Horário dentro da preferência** | Sim | — | — |
+| → **Notificação disparada** | ✅ | ❌ | ❌ |
+
+## Casos de Teste
+
+### Regra 1 — Tarefa ativa, notificação habilitada e no horário
+**Resultado Esperado:** Notificação push enviada corretamente.
+
+### Regra 2 — Tarefa concluída, notificação habilitada
+**Resultado Esperado:** Nenhuma notificação enviada.
+
+### Regra 3 — Tarefa ativa, notificação desabilitada
+**Resultado Esperado:** Nenhuma notificação enviada.
+
+**Resultado Obtido:** —
+
+**Status:** P
+
