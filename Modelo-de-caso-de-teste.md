@@ -1,4 +1,3 @@
-<html><head></head><body><h1>Modelo de Caso de Teste</h1>
 <p>Esta página define o template padrão e as instruções para criação de casos de teste do projeto Amparo.</p>
 <hr>
 <h2>Template</h2>
