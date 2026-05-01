@@ -24,11 +24,21 @@ Esta página documenta a Matriz de Rastreabilidade do projeto Amparo, correlacio
 | T3   | -  | -  | P  | -  | -  | -  | -  | -  | -  | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -  | -  | -  | -  | -  | -  | -  | -  | -  | -   |
 | T4   | -  | -  | -  | P  | -  | -  | -  | -  | -  | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -  | -  | -  | -  | -  | -  | -  | -  | -  | -   |
 | T5   | -  | -  | -  | -  | P  | -  | -  | -  | -  | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -  | -  | -  | -  | -  | -  | -  | -  | -  | -   |
+| T16  | -  | P  | -  | -  | -  | -  | -  | -  | -  | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -  | -  | -  | -  | -  | -  | -  | -  | -  | -   | P   | -   | -   | -   | -   |
+| T17  | -  | -  | -  | -  | -  | -  | -  | -  | P  | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -  | -  | -  | P  | -  | -  | -  | -  | -  | -   | -   | P   | -   | -   | P   |
+| T18  | -  | -  | -  | -  | -  | -  | -  | -  | P  | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -  | -  | -  | P  | -  | -  | -  | -  | -  | -   | -   | P   | -   | -   | -   |
+| T19  | -  | -  | -  | -  | -  | -  | -  | -  | -  | -   | -   | -   | -   | P   | -   | -   | -   | -   | -   | -   | -  | -  | -  | -  | P  | -  | -  | -  | -  | -   | -   | -   | -   | P   | -   |
+| T20  | -  | -  | -  | -  | -  | -  | -  | -  | -  | -   | -   | -   | -   | P   | -   | -   | -   | -   | -   | -   | -  | -  | -  | -  | P  | -  | -  | -  | -  | -   | -   | -   | P   | -   | -   |
 | TF1  | -  | -  | -  | -  | -  | -  | -  | -  | -  | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | P  | -  | -  | -  | -  | -  | -  | -  | -  | -   |
 | TF2  | -  | -  | -  | -  | -  | -  | -  | -  | -  | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -  | P  | -  | -  | -  | -  | -  | -  | -  | -   |
 | TF3  | -  | -  | -  | -  | -  | -  | -  | -  | -  | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -  | -  | P  | -  | -  | -  | -  | -  | -  | -   |
 | TF4  | -  | -  | -  | -  | -  | -  | -  | -  | -  | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -  | -  | -  | P  | -  | -  | -  | -  | -  | -   |
 | TF5  | -  | -  | -  | -  | -  | -  | -  | -  | -  | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -  | -  | -  | -  | P  | -  | -  | -  | -  | -   |
+| TF16 | -  | -  | -  | -  | -  | -  | -  | -  | -  | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -  | -  | -  | -  | -  | -  | -  | -  | -  | -   | P   | -   | -   | -   | -   |
+| TF17 | -  | -  | -  | -  | -  | -  | -  | P  | P  | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -  | -  | -  | P  | -  | -  | -  | -  | -  | -   | -   | P   | -   | -   | P   |
+| TF18 | -  | -  | -  | -  | -  | -  | -  | P  | P  | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -  | -  | -  | P  | -  | -  | -  | -  | -  | -   | -   | P   | -   | -   | -   |
+| TF19 | -  | -  | -  | -  | -  | -  | -  | -  | -  | -   | -   | -   | -   | P   | -   | -   | -   | -   | -   | -   | -  | -  | -  | -  | P  | -  | -  | -  | -  | -   | -   | -   | -   | P   | -   |
+| TF20 | -  | -  | -  | -  | -  | -  | -  | -  | -  | -   | -   | -   | -   | P   | -   | -   | -   | -   | -   | -   | -  | -  | -  | -  | P  | -  | -  | -  | -  | -   | -   | -   | P   | -   | -   |
 ---
 
 ## 3. Definição dos Índices
@@ -68,12 +78,16 @@ Esta página documenta a Matriz de Rastreabilidade do projeto Amparo, correlacio
 - F5: Status não atualizado automaticamente (RPN = 128)  
 - F6: Tarefa salva sem responsável (RPN = 112)  
 - F7: Exclusão indevida por membro comum (RPN = 105)  
-- F8: Exportação com dados corrompidos (RPN = 105)  
+- F8: Exportação com dados corrompidos (RPN = 105)
+- F11: Acesso com token inválido permitido (RPN = 108)  
+- F12: Falha na geração/edição de tarefas recorrentes (RPN = 140)  
+- F13: Conflito não resolvido entre status manual e automático (RPN = 150)  
 
 **🟡 Médio risco:**
 - F9: Histórico mutável (RPN = 96)  
 - F10: Upload de formato inválido aceito (RPN = 80)  
-
+- F14: Alteração manual de status não persistida corretamente (RPN = 96)  
+- F15: Parâmetros inválidos de recorrência aceitos (RPN = 80)  
 
 ---
 
@@ -105,11 +119,19 @@ Esta página documenta a Matriz de Rastreabilidade do projeto Amparo, correlacio
 - **T14:** Visualizar lista de idosos cadastrados
 - **T15:** Visualizar detalhes completos de um idoso
 
+. Segurança e Recorrência
+
+- **T16:** Acessar endpoint autenticado com token válido 
+- **T17:** Criar tarefa recorrente com periodicidade válida (diária, semanal, mensal)  
+- **T18:** Editar tarefa recorrente e atualizar corretamente instâncias futuras 
+- **T19:** Alterar manualmente o status da tarefa e persistir alteração 
+- **T20:** Sistema resolve corretamente conflito entre status automático e manual  
+
 ---
 
 ### Testes de Controle de Falha (TF1 - TF35)
 
-. Alto risco
+🔴 Alto risco
 
 - **TF1:** Tentar salvar medicamento sem nome → sistema deve bloquear  
 - **TF2:** Tentar salvar medicamento sem horário → erro exibido
@@ -124,7 +146,14 @@ Esta página documenta a Matriz de Rastreabilidade do projeto Amparo, correlacio
 - **TF11:** Criar tarefa sem responsável → deve falhar
 - **TF12:** Remover responsável e salvar tarefa
 - **TF13:** Usuário comum tentar excluir tarefa de outro
+- **TF16:** Enviar requisição com token inválido → sistema deve retornar 401  
+- **TF17:** Criar tarefa recorrente e verificar que não são geradas instâncias
+- **TF18:** Editar tarefa recorrente e verificar que instâncias futuras não são atualizadas  
+- **TF20:** Gerar conflito entre status automático e manual e verificar inconsistência  
+
+🟡 Médio risco
 - **TF14:** Usuário sem permissão tentar excluir conta alheia
 - **TF15:** Exportar documento e verificar corrupção do arquivo
+- **TF19:** Alterar status manual e verificar que não é persistido  
 
 ---
