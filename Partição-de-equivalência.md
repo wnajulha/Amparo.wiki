@@ -335,6 +335,134 @@
 
 **Status:** P
 
+# CT-PE-07 — Criação de tarefa de medicamento com e sem campos obrigatórios
+
+| Campo | Valor |
+|---|---|
+| **ID** | CT-PE-07 |
+| **Título** | Criação de tarefa de medicamento com e sem campos obrigatórios |
+| **Técnica** | Partição de Equivalência |
+| **Tipo** | Teste de Controle de Falha |
+| **Referência** | R9, F1, TF1, TF2 |
+
+---
+
+## Classes de Equivalência
+
+| Classe | Tipo | Descrição |
+|---|---|---|
+| CE1 | Válida | Todos os campos obrigatórios preenchidos (horário, dose, quantidade) |
+| CE2 | Inválida | Horário ausente |
+| CE3 | Inválida | Dose ausente |
+| CE4 | Inválida | Quantidade de doses ausente |
+
+---
+
+## Caso de Teste — CE1 (válida)
+
+**Pré-condições:** Usuário autenticado, membro de família com idoso cadastrado.
+
+**Entradas:**
+- Nome: "Losartana 50mg"
+- Tipo: Administração de Medicamentos
+- Horário: 08:00
+- Dose: 50mg
+- Quantidade de doses: 1
+- Frequência: Diária
+- Data de início: 2025-06-01
+- Responsável: [membro selecionado]
+
+**Passos:**
+1. Acessar tela de criação de tarefa
+2. Preencher todos os campos
+3. Confirmar criação
+
+**Resultado Esperado:** Tarefa salva com sucesso e visível para todos os membros da família.
+
+**Resultado Obtido:** —
+
+**Status:** P
+
+---
+
+## Caso de Teste — CE2 (inválida)
+
+**Entradas:**
+- Nome: "Losartana 50mg"
+- Horário: (vazio)
+- Dose: 50mg
+- Quantidade de doses: 1
+
+**Passos:**
+1. Acessar tela de criação de tarefa
+2. Preencher todos os campos exceto Horário
+3. Tentar confirmar criação
+
+**Resultado Esperado:** Sistema bloqueia o salvamento e exibe mensagem indicando que o campo Horário é obrigatório.
+
+**Resultado Obtido:** —
+
+**Status:** P
+
+
+
+# CT-PE-08 — Acesso a rotas protegidas com e sem autenticação
+
+| Campo | Valor |
+|---|---|
+| **ID** | CT-PE-08 |
+| **Título** | Acesso a rotas protegidas com e sem autenticação |
+| **Técnica** | Partição de Equivalência |
+| **Tipo** | Teste de Controle de Falha |
+| **Referência** | R2, F3, TF5, TF6 |
+
+---
+
+## Classes de Equivalência
+
+| Classe | Tipo | Descrição |
+|---|---|---|
+| CE1 | Válida | Requisição com token válido e não expirado |
+| CE2 | Inválida | Requisição sem token |
+| CE3 | Inválida | Requisição com token expirado |
+
+---
+
+## Caso de Teste — CE1 (válida)
+
+**Pré-condições:** Usuário autenticado com token ativo.
+
+**Entradas:**
+- Header Authorization: "Bearer [token válido]"
+
+**Passos:**
+1. Realizar requisição GET /familia com token válido no header
+2. Verificar resposta do servidor
+
+**Resultado Esperado:** HTTP 200 e dados retornados corretamente.
+
+**Resultado Obtido:** —
+
+**Status:** P
+
+---
+
+## Caso de Teste — CE2 (inválida)
+
+**Entradas:**
+- Header Authorization: (ausente)
+
+**Passos:**
+1. Realizar requisição GET /familia sem token no header
+2. Verificar resposta do servidor
+
+**Resultado Esperado:** HTTP 401 e mensagem de erro de autenticação.
+
+**Resultado Obtido:** —
+
+**Status:** P
+
+
 # CT-PE-09 — Criação de tarefa com e sem responsável
 
 | Campo | Valor |
