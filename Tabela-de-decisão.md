@@ -65,3 +65,58 @@
 
 **Status:** P
 
+# CT-TD-03 — Acesso a rotas protegidas conforme autenticação
+
+| Campo | Valor |
+|---|---|
+| **ID** | CT-TD-03 |
+| **Título** | Acesso a rotas protegidas conforme autenticação |
+| **Técnica** | Tabela de Decisão |
+| **Tipo** | Teste de Falha |
+| **Referência** | R2, F3, TF5, TF6 |
+
+---
+
+## Tabela de Decisão
+
+| Condição | C1: Autenticado | C2: Token válido | Resultado |
+|----------|----------------|------------------|-----------|
+| Regra 1 | Sim | Sim | Acesso permitido |
+| Regra 2 | Não | Não | Acesso negado |
+| Regra 3 | Sim | Não | Acesso negado |
+
+---
+
+## Resultados Esperados
+
+- Regra 1: Acesso liberado
+- Regra 2: Redirecionamento/login obrigatório
+- Regra 3: Retorno HTTP 401
+
+# CT-TD-04 — Permissões de edição de tarefa por perfil
+
+| Campo | Valor |
+|---|---|
+| **ID** | CT-TD-04 |
+| **Título** | Permissões de edição de tarefa por perfil |
+| **Técnica** | Tabela de Decisão |
+| **Tipo** | Teste de Falha |
+| **Referência** | R17, F7, TF14 |
+
+---
+
+## Tabela de Decisão
+
+| Condição | C1: É administrador | C2: É criador da tarefa | Resultado |
+|----------|--------------------|-------------------------|-----------|
+| Regra 1 | Sim | - | Pode editar |
+| Regra 2 | Não | Sim | Pode editar |
+| Regra 3 | Não | Não | Não pode editar |
+
+---
+
+## Resultados Esperados
+
+- Regra 1: Edição permitida
+- Regra 2: Edição permitida
+- Regra 3: Edição bloqueada com mensagem de permissão insuficiente
