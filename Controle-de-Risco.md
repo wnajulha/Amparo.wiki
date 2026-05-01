@@ -126,7 +126,7 @@
 - *Modo de falha relacionado:* F13
 - *Referência:* RF14, R08
 
-# Controle de Risco -- Testes 31 a 35
+
 
 ## Teste 31 -- Expiração de token durante uso
 
