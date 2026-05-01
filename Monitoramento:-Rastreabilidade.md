@@ -39,6 +39,11 @@ Esta página documenta a Matriz de Rastreabilidade do projeto Amparo, correlacio
 | TF18 | -  | -  | -  | -  | -  | -  | -  | -  | -  | -   | -   | -   | -   | -   | -   | -   | -   | P   | -   | -   | -  | -  | -  | -  | -  | -  | -  | -  | -  | P   |
 | TF19 | -  | -  | -  | -  | -  | -  | -  | -  | -  | -   | -   | -   | -   | -   | -   | -   | -   | P   | -   | -   | -  | -  | -  | -  | -  | -  | -  | -  | -  | P   |
 | TF20 | -  | -  | -  | -  | -  | -  | -  | -  | -  | -   | -   | -   | -   | -   | -   | -   | -   | P   | -   | -   | -  | -  | -  | -  | -  | -  | -  | -  | -  | P   |
+| TF21 | -  | -  | -  | -  | -  | -  | -  | -  | -  | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -  | -  | -  | -  | -  | -  | -  | -  | P  | -   |
+| TF22 | -  | -  | -  | -  | -  | -  | -  | -  | -  | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -  | -  | -  | -  | -  | -  | -  | -  | P  | -   |
+| TF23 | -  | -  | P  | -  | -  | -  | -  | P  | -  | -   | -   | -   | -   | -   | -   | -   | -   | P   | -   | -   | -  | -  | -  | -  | -  | -  | -  | -  | -  | -   |
+| TF24 | -  | P  | -  | -  | -  | -  | -  | -  | -  | -   | -   | -   | -   | -   | -   | -   | -   | P   | -   | -   | -  | -  | -  | -  | -  | -  | -  | -  | -  | P   |
+| TF25 | -  | P  | -  | -  | -  | -  | -  | -  | -  | -   | -   | -   | -   | -   | -   | -   | -   | P   | -   | -   | -  | -  | -  | -  | -  | -  | -  | -  | -  | -   |
 ---
 
 ## 3. Definição dos Índices
@@ -127,6 +132,12 @@ Esta página documenta a Matriz de Rastreabilidade do projeto Amparo, correlacio
 - **T19:** Listar membros da família
 - **T20:** Remover membro com permissão adequada
 
+- **T21**: Criar tarefa com título, data e tipo
+- **T22**: Definir tipo de tarefa (medicação, consulta, etc.)
+- **T23**: Visualizar lista de tarefas
+- **T24**: Filtrar tarefas por status (pendente/concluída)
+- **T25**: Atribuir responsável à tarefa
+
 ---
 
 ### Testes de Controle de Falha (TF1 - TF35)
@@ -146,6 +157,11 @@ Esta página documenta a Matriz de Rastreabilidade do projeto Amparo, correlacio
 - **TF11:** Criar tarefa sem responsável → deve falhar
 - **TF12:** Remover responsável e salvar tarefa
 - **TF13:** Usuário comum tentar excluir tarefa de outro
+- **TF21:** Login com campo vazio
+- **TF22:** Cadastro com senha menor que 8 caracteres
+- **TF23:** Cadastro com email inválido
+- **TF24:** Timeout durante login
+- **TF25:** Falha de conexão ao salvar tarefa
 
 
 🟡 Médio risco
