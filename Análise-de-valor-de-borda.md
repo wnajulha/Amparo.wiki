@@ -220,6 +220,74 @@
 
 **Status:** P
 
+# CT-AVB-07 — Limite de caracteres no nome da tarefa
+
+| Campo | Valor |
+|---|---|
+| **ID** | CT-AVB-07 |
+| **Título** | Limite de caracteres no nome da tarefa |
+| **Técnica** | Análise de Valor de Borda |
+| **Tipo** | Teste de Aceite |
+| **Referência** | R9, T21 |
+
+## Definição dos Limites
+> Máximo: 100 caracteres
+
+| Valor de Borda | Descrição |
+|---|---|
+| 99 caracteres | Abaixo do limite — deve ser aceito |
+| 100 caracteres | Exatamente no limite — deve ser aceito |
+| 101 caracteres | Acima do limite — deve ser rejeitado |
+
+## Casos de Teste
+
+### 99 caracteres
+**Resultado Esperado:** Tarefa criada com sucesso.
+
+### 100 caracteres
+**Resultado Esperado:** Tarefa criada com sucesso.
+
+### 101 caracteres
+**Resultado Esperado:** Sistema bloqueia e exibe mensagem de limite de caracteres excedido.
+
+**Resultado Obtido:** —
+
+**Status:** P
+
+# CT-AVB-08 — Limite de frequência de recorrência de tarefa
+
+| Campo | Valor |
+|---|---|
+| **ID** | CT-AVB-08 |
+| **Título** | Geração de recorrência nos limites de frequência |
+| **Técnica** | Análise de Valor de Borda |
+| **Tipo** | Teste de Controle de Falha |
+| **Referência** | R9, F4, TF7, TF8 |
+
+## Definição dos Limites
+> Frequências válidas: Diária, Semanal, Mensal
+
+| Valor de Borda | Descrição |
+|---|---|
+| Diária (menor intervalo) | Deve gerar instância a cada 1 dia |
+| Mensal (maior intervalo) | Deve gerar instância a cada 30 dias |
+
+## Casos de Teste
+
+### Frequência diária
+**Pré-condições:** Tarefa recorrente criada com frequência diária, data início: 01/06/2025.
+**Resultado Esperado:** Instâncias geradas em 01/06, 02/06, 03/06...
+
+### Frequência mensal
+**Pré-condições:** Tarefa recorrente criada com frequência mensal, data início: 01/06/2025.
+**Resultado Esperado:** Instâncias geradas em 01/06, 01/07, 01/08...
+
+**Resultado Obtido:** —
+
+**Status:** P
+
+
+
 # CT-AVB-09 — Limite de dose no cadastro de medicamento
 
 | Campo | Valor |
