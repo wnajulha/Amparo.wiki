@@ -1,5 +1,3 @@
-# Monitoramento: Rastreabilidade
-
 Esta página documenta a Matriz de Rastreabilidade do projeto Amparo, correlacionando os requisitos de negócio e os modos de falha aos seus respectivos testes de aceite e de controle.
 
 ---
