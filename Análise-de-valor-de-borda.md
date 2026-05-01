@@ -72,3 +72,78 @@
 
 **Status:** P
 
+# CT-AVB-03 — Disparo de notificação no limite do horário agendado
+
+| Campo | Valor |
+|---|---|
+| **ID** | CT-AVB-03 |
+| **Título** | Disparo de notificação no limite do horário agendado |
+| **Técnica** | Análise de Valor de Borda |
+| **Tipo** | Teste de Falha |
+| **Referência** | R15, F2, TF3, TF4 |
+
+---
+
+## Valores de Borda
+
+| Caso | Descrição |
+|---|---|
+| VB1 | Notificação disparada exatamente no horário |
+| VB2 | Notificação disparada 1 segundo antes |
+| VB3 | Notificação disparada 1 segundo depois |
+
+---
+
+## Caso de Teste — VB1
+
+**Resultado Esperado:** Notificação enviada corretamente no horário exato.
+
+---
+
+## Caso de Teste — VB2
+
+**Resultado Esperado:** Notificação NÃO deve ser disparada antes do horário.
+
+---
+
+## Caso de Teste — VB3
+
+**Resultado Esperado:** Sistema deve garantir disparo mesmo com pequeno atraso tolerado.
+
+# CT-AVB-04 — Limite de tentativas de login antes do bloqueio
+
+| Campo | Valor |
+|---|---|
+| **ID** | CT-AVB-04 |
+| **Título** | Limite de tentativas de login antes do bloqueio |
+| **Técnica** | Análise de Valor de Borda |
+| **Tipo** | Teste de Aceite |
+| **Referência** | R2, T4 |
+
+---
+
+## Valores de Borda
+
+| Caso | Descrição |
+|---|---|
+| VB1 | 2 tentativas inválidas |
+| VB2 | 3 tentativas inválidas |
+| VB3 | 4 tentativas inválidas |
+
+---
+
+## Caso de Teste — VB2
+
+**Resultado Esperado:** Conta bloqueada após 3 tentativas inválidas.
+
+---
+
+## Caso de Teste — VB1
+
+**Resultado Esperado:** Sistema ainda permite novas tentativas.
+
+---
+
+## Caso de Teste — VB3
+
+**Resultado Esperado:** Conta permanece bloqueada.
