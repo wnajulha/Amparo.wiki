@@ -220,6 +220,82 @@
 
 **Status:** P
 
+# CT-AVB-09 — Limite de dose no cadastro de medicamento
+
+| Campo | Valor |
+|---|---|
+| **ID** | CT-AVB-09 |
+| **Título** | Limite de dose no cadastro de medicamento |
+| **Técnica** | Análise de Valor de Borda |
+| **Tipo** | Teste de Controle de Falha |
+| **Referência** | R9, F1, TF2 |
+
+## Definição dos Limites
+> Dose mínima: 0,1mg / Dose máxima: 9999mg
+
+| Valor de Borda | Descrição |
+|---|---|
+| 0mg | Abaixo do mínimo — deve ser rejeitado |
+| 0,1mg | Mínimo permitido — deve ser aceito |
+| 9999mg | Máximo permitido — deve ser aceito |
+| 10000mg | Acima do máximo — deve ser rejeitado |
+
+## Casos de Teste
+
+### 0mg
+**Resultado Esperado:** Sistema bloqueia e exibe mensagem de valor inválido.
+
+### 0,1mg
+**Resultado Esperado:** Dose aceita e tarefa criada com sucesso.
+
+### 9999mg
+**Resultado Esperado:** Dose aceita e tarefa criada com sucesso.
+
+### 10000mg
+**Resultado Esperado:** Sistema bloqueia e exibe mensagem de valor máximo excedido.
+
+**Resultado Obtido:** —
+
+**Status:** P
+
+# CT-AVB-10 — Limite de quantidade de doses diárias
+
+| Campo | Valor |
+|---|---|
+| **ID** | CT-AVB-10 |
+| **Título** | Limite de quantidade de doses diárias no cadastro de medicamento |
+| **Técnica** | Análise de Valor de Borda |
+| **Tipo** | Teste de Controle de Falha |
+| **Referência** | R9, F1, TF1 |
+
+## Definição dos Limites
+> Mínimo: 1 dose / Máximo: 24 doses por dia
+
+| Valor de Borda | Descrição |
+|---|---|
+| 0 doses | Abaixo do mínimo — deve ser rejeitado |
+| 1 dose | Mínimo permitido — deve ser aceito |
+| 24 doses | Máximo permitido — deve ser aceito |
+| 25 doses | Acima do máximo — deve ser rejeitado |
+
+## Casos de Teste
+
+### 0 doses
+**Resultado Esperado:** Sistema bloqueia e exibe mensagem de quantidade inválida.
+
+### 1 dose
+**Resultado Esperado:** Tarefa criada com sucesso.
+
+### 24 doses
+**Resultado Esperado:** Tarefa criada com sucesso.
+
+### 25 doses
+**Resultado Esperado:** Sistema bloqueia e exibe mensagem de quantidade máxima excedida.
+
+**Resultado Obtido:** —
+
+**Status:** P
+
 # CT-AVB-11 — Limite de imutabilidade do histórico
 
 | Campo | Valor |
