@@ -257,6 +257,69 @@
 
 **Status:** P
 
+# CT-TD-09 — Criação de tipo de tarefa conforme perfil
+
+| Campo | Valor |
+|---|---|
+| **ID** | CT-TD-09 |
+| **Título** | Permissão de criação de novos tipos de tarefa por perfil |
+| **Técnica** | Tabela de Decisão |
+| **Tipo** | Teste de Aceite |
+| **Referência** | R10, T22 |
+
+## Tabela de Decisão
+
+| Condição / Ação | Regra 1 | Regra 2 |
+|---|---|---|
+| **Usuário é Administrador** | Sim | Não |
+| → **Criação de novo tipo permitida** | ✅ | ❌ |
+
+## Casos de Teste
+
+### Regra 1 — Administrador criando novo tipo de tarefa
+**Resultado Esperado:** Novo tipo criado e disponível para seleção.
+
+### Regra 2 — Membro comum tentando criar novo tipo
+**Resultado Esperado:** Operação bloqueada, opção não disponível para o perfil.
+
+**Resultado Obtido:** —
+
+**Status:** P
+
+# CT-TD-09 — Imutabilidade do histórico por perfil e operação
+
+| Campo | Valor |
+|---|---|
+| **ID** | CT-TD-09 |
+| **Título** | Bloqueio de edição/exclusão do histórico para qualquer perfil |
+| **Técnica** | Tabela de Decisão |
+| **Tipo** | Teste de Controle de Falha |
+| **Referência** | R14, F9, TF16, TF17 |
+
+## Tabela de Decisão
+
+| Condição / Ação | Regra 1 | Regra 2 | Regra 3 |
+|---|---|---|---|
+| **Perfil: Administrador** | Sim | Não | Não |
+| **Perfil: Membro comum** | Não | Sim | Não |
+| **Operação: Editar histórico** | — | — | Sim |
+| → **Operação permitida** | ❌ | ❌ | ❌ |
+
+## Casos de Teste
+
+### Regra 1 — Administrador tentando editar histórico
+**Resultado Esperado:** Operação bloqueada, histórico imutável.
+
+### Regra 2 — Membro comum tentando editar histórico
+**Resultado Esperado:** Operação bloqueada, histórico imutável.
+
+### Regra 3 — Qualquer perfil tentando excluir histórico
+**Resultado Esperado:** Operação bloqueada, histórico imutável.
+
+**Resultado Obtido:** —
+
+**Status:** P
+
 # CT-TD-11 — Atribuição de responsável conforme perfil
 
 | Campo | Valor |
