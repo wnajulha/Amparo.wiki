@@ -181,3 +181,41 @@
 **Resultado Obtido:** —
 
 **Status:** P
+
+# CT-AVB-06 — Limite de antecedência configurável para notificação
+
+| Campo | Valor |
+|---|---|
+| **ID** | CT-AVB-06 |
+| **Título** | Limite de antecedência configurável para notificação |
+| **Técnica** | Análise de Valor de Borda |
+| **Tipo** | Teste de Aceite |
+| **Referência** | R16, T28 |
+
+## Definição dos Limites
+> Mínimo: 5 minutos / Máximo: 72 horas
+
+| Valor de Borda | Descrição |
+|---|---|
+| 4 minutos | Abaixo do mínimo — deve ser rejeitado |
+| 5 minutos | Mínimo permitido — deve ser aceito |
+| 72 horas | Máximo permitido — deve ser aceito |
+| 73 horas | Acima do máximo — deve ser rejeitado |
+
+## Casos de Teste
+
+### 4 minutos
+**Resultado Esperado:** Sistema bloqueia e exibe mensagem de valor mínimo.
+
+### 5 minutos
+**Resultado Esperado:** Configuração salva com sucesso.
+
+### 72 horas
+**Resultado Esperado:** Configuração salva com sucesso.
+
+### 73 horas
+**Resultado Esperado:** Sistema bloqueia e exibe mensagem de valor máximo.
+
+**Resultado Obtido:** —
+
+**Status:** P
