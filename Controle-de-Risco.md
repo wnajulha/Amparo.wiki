@@ -125,3 +125,44 @@
 - *Descrição:* Validar conflito entre status automático e manual, verificando que o sistema resolve corretamente a situação.
 - *Modo de falha relacionado:* F13
 - *Referência:* RF14, R08
+
+# Controle de Risco -- Testes 31 a 35
+
+## Teste 31 -- Expiração de token durante uso
+
+-   **Descrição:** Validar comportamento do sistema quando o token
+    expira durante uma operação ativa, verificando que o usuário é
+    deslogado ou solicitado a reautenticar.
+-   **Modo de falha relacionado:** F11
+-   **Referência:** RF2, RNF01, RNF02
+
+## Teste 32 -- Criação simultânea de tarefas duplicadas
+
+-   **Descrição:** Testar criação simultânea de tarefas idênticas por
+    múltiplas requisições, verificando se o sistema evita duplicidade
+    indevida.
+-   **Modo de falha relacionado:** F12
+-   **Referência:** RF9, RNF05
+
+## Teste 33 -- Consistência após falha em operação de edição
+
+-   **Descrição:** Validar que, ao ocorrer falha durante edição de
+    tarefa, o sistema mantém os dados consistentes (rollback adequado).
+-   **Modo de falha relacionado:** F12
+-   **Referência:** RF9, RNF06
+
+## Teste 34 -- Acesso concorrente à mesma tarefa
+
+-   **Descrição:** Testar acesso e edição simultânea da mesma tarefa por
+    usuários diferentes, verificando como o sistema lida com
+    concorrência.
+-   **Modo de falha relacionado:** F13
+-   **Referência:** RF13, RNF06
+
+## Teste 35 -- Limite de tamanho em upload de arquivos
+
+-   **Descrição:** Validar upload de arquivos que excedem o tamanho
+    máximo permitido, verificando que o sistema bloqueia e retorna erro
+    apropriado.
+-   **Modo de falha relacionado:** F15
+-   **Referência:** RF18, RNF12
