@@ -31,6 +31,11 @@
 | F18 | Permitir exclusão de tarefa somente pelo administrador | Administrador não consegue excluir tarefa válida do sistema | Impossibilidade de gerenciar tarefas; acúmulo de dados incorretos e desorganização da agenda | Falha na verificação de permissões ou regra de negócio mal aplicada na rota de exclusão | RF17, RNF03 | 6 | 3 | 4 | 72 | Teste de permissão — garantir que administrador consiga excluir tarefas sem erro |
 | F19 | Restringir exclusão de tarefa a usuários autorizados | Usuário comum consegue excluir tarefa criada por outro membro sem permissão | Perda de dados de cuidado; quebra de integridade e hierarquia do sistema | Controle de acesso baseado em perfil (RBAC) não implementado corretamente na rota de exclusão | RF17, RNF03 | 7 | 5 | 3 | 105 | Teste de controle de acesso — bloquear exclusão por usuário sem permissão com retorno de erro 403 |
 | F20 | Garantir integridade na exportação de documentos médicos | Arquivo exportado não mantém integridade dos dados originais após o download | Informações médicas incorretas podem ser compartilhadas com profissionais de saúde | Falha no processo de exportação ou ausência de verificação de integridade antes do download | RF19, RNF13 | 7 | 3 | 5 | 105 | Teste de integridade — validar que arquivo exportado é idêntico ao documento original armazenado |
+| F21 | Garantir autenticação segura via token | Sistema permite acesso com token inválido ou expirado | Acesso não autorizado a dados sensíveis; violação de segurança | Validação inadequada ou ausência de verificação de expiração do token | RF2, RNF01, RNF02 | 9 | 4 | 3 | 108 | Teste de autenticação — requisição com token inválido deve retornar HTTP 401 e acesso negado | |
+| F22 | Gerar automaticamente tarefas recorrentes | Tarefas recorrentes não são criadas nos intervalos configurados (diário, semanal, mensal) | Falha no acompanhamento de cuidados; tarefas importantes não executadas | Erro na lógica de agendamento ou falha no job automático | RF9, R07 | 7 | 5 | 4 | 140 | Teste de recorrência — tarefas devem ser geradas automaticamente conforme configuração | |
+| F23 | Atualizar instâncias futuras de tarefas recorrentes | Edição de tarefa recorrente não reflete nas próximas ocorrências | Inconsistência entre planejamento e execução; confusão para usuários | Falta de propagação de alterações para instâncias futuras | RF9, R07 | 6 | 4 | 5 | 120 | Teste de edição de recorrência — alterações devem atualizar apenas instâncias futuras corretamente | |
+| F24 | Permitir alteração manual de status de tarefa | Alteração manual de status não é salva ou não reflete corretamente | Usuário perde controle sobre progresso das tarefas; inconsistência de dados | Falha na persistência ou sincronização de estado | RF14, R08 | 6 | 4 | 4 | 96 | Teste de status — mudança manual deve ser persistida e refletida imediatamente | |
+| F25 | Resolver conflitos entre status automático e manual | Sistema sobrescreve incorretamente status manual ou automático sem regra definida | Estados inconsistentes; perda de confiabilidade no sistema | Ausência de regra de precedência entre atualizações automáticas e manuais | RF14, R08 | 8 | 3 | 5 | 120 | Teste de conflito — sistema deve aplicar regra clara (ex.: manual tem prioridade) | |
 | F26 | Garantir acesso seguro via autenticação com token | Sistema permite acesso com token inválido, expirado ou malformado | Acesso não autorizado a dados sensíveis; quebra de segurança e privacidade | Validação de token inexistente ou incorreta no backend | RF2, RNF01, RNF02 | 9 | 4 | 3 | 108 | Teste de autenticação — requisição com token inválido deve retornar HTTP 401 e acesso negado |
 | F27 | Gerenciar corretamente tarefas recorrentes (criação e edição) | Sistema não gera tarefas recorrentes corretamente ou não atualiza instâncias futuras após edição | Falha na execução de rotinas de cuidado; tarefas perdidas ou inconsistentes | Lógica de recorrência mal implementada ou ausência de sincronização entre instâncias | RF9, RNF07 | 7 | 5 | 4 | 140 | Teste de recorrência — tarefas devem ser geradas e atualizadas corretamente conforme configuração |
 | F28 | Garantir consistência no status de tarefas (manual vs automático) | Sistema não resolve corretamente conflitos entre atualização manual e automática de status | Estado inconsistente da tarefa; confusão para cuidadores; execução incorreta de atividades | Ausência de regra de prioridade ou controle de concorrência | RF14, RNF08 | 6 | 5 | 5 | 150 | Teste de consistência de status — sistema deve definir corretamente o estado final da tarefa em caso de conflito |
@@ -64,6 +69,7 @@
 - F18 — Envio de notificação no horário correto
 - F19 — Notificação com dispositivo offline
 - F20 — Acesso com sessão expirada
+
 - F26 — Acesso com token inválido permitido (RPN = 108)  
 - F27 — Falha na geração/edição de tarefas recorrentes (RPN = 140)  
 - F28 — Conflito não resolvido entre status manual e automático (RPN = 150)
@@ -76,8 +82,12 @@
 - F9 — Histórico mutável (RPN = 96)  
 - F10 — Upload de formato inválido aceito (RPN = 80)
 - F29 — Alteração manual de status não persistida corretamente (RPN = 96)  
+- F21 — Acesso com token inválido (RPN = 108) — Médio risco  
+- F22 — Falha na geração de tarefas recorrentes (RPN = 140) — Médio risco  
+- F23 — Edição não refletida em tarefas recorrentes futuras (RPN = 120) — Médio risco  
+- F25 — Conflito entre status automático e manual (RPN = 120) — Médio risco  
 - F30 — Parâmetros inválidos de recorrência aceitos (RPN = 80)    
 - F35 — Upload acima do limite permitido (RPN = 80)  
 
 #### 🟢 **Baixo risco (RPN < 50):**
-- Nenhum modo de falha identificado nesta zona para o escopo atual.
+- F24 — Falha na alteração manual de status da tarefa (RPN = 36) — Baixo risco  
