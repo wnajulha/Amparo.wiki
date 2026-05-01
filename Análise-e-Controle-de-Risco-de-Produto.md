@@ -21,6 +21,11 @@
 | F8 | Exportar documento médico sem perda ou corrupção de dados | Arquivo exportado apresenta dados corrompidos, incompletos ou diferentes do documento original | Família compartilha informações médicas incorretas com profissionais de saúde; risco direto ao idoso | Processo de exportação sem verificação de integridade | RF19, RNF13 | 7 | 3 | 5 | 105 | Teste de integridade de exportação — arquivo baixado deve ser idêntico ao original armazenado |
 | F9 | Garantir imutabilidade do histórico de tarefas após registro | Sistema permite que registros do histórico sejam alterados ou excluídos após sua gravação | Perda de rastreabilidade dos cuidados prestados; log de auditoria comprometido | Ausência de restrição de escrita na tabela de histórico | RNF06 | 8 | 3 | 4 | 96 | Teste de imutabilidade — tentativa de editar ou excluir registro do histórico deve retornar erro |
 | F10 | Importar documentos médicos somente nos formatos suportados (PDF, PNG, CSV) | Sistema aceita upload de arquivo em formato não suportado (ex.: .docx, .mp4) sem exibir erro | Documento inválido é armazenado; impossível visualizar ou exportar corretamente posteriormente | Validação de tipo MIME ausente ou feita apenas no frontend | RF18, RNF12 | 5 | 4 | 4 | 80 | Teste de validação de formato — upload de arquivo em formato não suportado deve ser rejeitado |
+| F11 | Garantir acesso seguro via autenticação com token | Sistema permite acesso com token inválido, expirado ou malformado | Acesso não autorizado a dados sensíveis; quebra de segurança e privacidade | Validação de token inexistente ou incorreta no backend | RF2, RNF01, RNF02 | 9 | 4 | 3 | 108 | Teste de autenticação — requisição com token inválido deve retornar HTTP 401 e acesso negado |
+| F12 | Gerenciar corretamente tarefas recorrentes (criação e edição) | Sistema não gera tarefas recorrentes corretamente ou não atualiza instâncias futuras após edição | Falha na execução de rotinas de cuidado; tarefas perdidas ou inconsistentes | Lógica de recorrência mal implementada ou ausência de sincronização entre instâncias | RF9, RNF07 | 7 | 5 | 4 | 140 | Teste de recorrência — tarefas devem ser geradas e atualizadas corretamente conforme configuração |
+| F13 | Garantir consistência no status de tarefas (manual vs automático) | Sistema não resolve corretamente conflitos entre atualização manual e automática de status | Estado inconsistente da tarefa; confusão para cuidadores; execução incorreta de atividades | Ausência de regra de prioridade ou controle de concorrência | RF14, RNF08 | 6 | 5 | 5 | 150 | Teste de consistência de status — sistema deve definir corretamente o estado final da tarefa em caso de conflito |
+| F14 | Permitir alteração manual de status da tarefa com persistência correta | Alteração manual de status não é salva ou não é refletida corretamente no sistema | Usuário perde controle sobre o acompanhamento das tarefas; interface inconsistente | Falha na persistência ou atualização de estado no banco de dados | RF14, RNF08 | 6 | 4 | 4 | 96 | Teste de atualização de status — mudança manual deve ser persistida e refletida corretamente |
+| F15 | Validar intervalos e parâmetros de recorrência de tarefas | Sistema aceita configurações inválidas de recorrência (ex.: intervalos negativos ou inconsistentes) | Geração incorreta de tarefas; sobrecarga ou ausência de tarefas importantes | Falta de validação de entrada para parâmetros de recorrência | RF9, RNF07 | 5 | 4 | 4 | 80 | Teste de validação de recorrência — parâmetros inválidos devem ser rejeitados |
 
 ---
 
@@ -34,11 +39,16 @@
 - F5 — Status não atualizado automaticamente (RPN = 128)  
 - F6 — Tarefa salva sem responsável (RPN = 112)  
 - F7 — Exclusão indevida por membro comum (RPN = 105)  
-- F8 — Exportação com dados corrompidos (RPN = 105)  
+- F8 — Exportação com dados corrompidos (RPN = 105)
+- F11 — Acesso com token inválido permitido (RPN = 108)  
+- F12 — Falha na geração/edição de tarefas recorrentes (RPN = 140)  
+- F13 — Conflito não resolvido entre status manual e automático (RPN = 150)    
 
 #### 🟡 **Médio risco (RPN 50–100):**
 - F9 — Histórico mutável (RPN = 96)  
-- F10 — Upload de formato inválido aceito (RPN = 80)  
+- F10 — Upload de formato inválido aceito (RPN = 80)
+- F14 — Alteração manual de status não persistida corretamente (RPN = 96)  
+- F15 — Parâmetros inválidos de recorrência aceitos (RPN = 80)    
 
 #### 🟢 **Baixo risco (RPN < 50):**
 - Nenhum modo de falha identificado nesta zona para o escopo atual.
