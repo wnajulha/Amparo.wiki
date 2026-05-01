@@ -2,31 +2,6 @@
 <p>Esta página centraliza todos os casos de teste modelados pelo projeto Amparo, organizados por técnica.<br>
 Cada membro do grupo é responsável por documentar sua faixa de casos conforme definido na página <a href="https://claude.ai/chat/Modelo-de-Caso-de-Teste">Modelo de Caso de Teste</a>.</p>
 <hr>
-<h2>Partição de Equivalência</h2>
-
-ID | Título | Referência | Status
--- | -- | -- | --
-CT-PE-01 | Cadastro de usuário com e-mail válido | R1, T1 | P
-CT-PE-02 | Cadastro de usuário com e-mail já existente | R1, T2 | P
-CT-PE-03 | Login com credenciais corretas e incorretas | R2, T3 | P
-CT-PE-04 | Exclusão de conta com e sem confirmação de senha | R3, T5 | P
-CT-PE-05 | Atualização de e-mail com formato válido e inválido | R4, T7, T8 | P
-CT-PE-06 | Cadastro de idoso com campos válidos e inválidos | R5, T11, T12 | P
-CT-PE-07 | Criação de tarefa de medicamento com e sem campos obrigatórios | R9, F1, TF1, TF2 | P
-CT-PE-08 | Acesso a rotas protegidas com e sem autenticação | R2, F3, TF5, TF6 | P
-CT-PE-09 | Criação de tarefa com e sem responsável | R9, R13, F6, TF11 | P
-CT-PE-10 | Upload de documento em formato válido e inválido | R18, F10, TF18, TF19 | P
-CT-PE-11 | Exportação de documento com e sem integridade | R19, F8, TF15 | P
-CT-PE-12 | Visualização de documentos com e sem permissão | R20, T34, T35 | P
-CT-PE-13 | Criação de família com estrutura válida e inválida | R8, T16, T18 | P
-CT-PE-14 | Alteração de status de tarefa por perfil válido e inválido | R14, T26 | P
-
-</body></html># Modelagem de Casos de Teste
-
-Esta página centraliza todos os casos de teste modelados pelo projeto Amparo, organizados por técnica.  
-Cada membro do grupo é responsável por documentar sua faixa de casos conforme definido na página [[Modelo de Caso de Teste](https://claude.ai/chat/Modelo-de-Caso-de-Teste)](Modelo-de-Caso-de-Teste).
-
----
 
 ## Partição de Equivalência
 
