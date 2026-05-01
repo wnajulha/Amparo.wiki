@@ -24,21 +24,21 @@ Esta página documenta a Matriz de Rastreabilidade do projeto Amparo, correlacio
 | T3   | -  | -  | P  | -  | -  | -  | -  | -  | -  | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -  | -  | -  | -  | -  | -  | -  | -  | -  | -   |
 | T4   | -  | -  | -  | P  | -  | -  | -  | -  | -  | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -  | -  | -  | -  | -  | -  | -  | -  | -  | -   |
 | T5   | -  | -  | -  | -  | P  | -  | -  | -  | -  | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -  | -  | -  | -  | -  | -  | -  | -  | -  | -   |
-| T16  | -  | P  | -  | -  | -  | -  | -  | -  | -  | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -  | -  | -  | -  | -  | -  | -  | -  | -  | -   | P   | -   | -   | -   | -   |
-| T17  | -  | -  | -  | -  | -  | -  | -  | -  | P  | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -  | -  | -  | P  | -  | -  | -  | -  | -  | -   | -   | P   | -   | -   | P   |
-| T18  | -  | -  | -  | -  | -  | -  | -  | -  | P  | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -  | -  | -  | P  | -  | -  | -  | -  | -  | -   | -   | P   | -   | -   | -   |
-| T19  | -  | -  | -  | -  | -  | -  | -  | -  | -  | -   | -   | -   | -   | P   | -   | -   | -   | -   | -   | -   | -  | -  | -  | -  | P  | -  | -  | -  | -  | -   | -   | -   | -   | P   | -   |
-| T20  | -  | -  | -  | -  | -  | -  | -  | -  | -  | -   | -   | -   | -   | P   | -   | -   | -   | -   | -   | -   | -  | -  | -  | -  | P  | -  | -  | -  | -  | -   | -   | -   | P   | -   | -   |
+| T16  | -  | -  | -  | -  | -  | -  | -  | P  | -  | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -  | -  | -  | -  | -  | -  | -  | -  | -  | -   |
+| T17  | -  | -  | -  | -  | -  | -  | -  | P  | -  | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -  | -  | -  | -  | -  | -  | -  | -  | -  | -   |
+| T18  | -  | -  | -  | -  | -  | -  | -  | P  | -  | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -  | -  | -  | -  | -  | -  | -  | -  | -  | -   |
+| T19  | -  | -  | -  | -  | -  | -  | -  | P  | -  | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -  | -  | -  | -  | -  | -  | -  | -  | -  | -   |
+| T20  | -  | -  | -  | -  | -  | -  | -  | P  | -  | -   | -   | -   | -   | -   | -   | -   | P   | -   | -   | -   | -  | -  | -  | -  | -  | -  | P  | -  | -  | -   |
 | TF1  | -  | -  | -  | -  | -  | -  | -  | -  | -  | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | P  | -  | -  | -  | -  | -  | -  | -  | -  | -   |
 | TF2  | -  | -  | -  | -  | -  | -  | -  | -  | -  | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -  | P  | -  | -  | -  | -  | -  | -  | -  | -   |
 | TF3  | -  | -  | -  | -  | -  | -  | -  | -  | -  | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -  | -  | P  | -  | -  | -  | -  | -  | -  | -   |
 | TF4  | -  | -  | -  | -  | -  | -  | -  | -  | -  | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -  | -  | -  | P  | -  | -  | -  | -  | -  | -   |
 | TF5  | -  | -  | -  | -  | -  | -  | -  | -  | -  | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -  | -  | -  | -  | P  | -  | -  | -  | -  | -   |
-| TF16 | -  | -  | -  | -  | -  | -  | -  | -  | -  | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -  | -  | -  | -  | -  | -  | -  | -  | -  | -   | P   | -   | -   | -   | -   |
-| TF17 | -  | -  | -  | -  | -  | -  | -  | P  | P  | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -  | -  | -  | P  | -  | -  | -  | -  | -  | -   | -   | P   | -   | -   | P   |
-| TF18 | -  | -  | -  | -  | -  | -  | -  | P  | P  | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -  | -  | -  | P  | -  | -  | -  | -  | -  | -   | -   | P   | -   | -   | -   |
-| TF19 | -  | -  | -  | -  | -  | -  | -  | -  | -  | -   | -   | -   | -   | P   | -   | -   | -   | -   | -   | -   | -  | -  | -  | -  | P  | -  | -  | -  | -  | -   | -   | -   | -   | P   | -   |
-| TF20 | -  | -  | -  | -  | -  | -  | -  | -  | -  | -   | -   | -   | -   | P   | -   | -   | -   | -   | -   | -   | -  | -  | -  | -  | P  | -  | -  | -  | -  | -   | -   | -   | P   | -   | -   |
+| TF16 | -  | -  | -  | -  | -  | -  | -  | -  | -  | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -  | -  | -  | -  | -  | -  | -  | -  | P  | -   |
+| TF17 | -  | -  | -  | -  | -  | -  | -  | -  | -  | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -   | -  | -  | -  | -  | -  | -  | -  | -  | P  | -   |
+| TF18 | -  | -  | -  | -  | -  | -  | -  | -  | -  | -   | -   | -   | -   | -   | -   | -   | -   | P   | -   | -   | -  | -  | -  | -  | -  | -  | -  | -  | -  | P   |
+| TF19 | -  | -  | -  | -  | -  | -  | -  | -  | -  | -   | -   | -   | -   | -   | -   | -   | -   | P   | -   | -   | -  | -  | -  | -  | -  | -  | -  | -  | -  | P   |
+| TF20 | -  | -  | -  | -  | -  | -  | -  | -  | -  | -   | -   | -   | -   | -   | -   | -   | -   | P   | -   | -   | -  | -  | -  | -  | -  | -  | -  | -  | -  | P   |
 ---
 
 ## 3. Definição dos Índices
@@ -119,13 +119,13 @@ Esta página documenta a Matriz de Rastreabilidade do projeto Amparo, correlacio
 - **T14:** Visualizar lista de idosos cadastrados
 - **T15:** Visualizar detalhes completos de um idoso
 
-. Segurança e Recorrência
+. Família
 
-- **T16:** Acessar endpoint autenticado com token válido 
-- **T17:** Criar tarefa recorrente com periodicidade válida (diária, semanal, mensal)  
-- **T18:** Editar tarefa recorrente e atualizar corretamente instâncias futuras 
-- **T19:** Alterar manualmente o status da tarefa e persistir alteração 
-- **T20:** Sistema resolve corretamente conflito entre status automático e manual  
+- **T16:** Criar família com nome válido
+- **T17:** Adicionar membro à família por convite
+- **T18:** Impedir criação de família sem nome
+- **T19:** Listar membros da família
+- **T20:** Remover membro com permissão adequada
 
 ---
 
@@ -146,14 +146,15 @@ Esta página documenta a Matriz de Rastreabilidade do projeto Amparo, correlacio
 - **TF11:** Criar tarefa sem responsável → deve falhar
 - **TF12:** Remover responsável e salvar tarefa
 - **TF13:** Usuário comum tentar excluir tarefa de outro
-- **TF16:** Enviar requisição com token inválido → sistema deve retornar 401  
-- **TF17:** Criar tarefa recorrente e verificar que não são geradas instâncias
-- **TF18:** Editar tarefa recorrente e verificar que instâncias futuras não são atualizadas  
-- **TF20:** Gerar conflito entre status automático e manual e verificar inconsistência  
+
 
 🟡 Médio risco
 - **TF14:** Usuário sem permissão tentar excluir conta alheia
 - **TF15:** Exportar documento e verificar corrupção do arquivo
-- **TF19:** Alterar status manual e verificar que não é persistido  
+- **TF16:** Alterar histórico de tarefa concluída
+- **TF17:** Verificar se logs podem ser modificados manualmente
+- **TF18:** Upload de arquivo .exe aceito indevidamente
+- **TF19:** Upload de arquivo com extensão mascarada (.pdf.exe)
+- **TF20:** Upload acima do tamanho permitido
 
 ---
