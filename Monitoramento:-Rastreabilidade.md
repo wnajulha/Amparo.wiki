@@ -105,15 +105,15 @@ Esta página documenta a Matriz de Rastreabilidade do projeto Amparo, correlacio
 - F6: Tarefa salva sem responsável (RPN = 112)  
 - F7: Exclusão indevida por membro comum (RPN = 105)  
 - F8: Exportação com dados corrompidos (RPN = 105)
-- F11: Acesso com token inválido permitido (RPN = 108)  
-- F12: Falha na geração/edição de tarefas recorrentes (RPN = 140)  
-- F13: Conflito não resolvido entre status manual e automático (RPN = 150)  
+- F26: Acesso com token inválido permitido (RPN = 108)  
+- F27: Falha na geração/edição de tarefas recorrentes (RPN = 140)  
+- F28: Conflito não resolvido entre status manual e automático (RPN = 150)  
 
 **🟡 Médio risco:**
 - F9: Histórico mutável (RPN = 96)  
 - F10: Upload de formato inválido aceito (RPN = 80)  
-- F14: Alteração manual de status não persistida corretamente (RPN = 96)  
-- F15: Parâmetros inválidos de recorrência aceitos (RPN = 80)  
+- F29: Alteração manual de status não persistida corretamente (RPN = 96)  
+- F30: Parâmetros inválidos de recorrência aceitos (RPN = 80)  
 
 ---
 
