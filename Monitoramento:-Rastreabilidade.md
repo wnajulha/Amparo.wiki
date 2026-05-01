@@ -153,6 +153,9 @@ Esta página documenta a Matriz de Rastreabilidade do projeto Amparo, correlacio
 - **T19:** Listar membros da família
 - **T20:** Remover membro com permissão adequada
 
+. Tarefas
+
+
 - **T21**: Criar tarefa com título, data e tipo
 - **T22**: Definir tipo de tarefa (medicação, consulta, etc.)
 - **T23**: Visualizar lista de tarefas
