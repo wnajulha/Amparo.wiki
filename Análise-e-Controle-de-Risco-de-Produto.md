@@ -36,7 +36,11 @@
 | F28 | Garantir consistência no status de tarefas (manual vs automático) | Sistema não resolve corretamente conflitos entre atualização manual e automática de status | Estado inconsistente da tarefa; confusão para cuidadores; execução incorreta de atividades | Ausência de regra de prioridade ou controle de concorrência | RF14, RNF08 | 6 | 5 | 5 | 150 | Teste de consistência de status — sistema deve definir corretamente o estado final da tarefa em caso de conflito |
 | F29 | Permitir alteração manual de status da tarefa com persistência correta | Alteração manual de status não é salva ou não é refletida corretamente no sistema | Usuário perde controle sobre o acompanhamento das tarefas; interface inconsistente | Falha na persistência ou atualização de estado no banco de dados | RF14, RNF08 | 6 | 4 | 4 | 96 | Teste de atualização de status — mudança manual deve ser persistida e refletida corretamente |
 | F30 | Validar intervalos e parâmetros de recorrência de tarefas | Sistema aceita configurações inválidas de recorrência (ex.: intervalos negativos ou inconsistentes) | Geração incorreta de tarefas; sobrecarga ou ausência de tarefas importantes | Falta de validação de entrada para parâmetros de recorrência | RF9, RNF07 | 5 | 4 | 4 | 80 | Teste de validação de recorrência — parâmetros inválidos devem ser rejeitados |
-
+| F31 | Manter sessão autenticada válida durante uso do sistema | Sistema permite continuidade de uso com token expirado | Acesso indevido a dados sensíveis; risco de segurança e privacidade | Falha na verificação de expiração do token a cada requisição | RF2, RNF01, RNF02 | 9 | 4 | 4 | 144 | Teste de autenticação — expiração de token deve invalidar sessão e exigir novo login |
+| F32 | Evitar duplicidade na criação de tarefas | Sistema permite criação simultânea de tarefas idênticas | Duplicidade de tarefas; confusão para cuidadores; execução redundante de atividades | Ausência de controle de idempotência ou validação de duplicidade | RF9, RNF05 | 6 | 5 | 5 | 150 | Teste de concorrência — múltiplas requisições simultâneas não devem gerar tarefas duplicadas |
+| F33 | Garantir consistência em operações de edição de tarefas | Sistema persiste parcialmente alterações após falha durante edição | Dados inconsistentes; perda de integridade da tarefa | Ausência de controle transacional (rollback) | RF9, RNF06 | 7 | 4 | 4 | 112 | Teste de transação — falha durante edição deve acionar rollback e manter estado anterior |
+| F34 | Controlar concorrência em acesso e edição de tarefas | Sistema não gerencia acessos simultâneos à mesma tarefa | Sobrescrita de dados; perda de informações; inconsistência entre usuários | Ausência de controle de concorrência (lock otimista/pessimista) | RF13, RNF06 | 7 | 5 | 5 | 175 | Teste de concorrência — sistema deve tratar conflitos de edição simultânea corretamente |
+| F35 | Validar tamanho máximo de arquivos no upload | Sistema aceita arquivos acima do limite permitido | Sobrecarga de armazenamento; falhas de desempenho; possível indisponibilidade | Validação de tamanho ausente no backend | RF18, RNF12 | 5 | 4 | 4 | 80 | Teste de validação — upload de arquivos acima do limite deve ser rejeitado |
 ---
 
 ### **Classificação dos modos de falha por zona**
@@ -62,13 +66,18 @@
 - F20 — Acesso com sessão expirada
 - F26 — Acesso com token inválido permitido (RPN = 108)  
 - F27 — Falha na geração/edição de tarefas recorrentes (RPN = 140)  
-- F28 — Conflito não resolvido entre status manual e automático (RPN = 150)    
+- F28 — Conflito não resolvido entre status manual e automático (RPN = 150)
+- F31 — Token expirado ainda aceito (RPN = 144)  
+- F32 — Criação duplicada de tarefas (RPN = 150)  
+- F33 — Falha sem rollback em edição (RPN = 112)  
+- F34 — Concorrência não tratada (RPN = 175)      
 
 #### 🟡 **Médio risco (RPN 50–100):**
 - F9 — Histórico mutável (RPN = 96)  
 - F10 — Upload de formato inválido aceito (RPN = 80)
 - F29 — Alteração manual de status não persistida corretamente (RPN = 96)  
 - F30 — Parâmetros inválidos de recorrência aceitos (RPN = 80)    
+- F35 — Upload acima do limite permitido (RPN = 80)  
 
 #### 🟢 **Baixo risco (RPN < 50):**
 - Nenhum modo de falha identificado nesta zona para o escopo atual.
