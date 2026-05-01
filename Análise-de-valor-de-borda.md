@@ -287,3 +287,72 @@
 **Resultado Obtido:** —
 
 **Status:** P
+
+# CT-AVB-13 — Limite de membros por família
+
+| Campo | Valor |
+|---|---|
+| **ID** | CT-AVB-13 |
+| **Título** | Limite de membros por família |
+| **Técnica** | Análise de Valor de Borda |
+| **Tipo** | Teste de Aceite |
+| **Referência** | R8, T17, T19 |
+
+## Definição dos Limites
+> Máximo: 20 membros por família
+
+| Valor de Borda | Descrição |
+|---|---|
+| 19 membros | Abaixo do limite — convite deve ser permitido |
+| 20 membros | Exatamente no limite — convite deve ser bloqueado |
+| 21 membros | Acima do limite — convite deve ser bloqueado |
+
+## Casos de Teste
+
+### 19 membros
+**Resultado Esperado:** Convite enviado e novo membro adicionado com sucesso.
+
+### 20 membros
+**Resultado Esperado:** Sistema bloqueia novo convite e exibe mensagem de limite atingido.
+
+### 21 membros
+**Resultado Esperado:** Sistema bloqueia novo convite e exibe mensagem de limite atingido.
+
+**Resultado Obtido:** —
+
+**Status:** P
+
+
+# CT-AVB-14 — Limite de documentos armazenados por família
+
+| Campo | Valor |
+|---|---|
+| **ID** | CT-AVB-14 |
+| **Título** | Limite de documentos armazenados por família |
+| **Técnica** | Análise de Valor de Borda |
+| **Tipo** | Teste de Aceite |
+| **Referência** | R18, T31 |
+
+## Definição dos Limites
+> Máximo: 100 documentos por família
+
+| Valor de Borda | Descrição |
+|---|---|
+| 99 documentos | Abaixo do limite — upload deve ser permitido |
+| 100 documentos | Exatamente no limite — upload deve ser bloqueado |
+| 101 documentos | Acima do limite — upload deve ser bloqueado |
+
+## Casos de Teste
+
+### 99 documentos
+**Resultado Esperado:** Upload realizado com sucesso.
+
+### 100 documentos
+**Resultado Esperado:** Sistema bloqueia novo upload e exibe mensagem de limite atingido.
+
+### 101 documentos
+**Resultado Esperado:** Sistema bloqueia novo upload e exibe mensagem de limite atingido.
+
+**Resultado Obtido:** —
+
+**Status:** P
