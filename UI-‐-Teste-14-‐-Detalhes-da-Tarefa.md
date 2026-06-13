@@ -10,16 +10,4 @@
 
 
 
-# Resultados# Modelagem
-
-
-
-
-
-# Implementação
-
-
-
-
-
 # Resultados
