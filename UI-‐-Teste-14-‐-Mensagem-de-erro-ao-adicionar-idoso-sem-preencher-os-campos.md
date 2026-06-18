@@ -13,3 +13,5 @@ A simulação foi projetada dentro do `XCTest`, injetando a tag `.accessibilityI
 # Resultados
 - **Status Final**: Aprovado (Passou com sucesso).
 - **Comportamento Observado**: A tentativa de salto de página com um modelo vazio foi interceptada com sucesso. A validação impediu a chamada final, mantendo o usuário na view de cadastro e emitindo feedback visual na tela conforme esperado, certificando a consistência dos dados que vão para o backend.
+
+<img width="674" height="606" alt="image" src="https://github.com/user-attachments/assets/a16edb36-fd6d-481a-86ee-68e167dc49c2" />
