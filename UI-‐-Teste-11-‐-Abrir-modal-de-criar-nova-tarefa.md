@@ -12,3 +12,5 @@ No arquivo de design system (`HeaderNavigationComponent.swift`), injetamos o met
 # Resultados
 - **Status Final**: Aprovado (Passou com sucesso).
 - **Comportamento Observado**: A view sobreposta de "Nova Tarefa" desliza corretamente de baixo para cima quando a ação é disparada na Agenda.
+
+<img width="676" height="467" alt="image" src="https://github.com/user-attachments/assets/27483efc-42fc-46eb-aac5-b471f11a1e67" />
