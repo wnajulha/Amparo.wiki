@@ -12,3 +12,5 @@ A interação não ocorre diretamente num objeto de Botão, mas num bloco de tex
 # Resultados
 - **Status Final**: Aprovado (Passou com sucesso).
 - **Comportamento Observado**: A rota foi invocada e o usuário foi direcionado para a `TaskDetailView` corretamente. A navegação preserva as propriedades e não houve quebras de layout na chamada.
+
+<img width="678" height="509" alt="image" src="https://github.com/user-attachments/assets/79b52ce3-d40b-4e36-8dec-fefac6f3f921" />
