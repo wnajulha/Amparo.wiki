@@ -13,3 +13,5 @@ O teste foi construído com a biblioteca `XCTest` em Swift, utilizando `XCUIAppl
 # Resultados
 - **Status Final**: Aprovado (Passou com sucesso).
 - **Comportamento Observado**: O robô de teste conseguiu navegar fluidamente até a aba de documentos, acionar a subida da tela de modal de envio e validar a exposição dos elementos dessa modal, confirmando que a tela reage adequadamente à intenção do usuário de abrir os documentos.
+
+<img width="668" height="523" alt="image" src="https://github.com/user-attachments/assets/1f23bce9-2656-4d00-89c1-a0ba7e77e1b3" />
