@@ -13,3 +13,5 @@ A tag de acessibilidade `"closeCreateTaskButton"` foi adicionada na imagem do `x
 # Resultados
 - **Status Final**: Aprovado (Passou com sucesso).
 - **Comportamento Observado**: O fluxo de fechar é contínuo e obedece corretamente o ciclo de vida do SwiftUI sem deixar "views fantasmas" obstruindo a interação com a lista original.
+
+<img width="671" height="568" alt="image" src="https://github.com/user-attachments/assets/70d16da6-9cef-4c6f-94b2-c011d90b5b13" />
