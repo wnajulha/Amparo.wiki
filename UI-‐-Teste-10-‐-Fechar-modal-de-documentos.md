@@ -13,3 +13,5 @@ No mesmo escopo do `XCTest`, o fluxo simulou adicionalmente o `tap()` (clique) n
 # Resultados
 - **Status Final**: Aprovado (Passou com sucesso).
 - **Comportamento Observado**: A modal foi dispensada com sucesso ao simular o clique e o atraso implementado respeitou a animação de saída perfeitamente. O teste foi encerrado provando que o usuário consegue abortar a tentativa de envio de documento e interagir livremente com a tela que estava embaixo sem que ocorram travamentos.
+
+<img width="651" height="703" alt="image" src="https://github.com/user-attachments/assets/be12c30b-af9e-41f7-a208-6b3352a660ae" />
