@@ -12,3 +12,5 @@ O fluxo percorre os botões através do array local `app.tabBars.buttons["Nome d
 # Resultados
 - **Status Final**: Aprovado (Passou com sucesso).
 - **Comportamento Observado**: O robô navegou perfeitamente pelas cinco abas do aplicativo de ponta a ponta sem engasgos ou perda do contexto de navegação, certificando que a arquitetura do menu inferior foi bem construída.
+
+<img width="671" height="856" alt="image" src="https://github.com/user-attachments/assets/e23c6d40-b980-49f8-bf08-488531b65d37" />
