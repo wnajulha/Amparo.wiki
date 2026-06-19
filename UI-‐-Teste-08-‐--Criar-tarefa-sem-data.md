@@ -46,6 +46,8 @@ Preencha todos os campos obrigatórios
 | UI-09 — Alternar frequência entre tarefas | A frequência selecionada deve ser alterada quando houver clique em outra frequência | A frequência selecionada deve ser alterada quando houver clique em outra frequência | Aprovado |
 | UI-10 — Criar tarefa com data no passado | A data deve ser futura | A data deve ser futura | Aprovado |
 
+<img width="510" height="640" alt="WhatsApp Image 2026-06-19 at 00 36 08" src="https://github.com/user-attachments/assets/8c4e7990-cc0b-4e62-a508-5914b60cd600" />
+
 ---
 
 ## Conclusão
