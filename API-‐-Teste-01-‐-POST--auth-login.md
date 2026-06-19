@@ -148,7 +148,7 @@
 
 ---
 
-# Implementação dos Testes no Postman — API 01 a 07 (Login)
+# Implementação dos Testes no Postman — API 01 (Login)
 
 ## Ambiente de Teste
 
