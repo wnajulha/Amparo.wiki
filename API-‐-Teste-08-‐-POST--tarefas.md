@@ -1,6 +1,6 @@
 # API 08 - Criar Tarefa
 
-## Modelagem de Testes
+# Modelagem de Testes
 
 ### Testes de API
 
@@ -215,3 +215,75 @@ POST /api/elderly/{elderlyId}/tasks
 ```
 
 A tarefa deve ser criada e retornar o identificador gerado pelo sistema.
+
+# Relatório / Resultado de Teste de API
+
+## Endpoint testado
+**POST** `/cadastro`
+
+---
+
+## Ambiente de testes
+
+- Ferramenta: Insomnia  
+- Ambiente: Local (localhost)  
+- Base URL: http://localhost:3000/  
+- Data de execução: 15/06/2026  
+
+---
+
+## Casos de Teste e Evidências
+
+### CT08 — Criar tarefa com dados válidos
+
+- **Resultado esperado:** 201 — Atividade criada com sucesso  
+- **Resultado obtido:** 201 — Atividade criada com sucesso  
+- **Status:** Aprovado  
+
+---
+
+## Evidência
+
+```json
+{
+  "id": "cmqk9qc2w0005d5ctqxp3l57a",
+  "name": "Tomar remédio",
+  "frequency": "DAILY",
+  "startDate": "2026-07-01T08:00:00.000Z",
+  "endDate": "2026-12-31T08:00:00.000Z",
+  "completedAt": null,
+  "createdAt": "2026-06-19T01:46:59.624Z",
+  "elderlyId": "cmqk6e5ss000lx2mge3w81jw4",
+  "taskTypeId": "MEDICATION",
+  "creatorId": "73ca8d9c-e9da-4a18-8546-b453c3c38379",
+  "familyMemberCreatorId": "cmqk6dn8n000jx2mgqqs21yk2",
+  "taskType": {
+    "id": "MEDICATION",
+    "name": "Administração de Medicamentos",
+    "baseType": "MEDICATION",
+    "isDefault": true
+  },
+  "assignments": [
+    {
+      "id": "cmqk9qc2w0007d5ctkpzbwesd",
+      "assignedAt": "2026-06-19T01:46:59.624Z",
+      "taskId": "cmqk9qc2w0005d5ctqxp3l57a",
+      "memberId": "cmqk50kbk00028et1ahpwfnkg",
+      "userId": "73ca8d9c-e9da-4a18-8546-b453c3c38379",
+      "member": {
+        "id": "cmqk50kbk00028et1ahpwfnkg",
+        "role": "ADMIN",
+        "joinedAt": "2026-06-18T23:34:58.782Z",
+        "userId": "893efc8f-e206-4fd9-aef4-8e62f1846868",
+        "familyId": "cmqk50kbi00008et199xmbpsv",
+        "user": {
+          "id": "893efc8f-e206-4fd9-aef4-8e62f1846868",
+          "email": "testeapi@gmail.com",
+          "name": "Filipi",
+          "createdAt": "2026-06-18T23:06:23.312Z"
+        }
+      }
+    }
+  ],
+  "status": "PENDING"
+}
