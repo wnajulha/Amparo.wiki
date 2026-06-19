@@ -1,49 +1,169 @@
-# UI-10 — Criar Tarefa com Data no Passado
+# CT10 — Criar Tarefa sem Data
 
-## Tabela de Decisão
+## 1. Modelagem
 
-| Condição / Regra | UI-10 |
-|------------------|:-----:|
-| R1 — Título preenchido | S |
-| R2 — Data preenchida | S |
-| R3 — Horário preenchido | S |
-| R4 — Frequência alterável | N |
-| Resultado esperado | Data inválida |
+### Partição P3 — Criar tarefa sem data
+
+**Requisição**
+
+```json
+{
+  "titulo": "Consulta médica",
+  "data": "",
+  "horario": "14:00"
+}
+```
+
+**Resultado Esperado**
+
+- Mensagem: `"Data obrigatória."`
+- Status HTTP: `400 Bad Request`
 
 ---
 
-## Resultado Esperado
+## 2. Documentação
 
-Mensagem:
+### API 10 — Criar tarefa sem data
 
-```text
-Preencha todos os campos obrigatórios
+**Endpoint**
+
+```http
+POST http://localhost:3000/api/elderly/{elderlyId}/tasks
+```
+
+**Descrição**
+
+Responsável por validar se uma tarefa somente pode ser registrada quando possuir datas de início e fim válidas.
+
+### Headers
+
+```http
+Content-Type: application/json
+```
+
+### Body
+
+```json
+{
+  "name": "Consulta médica",
+  "taskTypeId": "cuidabc",
+  "frequency": "DAILY",
+  "startDate": "",
+  "endDate": "",
+  "assigneeIds": [
+    "member-cuid-1"
+  ],
+  "familyId": "cuid123"
+}
+```
+
+### Respostas Possíveis
+
+#### 201 — Tarefa registrada com sucesso
+
+```json
+{
+  "id": "cuidtask1",
+  "name": "Consulta médica",
+  "frequency": "DAILY",
+  "status": "IN_PROGRESS"
+}
+```
+
+#### 400 — Dados inválidos
+
+```json
+{
+  "error": "Mensagem de erro"
+}
+```
+
+#### 403 — Usuário não é membro da família
+
+```json
+{
+  "error": "Mensagem de erro"
+}
 ```
 
 ---
 
-## Ambiente de Testes
+## 3. Implementação de Teste
 
-| Item | Valor |
+### Caso de Teste 10 — Criar tarefa sem data
+
+**Método**
+
+```http
+POST
+```
+
+**URL**
+
+```http
+http://localhost:3000/api/elderly/{elderlyId}/tasks
+```
+
+**Body**
+
+```json
+{
+  "name": "Consulta médica",
+  "taskTypeId": "cuidabc",
+  "frequency": "DAILY",
+  "startDate": "",
+  "endDate": "",
+  "assigneeIds": [
+    "member-cuid-1"
+  ],
+  "familyId": "cuid123"
+}
+```
+
+### Script de Validação (Postman)
+
+```javascript
+pm.test("Status code deve ser 400", function () {
+    pm.response.to.have.status(400);
+});
+```
+
+### Resultado Esperado
+
+```http
+HTTP 400 Bad Request
+```
+
+---
+
+## 4. Relatório
+
+### Resultado da Execução
+
+| Item | Resultado |
 |--------|--------|
-| Ferramenta | Swift |
-| Biblioteca | XCUITest |
-| Navegador | Simulador Xcode |
-| Ambiente | Xcode |
-| Data de execução | 15/06/2026 |
+| Resultado Esperado | 400 — Data inválida |
+| Resultado Obtido | 400 — Data inválida |
+| Status | Aprovado |
 
----
+### Evidência
 
-## Evidência do Caso de Teste
+```json
+{
+  "error": {
+    "formErrors": [],
+    "fieldErrors": {
+      "startDate": [
+        "A data de início não pode ser no passado"
+      ],
+      "endDate": [
+        "A data de fim não pode ser no passado"
+      ]
+    }
+  }
+}
+```
 
-| Caso de Teste | Resultado Esperado | Resultado Obtido | Status |
-|---------------|-------------------|------------------|--------|
-| UI-10 — Criar tarefa com data no passado | A data deve ser futura | A data deve ser futura | ✅ Aprovado |
+### Análise
 
----
-
-## Conclusão
-
-O sistema validou corretamente a data informada e impediu a criação da tarefa quando a data selecionada estava no passado, apresentando a mensagem de validação esperada.
-
-<img width="559" height="690" alt="{76C24E06-79CB-4440-8C6C-1C7BF5937F06}" src="https://github.com/user-attachments/assets/a3b5cf8a-bc15-4648-873f-ea209633b522" />
+A API retornou HTTP 400 conforme esperado, indicando falha na validação dos campos de data. A resposta demonstra que as datas informadas não atendem às regras de validação definidas pelo sistema.
