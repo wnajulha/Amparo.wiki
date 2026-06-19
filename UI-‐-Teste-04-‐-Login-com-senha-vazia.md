@@ -48,3 +48,7 @@ Dois endpoints escolhidos: login e tarefas
 ---
 
 # Resultados
+
+<img width="939" height="216" alt="WhatsApp Image 2026-06-19 at 00 49 40" src="https://github.com/user-attachments/assets/bd1f5853-b4e2-4224-b1b6-42b0ad9f1fc3" />
+
+<img width="440" height="939" alt="WhatsApp Image 2026-06-19 at 00 49 47" src="https://github.com/user-attachments/assets/7d84ba60-b8a3-4453-bd8e-e27a63b3cace" />
