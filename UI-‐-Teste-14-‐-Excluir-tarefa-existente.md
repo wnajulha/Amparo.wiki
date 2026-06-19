@@ -2,25 +2,20 @@
 
 ## Tabela de Condições e Regras
 
-| Condição / Regra | UI-13 | UI-14 |
-| :--- | :--- | :--- |
-| **R1 — Acionar edição** | S | N |
-| **R2 — Confirmar exclusão** | N | S |
-| **Resultado esperado** | Tela de edição exibida | Tarefa removida |
+| Condição / Regra | UI-14 |
+| :--- | :--- |
+| **R1 — Tarefa existente** | S |
+| **R2 — Usuário possui permissão para excluir** | S |
+| **Resultado esperado** | Tarefa excluída com sucesso |
 
-### UI-13 — Editar tarefa existente
+### UI-14 — Deletar tarefa existente
 
 | Campo | Valor |
 | :--- | :--- |
-| **Ação** | Clicar no botão Editar |
-| **Resultado Esperado** | Tela de edição exibida |
-
-### UI-14 — Excluir tarefa existente
-
-| Campo | Valor |
-| :--- | :--- |
-| **Ação** | Confirmar exclusão da tarefa |
-| **Resultado Esperado** | Tarefa removida da agenda |
+| **Método** | DELETE |
+| **Endpoint** | /elderly/{elderlyId}/tasks/{taskId} |
+| **Tarefa existente** | Sim |
+| **Permissão de exclusão** | Sim |
 
 ---
 
@@ -28,45 +23,48 @@
 
 ## Ambiente de Teste
 
-* **Ferramenta:** Swift
-* **Biblioteca:** XCUITest
-* **Navegador:** Simulador Xcode
-* **Ambiente:** Xcode
-* **Data de execução:** 15/06/2026
+* **Ferramenta:** Postman
+* **Biblioteca:** Newman
+* **Ambiente:** Localhost
+* **Base URL:** `http://localhost:3000/api`
+* **Data de execução:** 19/06/2026
 
 ### Evidências dos casos de teste
 
 | Caso de Teste | Resultado Esperado | Resultado Obtido | Status |
 | :--- | :--- | :--- | :--- |
-| **UI-13 — Editar tarefa existente** | Clicar no botão editar tarefa | Clicar no botão editar tarefa | Aprovado |
-| **UI-14 — Excluir tarefa existente** | Excluir tarefa | Excluir tarefa | Aprovado |
+| **UI-14 — Deletar tarefa existente** | Tarefa removida com sucesso (Status 200 ou 204) | Tarefa removida com sucesso (Status 204) | Aprovado |
 
 ---
 
 # Resultados
 
-## Resumo da Execução
-
-### UI-13 — Editar tarefa existente
-
-* **Resultado esperado:** Tela de edição exibida após clicar em Editar.
-* **Resultado obtido:** Tela de edição exibida corretamente.
-* **Status:** Aprovado.
-
-### UI-14 — Excluir tarefa existente
-
-* **Resultado esperado:** Tarefa removida da agenda.
-* **Resultado obtido:** Tarefa removida da agenda.
-* **Status:** Aprovado.
-
----
-
 ## Evidências Visuais
 
-<img width="939" height="341" alt="image" src="https://github.com/user-attachments/assets/72f5fb10-1003-44f7-9f89-6a206d6cab57" />
+### UI-14 — Deletar tarefa existente
 
-<img width="447" height="938" alt="image" src="https://github.com/user-attachments/assets/cb07b803-f105-4637-a212-4018ff591f67" />
+* **Resultado esperado:** Tarefa removida com sucesso.
+* **Resultado obtido:** Tarefa removida com sucesso.
+* **Status:** Aprovado.
 
-<img width="464" height="938" alt="image" src="https://github.com/user-attachments/assets/d779d29b-8ab1-4dae-a0f8-a85c89426183" />
+### Evidência da Resposta
+
+```text
+HTTP/1.1 204 No Content
+```
+
+### Evidência da Validação
+
+```javascript
+pm.test("Status code deve ser 200 ou 204", function () {
+    pm.expect(pm.response.code).to.be.oneOf([200, 204]);
+});
+```
+
+### Evidências Visuais
+
+<img width="939" height="250" alt="image" src="https://github.com/user-attachments/assets/992634ea-a411-40f5-8359-babf5953757f" />
+
+<img width="444" height="939" alt="image" src="https://github.com/user-attachments/assets/1ef6ec63-c8f4-4b8f-bd51-787281b93536" />
 
 ---
