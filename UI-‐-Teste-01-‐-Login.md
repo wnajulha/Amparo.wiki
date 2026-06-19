@@ -1,26 +1,52 @@
 # Modelagem
 
-**Objetivo do Teste:** Comprovar que o fluxo de cadastro de um novo usuário está funcionando corretamente, desde a navegação inicial até o preenchimento do formulário.
+## Tabela de Condições e Regras
 
-**Pré-condições:** Aplicativo recém-lançado (estado limpo) exibindo a tela inicial de Login.
+| Condição / Regra | UI-01 | UI-02 | UI-03 | UI-04 | UI-05 |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **R1 — Email preenchido** | S | N | S | S | S |
+| **R2 — Email válido** | S | S | N | S | S |
+| **R3 — Senha preenchida** | S | S | S | N | S |
+| **R4 — Credenciais válidas** | S | S | S | S | N |
+| **Resultado esperado** | Login realizado | Email obrigatório | Email inválido | Senha obrigatória | Credenciais inválidas |
 
-**Passos de Execução:** 
-1. Clicar no botão para ir para a tela de cadastro.
-2. Preencher os campos "Nome", "E-mail" e "Senha".
-3. Clicar no botão de criar conta.
+### UI-01 — Login com credenciais válidas
 
-**Critério de Aceitação (Validação):** O aplicativo deve permitir o preenchimento fluido de todos os campos de texto nativos e seguros (senha), culminando no acionamento do botão final de criação de conta sem travamentos.
+| Campo | Valor |
+| :--- | :--- |
+| **Email** | usuario@email.com |
+| **Senha** | 12345678 |
+
+---
 
 # Implementação
 
-O fluxo localiza os elementos em tela através de seus Accessibility Identifiers (app.buttons["registerButton"], app.textFields["nameField"]). A checagem de prontidão da tela é feita via XCTAssertTrue com waitForExistence antes de iniciar a digitação (typeText()). O campo de senha é acessado de forma dedicada através da coleção secureTextFields do XCUITest para lidar com a ofuscação de texto.
+## Ambiente de Teste
 
-<img width="1083" height="580" alt="image" src="https://github.com/user-attachments/assets/bc3ce1e3-4e44-41db-a311-b48a09f36407" />
+* **Ferramenta:** Swift
+* **Biblioteca:** XCUITest
+* **Navegador:** Simulador Xcode
+* **Ambiente:** Xcode
+* **Data de execução:** 15/06/2026
+
+### Evidências dos casos de teste
+
+| Caso de Teste | Resultado Esperado | Resultado Obtido | Status |
+| :--- | :--- | :--- | :--- |
+| **UI-01 — Login com credenciais válidas** | Login realizado com sucesso | Login realizado com sucesso | Aprovado |
+| **UI-02 — Login com email vazio** | Email obrigatório | Email obrigatório | Aprovado |
+| **UI-03 — Login com email inválido** | Email inválido | Email inválido | Aprovado |
+| **UI-04 — Login com senha vazia** | Senha obrigatória | Senha obrigatória | Aprovado |
+| **UI-05 — Login com credenciais inválidas** | Credenciais inválidas | Credenciais inválidas | Aprovado |
+
+---
 
 # Resultados
 
-Status Final: Aprovado (Passou com sucesso).
+## Evidências Visuais
 
-Comportamento Observado: O robô navegou perfeitamente para o sheet de registro, preencheu todos os dados simulando o teclado do usuário e acionou o botão de envio sem erros.
+![Evidência 1](https://github.com/user-attachments/assets/47fef326-fae8-4cba-bf57-cd43b99b8f9e)
 
-<img width="1184" height="578" alt="image" src="https://github.com/user-attachments/assets/3db64648-8469-4a79-aab0-b364289898b8" />
+![Evidência 2](https://github.com/user-attachments/assets/bf765067-4b8c-4a1d-9b6e-cc9a79e0ccde)
+
+![Evidência 3](https://github.com/user-attachments/assets/776213df-5892-4d32-8516-b5f73b8714b2)
