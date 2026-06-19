@@ -2,20 +2,18 @@
 
 ## Tabela de Condições e Regras
 
-| Condição / Regra | UI-14 |
-| :--- | :--- |
-| **R1 — Tarefa existente** | S |
-| **R2 — Usuário possui permissão para excluir** | S |
-| **Resultado esperado** | Tarefa excluída com sucesso |
+| Condição / Regra | UI-13 | UI-14 |
+| :--- | :--- | :--- |
+| **R1 — Acionar edição** | S | N |
+| **R2 — Confirmar exclusão** | N | S |
+| **Resultado esperado** | Tela de edição exibida | Tarefa removida |
 
-### UI-14 — Deletar tarefa existente
+### UI-13 — Editar tarefa existente
 
 | Campo | Valor |
 | :--- | :--- |
-| **Método** | DELETE |
-| **Endpoint** | /elderly/{elderlyId}/tasks/{taskId} |
-| **Tarefa existente** | Sim |
-| **Permissão de exclusão** | Sim |
+| **Ação** | Acionar edição da tarefa |
+| **Resultado Esperado** | Navegação para a tela de edição |
 
 ---
 
@@ -23,48 +21,37 @@
 
 ## Ambiente de Teste
 
-* **Ferramenta:** Postman
-* **Biblioteca:** Newman
-* **Ambiente:** Localhost
-* **Base URL:** `http://localhost:3000/api`
-* **Data de execução:** 19/06/2026
+* **Ferramenta:** Swift
+* **Biblioteca:** XCUITest
+* **Navegador:** Simulador Xcode
+* **Ambiente:** Xcode
+* **Data de execução:** 15/06/2026
 
 ### Evidências dos casos de teste
 
 | Caso de Teste | Resultado Esperado | Resultado Obtido | Status |
 | :--- | :--- | :--- | :--- |
-| **UI-14 — Deletar tarefa existente** | Tarefa removida com sucesso (Status 200 ou 204) | Tarefa removida com sucesso (Status 204) | Aprovado |
+| **UI-13 — Editar tarefa existente** | Clicar no botão editar tarefa | Clicar no botão editar tarefa | Aprovado |
+| **UI-14 — Excluir tarefa existente** | Excluir tarefa | Excluir tarefa | Aprovado |
 
 ---
 
 # Resultados
 
-## Evidências Visuais
+## Resumo da Execução
 
-### UI-14 — Deletar tarefa existente
+### UI-13 — Editar tarefa existente
 
-* **Resultado esperado:** Tarefa removida com sucesso.
-* **Resultado obtido:** Tarefa removida com sucesso.
+* **Resultado esperado:** Navegação para a tela de edição.
+* **Resultado obtido:** Navegação realizada com sucesso após clicar no botão Editar.
 * **Status:** Aprovado.
 
-### Evidência da Resposta
+---
 
-```text
-HTTP/1.1 204 No Content
-```
+## Evidências Visuais
 
-### Evidência da Validação
+<img width="939" height="250" alt="image" src="https://github.com/user-attachments/assets/07c60781-b5b4-4ed2-b57a-3b1938980e18" />
 
-```javascript
-pm.test("Status code deve ser 200 ou 204", function () {
-    pm.expect(pm.response.code).to.be.oneOf([200, 204]);
-});
-```
-
-### Evidências Visuais
-
-<img width="939" height="250" alt="image" src="https://github.com/user-attachments/assets/992634ea-a411-40f5-8359-babf5953757f" />
-
-<img width="444" height="939" alt="image" src="https://github.com/user-attachments/assets/1ef6ec63-c8f4-4b8f-bd51-787281b93536" />
+<img width="444" height="939" alt="image" src="https://github.com/user-attachments/assets/852fc2ca-9ddc-4303-9a8b-33a4b23e87f2" />
 
 ---
