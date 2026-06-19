@@ -67,4 +67,7 @@ pm.test("Status code deve ser 200 ou 204", function () {
 
 <img width="444" height="939" alt="image" src="https://github.com/user-attachments/assets/1ef6ec63-c8f4-4b8f-bd51-787281b93536" />
 
+<img width="447" height="938" alt="image" src="https://github.com/user-attachments/assets/0871d351-16ef-4f30-93c7-e1466b13b2b8" />
+
+
 ---
