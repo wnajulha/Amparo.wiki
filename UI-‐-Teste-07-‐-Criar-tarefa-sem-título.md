@@ -40,6 +40,8 @@ Preencha todos os campos obrigatórios
 |---------------|-------------------|------------------|--------|
 | UI-07 — Criar tarefa sem título | Título consta como obrigatório | Título consta como obrigatório | ✅ Aprovado |
 
+<img width="559" height="669" alt="WhatsApp Image 2026-06-19 at 00 35 48" src="https://github.com/user-attachments/assets/7a473e08-816b-47a8-9574-8623489f114e" />
+
 ---
 
 ## Conclusão
@@ -57,3 +59,4 @@ O sistema validou corretamente o preenchimento do campo título. Ao tentar criar
 | Resultado Esperado | Exibir mensagem de campo obrigatório |
 | Resultado Obtido | Título consta como obrigatório |
 | Status Final | ✅ Aprovado |
+
