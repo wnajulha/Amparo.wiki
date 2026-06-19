@@ -122,3 +122,6 @@ pm.test("Status code deve ser 401", function () {
   "error": "Credenciais inválidas"
 }
 ```
+<img width="939" height="284" alt="WhatsApp Image 2026-06-19 at 00 49 23" src="https://github.com/user-attachments/assets/4d786346-c43d-4754-950e-d0083abb3a76" />
+
+<img width="453" height="939" alt="WhatsApp Image 2026-06-19 at 00 49 28" src="https://github.com/user-attachments/assets/6830ea93-aab2-496c-a99b-eee9e80509ac" />
